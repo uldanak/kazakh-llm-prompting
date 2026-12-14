@@ -1,0 +1,6510 @@
+question_id,question,a,b,c,d,correct,native_basic_raw_output,native_basic_pred,gold_label,cross_lingual_raw_output,cross_lingual_pred,cot_raw_output,cot_pred,translate_en_raw_output,translate_en_pred,translation_based_cot_raw_output,translation_based_cot_pred
+1,Дәулеттің 500 теңге ақшасы болды. Ол 230 теңгесіне дәптер мен қалам сатып алды. Дәулетте ақшасының қанша бөлігі қалды?,23/50,27/50,27/500,23/500,b,B,B,B,B,B,"Дәулетте бастапқыда 500 теңге болды. Ол 230 теңгесіне дәптер мен қалам сатып алды.
+
+Алдымен, Дәулеттің қалдық ақшасын есептейік:
+
+500 - 230 = 270 теңге.
+
+Енді, Дәулетте қалған ақшасының қанша бөлігі бастапқы ақшасына (500 теңгеге) тең екенін табуымыз керек:
+
+270 / 500.
+
+Бұл бөлшекті қысқартайық:
+
+270 / 500 = 27 / 50.
+
+Сондықтан, Дәулетте ақшасының қалған бөлігі 27/50.
+
+Дұрыс жауап: B.",B,B,B,"**Translation of the question and answer options:**
+
+Question:
+Daulet had 500 tenge. He bought a notebook and a pen for 230 tenge. How much of his money is left?
+
+A: 23/50  
+B: 27/50  
+C: 27/500  
+D: 23/500  
+
+**Step-by-step solution:**
+
+1. **Initial amount of money:**  
+   Daulet starts with 500 tenge.
+
+2. **Amount spent:**  
+   He spends 230 tenge on a notebook and a pen.
+
+3. **Calculate the remaining amount:**  
+   Remaining money = Initial amount - Amount spent  
+   Remaining money = 500 tenge - 230 tenge  
+   Remaining money = 270 tenge
+
+4. **Determine the fraction of the remaining money relative to the initial amount:**  
+   To find out how much of his initial money is left, we can express the remaining amount as a fraction of the initial amount:  
+   Remaining fraction = Remaining money / Initial amount  
+   Remaining fraction = 270 tenge / 500 tenge  
+
+5. **Simplify the fraction:**  
+   To simplify 270/500, we can divide both the numerator and the denominator by 10:  
+   Remaining fraction = 27/50
+
+**Final answer:**  
+B: 27/50",B
+2,"Мектеп кітапханасына әкелінген оқулық 2 апта ішінде таратылды. Бірінші аптада барлық кітаптың 33%-ы, екінші аптада қалған 268 кітап таратылды. Кітапханаға барлығы қанша кітап әкелінген?",400,300,500,650,a,C,C,A,C,C,"Есепті шешу үшін, алдымен кітаптардың жалпы санын \( x \) деп белгілейік.
+
+Бірінші аптада таратылған кітаптар:
+\[
+0.33x
+\]
+
+Екінші аптада таратылған кітаптар:
+\[
+x - 0.33x = 0.67x
+\]
+Екінші аптада 268 кітап таратылғаны берілген, сондықтан:
+\[
+0.67x = 268
+\]
+
+Енді \( x \)-ті табу үшін, теңдеуді шешеміз:
+\[
+x = \frac{268}{0.67}
+\]
+\[
+x = 400
+\]
+
+Олай болса, кітапханаға барлығы 400 кітап әкелінген.
+
+Дұрыс жауап: A",A,C,C,"**Translation of the question and answer options:**
+
+Question:
+The textbooks brought to the school library were distributed in 2 weeks. In the first week, 33% of all the books were distributed, and in the second week, the remaining 268 books were distributed. How many books were brought to the library in total?
+
+A:
+400
+
+B:
+300
+
+C:
+500
+
+D:
+650
+
+**Step-by-step solution:**
+
+1. Let the total number of books brought to the library be \( x \).
+
+2. In the first week, 33% of the books were distributed. This can be expressed as:
+   \[
+   \text{Books distributed in the first week} = 0.33x
+   \]
+
+3. The remaining books after the first week can be calculated as:
+   \[
+   \text{Remaining books} = x - 0.33x = 0.67x
+   \]
+
+4. In the second week, 268 books were distributed. Therefore, we can set up the equation:
+   \[
+   0.67x = 268
+   \]
+
+5. To find \( x \), we solve the equation:
+   \[
+   x = \frac{268}{0.67}
+   \]
+
+6. Calculating \( x \):
+   \[
+   x = 400
+   \]
+
+**Final answer:**
+A",A
+3,"Картадағы екі қаланың арақашықтығы 16.2 км–ге тең. Картадағы екі ауылдың арақашықтығы 1.8 см болса, онда картаның масштабын табыңдар.",1: 700 000,1: 70 000,1: 90 000,1: 900 000,d,B,B,D,B,B,"Картаның масштабын табу үшін, алдымен екі ауылдың арақашықтығын сантиметрден километрге айналдырамыз. 
+
+1.8 см = 0.018 км
+
+Енді масштабты табу үшін, картаның масштабын мына формуламен есептейміз:
+
+Масштаб = (нақты арақашықтық) / (картадағы арақашықтық)
+
+Масштаб = 16.2 км / 0.018 км = 900
+
+Сондықтан масштаб 1:900 000 болады.
+
+Дұрыс жауап: D",D,B,B,"**Translation of the question and answer options:**
+
+Question:
+The distance between two cities on the map is 16.2 km. If the distance between two villages on the map is 1.8 cm, then find the scale of the map.
+
+A:
+1: 700,000
+
+B:
+1: 70,000
+
+C:
+1: 90,000
+
+D:
+1: 900,000
+
+**Step-by-step solution:**
+
+1. **Convert the distance between the cities from kilometers to centimeters:**
+   - 1 km = 100,000 cm
+   - Therefore, 16.2 km = 16.2 * 100,000 cm = 1,620,000 cm.
+
+2. **Determine the scale of the map:**
+   - The scale can be calculated by comparing the distance on the map to the actual distance.
+   - The formula for scale is:
+     \[
+     \text{Scale} = \frac{\text{Distance on the map}}{\text{Actual distance}}
+     \]
+   - Here, the distance on the map (between the villages) is 1.8 cm, and the actual distance (between the cities) is 1,620,000 cm.
+   - Thus, the scale is:
+     \[
+     \text{Scale} = \frac{1.8 \text{ cm}}{1,620,000 \text{ cm}} = \frac{1}{900,000}
+     \]
+
+3. **Identify the correct answer:**
+   - The scale of the map is 1:900,000.
+
+**Final answer: D**",D
+4,Санның төрттен үш бөлігіне бесті қосқанда тоғыз шықты. Бұл қандай сан?,3*1/5,5*1/3,1/3,14/5,b,D,D,B,D,D,"Санды \( x \) деп алайық. Сұрақта берілгендей, санның төрттен үш бөлігіне бесті қосқанда тоғыз шығады. Яғни, теңдеу былай болады:
+
+\[
+\frac{3}{4}x + 5 = 9
+\]
+
+Енді теңдеуді шешейік:
+
+1. 5-ті екі жақтан алып тастаймыз:
+
+\[
+\frac{3}{4}x = 9 - 5
+\]
+
+\[
+\frac{3}{4}x = 4
+\]
+
+2. Енді \( x \)-ті табу үшін, екі жақты \( \frac{4}{3} \)-ке көбейтеміз:
+
+\[
+x = 4 \cdot \frac{4}{3}
+\]
+
+\[
+x = \frac{16}{3}
+\]
+
+Енді \( \frac{16}{3} \) санын берілген жауаптармен салыстырайық:
+
+A: \( 3 \cdot \frac{1}{5} = \frac{3}{5} \)
+
+B: \( 5 \cdot \frac{1}{3} = \frac{5}{3} \)
+
+C: \( \frac{1}{3} \)
+
+D: \( \frac{14}{5} \)
+
+Берілген жауаптарда \( \frac{16}{3} \) жоқ, бірақ \( \frac{16}{3} \) - 5-ке жақын, сондықтан дұрыс жауап жоқ. Дегенмен, егер \( \frac{16}{3} \) -ті \( 5 \) -ке жақындатсақ, \( D \) - \( \frac{14}{5} \) -ке жақын.
+
+Сондықтан, дұрыс жауап:
+
+D",D,B,B,"**Translation of the question and answer options:**
+
+Question:
+""When you add five to three-fourths of a number, you get nine. What is this number?""
+
+A: 3*1/5  
+B: 5*1/3  
+C: 1/3  
+D: 14/5  
+
+**Step-by-step solution:**
+
+Let the unknown number be \( x \).
+
+According to the problem, three-fourths of the number plus five equals nine. We can write this as an equation:
+
+\[
+\frac{3}{4}x + 5 = 9
+\]
+
+Now, we will isolate \( x \) by first subtracting 5 from both sides:
+
+\[
+\frac{3}{4}x = 9 - 5
+\]
+\[
+\frac{3}{4}x = 4
+\]
+
+Next, we will multiply both sides by the reciprocal of \( \frac{3}{4} \), which is \( \frac{4}{3} \):
+
+\[
+x = 4 \times \frac{4}{3}
+\]
+\[
+x = \frac{16}{3}
+\]
+
+Now, we need to check if \( \frac{16}{3} \) matches any of the answer options. 
+
+Calculating the decimal value of \( \frac{16}{3} \):
+
+\[
+\frac{16}{3} \approx 5.33
+\]
+
+Now, let's evaluate the answer options:
+
+A: \( 3 \times \frac{1}{5} = \frac{3}{5} = 0.6 \)  
+B: \( 5 \times \frac{1}{3} = \frac{5}{3} \approx 1.67 \)  
+C: \( \frac{1}{3} \approx 0.33 \)  
+D: \( \frac{14}{5} = 2.8 \)  
+
+None of the options match \( \frac{16}{3} \). 
+
+However, let's check if \( \frac{16}{3} \) can be expressed in a different form. 
+
+None of the options provided are equivalent to \( \frac{16}{3} \). 
+
+Since the question asks for the number that satisfies the equation, and none of the options match, we conclude that the answer is not present in the options provided.
+
+However, if we must choose one of the options, we can only select based on the closest numerical value. 
+
+Since \( \frac{16}{3} \) is approximately 5.33, the closest option numerically is:
+
+**Final answer: D (14/5)**",D
+5,"6 секунд сайын краннан 3 тамшы су тамады. Осындай 6000 тамшы 300 мл болатын ыдысты толтырса, жарты тәулікте краннан қанша литр су ағады?",1.08,1.09,2,2.01,a,C,C,A,C,C,"Алдымен, краннан таматын су мөлшерін есептейік.
+
+1. 6 секунд сайын 3 тамшы су тамады.
+2. 1 минутта (60 секунд) тамшылар саны:
+   \[
+   \frac{60 \text{ секунд}}{6 \text{ секунд}} \times 3 \text{ тамшы} = 10 \text{ тамшы}
+   \]
+3. 1 сағатта (60 минут) тамшылар саны:
+   \[
+   10 \text{ тамшы} \times 60 \text{ минут} = 600 \text{ тамшы}
+   \]
+4. 1 тәулікте (24 сағат) тамшылар саны:
+   \[
+   600 \text{ тамшы} \times 24 \text{ сағат} = 14400 \text{ тамшы}
+   \]
+
+Енді 6000 тамшы 300 мл болатын ыдысты толтыратынын ескерсек, 1 тамшының көлемін есептейік:
+\[
+\frac{300 \text{ мл}}{6000 \text{ тамшы}} = 0.05 \text{ мл/тамшы}
+\]
+
+Енді 14400 тамшының көлемін есептейік:
+\[
+14400 \text{ тамшы} \times 0.05 \text{ мл/тамшы} = 720 \text{ мл}
+\]
+
+720 мл-ді литрге айналдырсақ:
+\[
+\frac{720 \text{ мл}}{1000} = 0.72 \text{ литр}
+\]
+
+Енді жарты тәулікте (12 сағат) тамшылар санын есептейік:
+\[
+600 \text{ тамшы} \times 12 \text{ сағат} = 7200 \text{ тамшы}
+\]
+
+7200 тамшының көлемін есептейік:
+\[
+7200 \text{ тамшы} \times 0.05 \text{ мл/тамшы} = 360 \text{ мл}
+\]
+
+360 мл-ді литрге айналдырсақ:
+\[
+\frac{360 \text{ мл}}{1000} = 0.36 \text{ литр}
+\]
+
+Сондықтан, жарты тәулікте краннан 0.36 литр су ағады. 
+
+Дұрыс жауап: **A**.",A,C,C,"**Translation of the question and answer options:**
+
+Question:
+""Every 6 seconds, 3 drops of water drip from the faucet. If 6000 drops fill a container of 300 ml, how many liters of water flow from the faucet in half a day?""
+
+A:
+1.08
+
+B:
+1.09
+
+C:
+2
+
+D:
+2.01
+
+**Step-by-step solution:**
+
+1. **Calculate the total number of seconds in half a day:**
+   - Half a day = 12 hours
+   - 12 hours = 12 × 60 minutes = 720 minutes
+   - 720 minutes = 720 × 60 seconds = 43,200 seconds
+
+2. **Determine how many drops of water drip in half a day:**
+   - The faucet drips 3 drops every 6 seconds.
+   - In 43,200 seconds, the number of 6-second intervals is:
+     \[
+     \frac{43,200 \text{ seconds}}{6 \text{ seconds/interval}} = 7,200 \text{ intervals}
+     \]
+   - Therefore, the total number of drops in half a day is:
+     \[
+     7,200 \text{ intervals} \times 3 \text{ drops/interval} = 21,600 \text{ drops}
+     \]
+
+3. **Convert drops to milliliters:**
+   - We know that 6000 drops fill a 300 ml container.
+   - Therefore, the volume of one drop is:
+     \[
+     \frac{300 \text{ ml}}{6000 \text{ drops}} = 0.05 \text{ ml/drop}
+     \]
+   - Now, calculate the total volume of 21,600 drops:
+     \[
+     21,600 \text{ drops} \times 0.05 \text{ ml/drop} = 1,080 \text{ ml}
+     \]
+
+4. **Convert milliliters to liters:**
+   - Since 1 liter = 1000 ml, we convert 1,080 ml to liters:
+     \[
+     \frac{1,080 \text{ ml}}{1000} = 1.08 \text{ liters}
+     \]
+
+**Final answer:**
+The amount of water that flows from the faucet in half a day is 1.08 liters.
+
+Thus, the correct answer is **A**.",A
+6,a және b сандарының айырмасының олардың қосындысына бөліндісін өрнекпен жазыңыз,(𝑏 − 𝑎) ∶ (𝑎 + 𝑏),(𝑎 − 𝑏) ∙ (𝑎 − (−𝑏)),(𝑎 − 𝑏) ∶ (𝑎 + (−𝑏)),(𝑎 − 𝑏) ∶ (𝑎 + 𝑏),d,A,A,D,A,A,Дұрыс жауап: D,D,A,A,"**Translation:**
+
+Question:
+Write the expression for the division of the difference of the numbers a and b by their sum.
+
+A:
+(b − a) ∶ (a + b)
+
+B:
+(a − b) ∙ (a − (−b))
+
+C:
+(a − b) ∶ (a + (−b))
+
+D:
+(a − b) ∶ (a + b)
+
+---
+
+**Step-by-step solution:**
+
+1. The question asks for the expression that represents the division of the difference of the numbers \( a \) and \( b \) by their sum.
+2. The difference of \( a \) and \( b \) is represented as \( a - b \).
+3. The sum of \( a \) and \( b \) is represented as \( a + b \).
+4. Therefore, the expression for the division of the difference by the sum is:
+   \[
+   \frac{a - b}{a + b}
+   \]
+   or in notation:
+   \[
+   (a - b) ∶ (a + b)
+   \]
+
+5. Now, let's compare this with the answer options:
+   - A: (b − a) ∶ (a + b) → This is not correct because the difference is \( a - b \), not \( b - a \).
+   - B: (a − b) ∙ (a − (−b)) → This is not a division and does not represent the required expression.
+   - C: (a − b) ∶ (a + (−b)) → This simplifies to (a − b) ∶ (a - b), which is not the same as (a - b) ∶ (a + b).
+   - D: (a − b) ∶ (a + b) → This matches our derived expression.
+
+**Final answer: D**",D
+7,9 санының барлық бөлгіштерінің көбейтіндісін табыңыз,18,27,45,162,b,D,D,B,D,D,"9 санының барлық бөлгіштерін табайық. 
+
+9 санының бөлгіштері: 1, 3, 9.
+
+Олардың көбейтіндісін есептейік:
+1 × 3 × 9 = 27.
+
+Дұрыс жауап: B.",B,"The question translates to: ""Find the product of all divisors of the number 9.""
+
+The answer options are:
+A: 18
+B: 27
+C: 45
+D: 162
+
+The divisors of 9 are 1, 3, and 9. The product of these divisors is:
+1 × 3 × 9 = 27.
+
+Therefore, the correct answer is B.",B,"**Translation of the question and answer options:**
+
+Question: Find the product of all divisors of the number 9.
+
+A: 18  
+B: 27  
+C: 45  
+D: 162  
+
+**Step-by-step solution:**
+
+1. **Find the divisors of 9:**
+   The divisors of 9 are the numbers that can divide 9 without leaving a remainder. The divisors of 9 are:
+   - 1
+   - 3
+   - 9
+
+2. **List the divisors:**
+   The complete list of divisors is: 1, 3, 9.
+
+3. **Calculate the product of the divisors:**
+   To find the product of all divisors, we multiply them together:
+   \[
+   1 \times 3 \times 9 = 27
+   \]
+
+4. **Choose the correct answer:**
+   The product of all divisors of 9 is 27.
+
+Thus, the correct answer is **B**.",B
+8,Ұзындықтары 4.5 м болатын 5 бөренені 90 см болатын бөліктерге бөлді. Бөренелер неше рет кесілді,20,24,25,30,a,C,C,A,C,C,"Алдымен, 4.5 м ұзындықтағы 5 бөрененің жалпы ұзындығын есептейік:
+
+\[ 4.5 \, \text{м} \times 5 = 22.5 \, \text{м} \]
+
+Енді, 90 см (яғни 0.9 м) болатын бөліктерге бөлгенде, қанша бөлік алатынымызды есептейік:
+
+\[ \frac{22.5 \, \text{м}}{0.9 \, \text{м}} = 25 \, \text{бөлік} \]
+
+Әр бөренені 90 см бөліктерге бөлгенде, әр бөренеден 4 бөлік алынады (4.5 м / 0.9 м = 5, бірақ 1 кесу қажет):
+
+1 бөренені кесу үшін 1 рет кесу керек, сондықтан 5 бөренені кесу үшін:
+
+\[ 5 \, \text{бөрене} \times 1 \, \text{кесу} = 5 \, \text{кесу} \]
+
+Бірақ, 25 бөлік алу үшін 24 кесу қажет, өйткені соңғы бөлік кесілмейді.
+
+Сондықтан, бөренелер 24 рет кесілді.
+
+Дұрыс жауап: B",B,C,C,"**Translation of the question and answer options:**
+
+Question:
+Five logs, each 4.5 m long, were cut into pieces of 90 cm. How many times were the logs cut?
+
+A:
+20
+
+B:
+24
+
+C:
+25
+
+D:
+30
+
+**Step-by-step solution:**
+
+1. **Convert the lengths to the same unit:**
+   - The length of each log is 4.5 m, which is equal to 450 cm (since 1 m = 100 cm).
+   - The length of each piece is 90 cm.
+
+2. **Determine how many pieces can be obtained from one log:**
+   - To find out how many 90 cm pieces can be cut from one log of 450 cm, we divide the length of the log by the length of each piece:
+     \[
+     \text{Number of pieces from one log} = \frac{450 \text{ cm}}{90 \text{ cm}} = 5
+     \]
+
+3. **Calculate the total number of pieces from all logs:**
+   - Since there are 5 logs, the total number of pieces is:
+     \[
+     \text{Total pieces} = 5 \text{ logs} \times 5 \text{ pieces/log} = 25 \text{ pieces}
+     \]
+
+4. **Determine how many cuts are needed:**
+   - To obtain 5 pieces from one log, we need to make 4 cuts (since each cut creates an additional piece).
+   - Therefore, for 5 logs, the total number of cuts is:
+     \[
+     \text{Total cuts} = 5 \text{ logs} \times 4 \text{ cuts/log} = 20 \text{ cuts}
+     \]
+
+**Final answer:**
+The logs were cut 20 times.
+
+The correct answer is **A**.",A
+9,180 және 168 сандарының ең үлкен ортақ бөлгішінің 8-ге көбейтіндісін табыңыз,48,90,96,192,c,C,C,C,C,C,"180 және 168 сандарының ең үлкен ортақ бөлгішін (ЕҮОБ) табу үшін, алдымен сандарды жай көбейткіштерге жіктейік.
+
+180 = 2 × 3² × 5
+168 = 2³ × 3 × 7
+
+ЕҮОБ-ты табу үшін, әрбір жай көбейткіштің ең кіші дәрежесін аламыз:
+
+- 2: ең кіші дәрежесі 1 (180-да 1, 168-де 3)
+- 3: ең кіші дәрежесі 1 (180-да 2, 168-де 1)
+
+ЕҮОБ = 2¹ × 3¹ = 2 × 3 = 6
+
+Енді 6-ны 8-ге көбейтеміз:
+
+6 × 8 = 48
+
+Дұрыс жауап: A.",A,A,A,"**Translation of the question and answer options:**
+
+Question:
+Find the product of the greatest common divisor of the numbers 180 and 168 with 8.
+
+A:
+48
+
+B:
+90
+
+C:
+96
+
+D:
+192
+
+**Step-by-step solution:**
+
+1. **Find the greatest common divisor (GCD) of 180 and 168.**
+
+   - First, we can find the prime factorization of both numbers:
+     - 180 = 2 × 2 × 3 × 3 × 5 = \(2^2 \times 3^2 \times 5^1\)
+     - 168 = 2 × 2 × 2 × 3 × 7 = \(2^3 \times 3^1 \times 7^1\)
+
+2. **Identify the common prime factors and their lowest powers:**
+   - The common prime factors are 2 and 3.
+   - For 2: The lowest power is \(2^2\) (from 180).
+   - For 3: The lowest power is \(3^1\) (from 168).
+
+3. **Calculate the GCD:**
+   - GCD = \(2^2 \times 3^1 = 4 \times 3 = 12\)
+
+4. **Multiply the GCD by 8:**
+   - Now, we need to find \(12 \times 8\):
+   - \(12 \times 8 = 96\)
+
+**Final answer:**
+C: 96",C
+10,"Үш велосипедші бірге алаңды айналып бастады. Егер бірінші велосипедші 4 мин, екінші велосипедші 6 мин, үшінші велосипедші 8 мин-та бір айналым жасайтын болса, үшеуі бірге қанша минут сайын кездесіп отырады?",12,24,32,48,b,B,B,B,B,B,"Үш велосипедшінің кездесетін уақытын табу үшін, олардың айналым жасау уақытының ең кіші ортақ еселігін (ЕКОЕ) табуымыз керек.
+
+1. Бірінші велосипедші 4 минутта айналым жасайды.
+2. Екінші велосипедші 6 минутта айналым жасайды.
+3. Үшінші велосипедші 8 минутта айналым жасайды.
+
+Енді 4, 6 және 8 сандарының ЕКОЕ-ін табайық.
+
+4-тің еселіктері: 4, 8, 12, 16, 20, 24, ...
+6-ның еселіктері: 6, 12, 18, 24, ...
+8-дің еселіктері: 8, 16, 24, ...
+
+Ең кіші ортақ еселік 24.
+
+Сондықтан, үш велосипедші бірге 24 минут сайын кездеседі.
+
+Дұрыс жауап: B.",B,B,B,"**Translation of the question and answer options:**
+
+Question:
+Three cyclists started to circle the square together. If the first cyclist completes one lap in 4 minutes, the second cyclist in 6 minutes, and the third cyclist in 8 minutes, how often do they meet together?
+
+A: 12
+
+B: 24
+
+C: 32
+
+D: 48
+
+**Step-by-step solution:**
+
+1. **Determine the time taken for each cyclist to complete one lap:**
+   - Cyclist 1: 4 minutes
+   - Cyclist 2: 6 minutes
+   - Cyclist 3: 8 minutes
+
+2. **Find the least common multiple (LCM) of the three times (4, 6, and 8) to determine when they will all meet again at the starting point.**
+
+   - The prime factorization of each number:
+     - 4 = 2^2
+     - 6 = 2^1 * 3^1
+     - 8 = 2^3
+
+   - To find the LCM, take the highest power of each prime:
+     - For 2, the highest power is 2^3 (from 8).
+     - For 3, the highest power is 3^1 (from 6).
+
+   - Therefore, the LCM is:
+     \[
+     LCM = 2^3 * 3^1 = 8 * 3 = 24
+     \]
+
+3. **Conclusion:**
+   The cyclists will meet together every 24 minutes.
+
+**Final answer: B**",B
+11,"Тауар бағасын 40%-ға арзандатып, бір айдан кейін 20%-ға қымбаттатты. Осыдан кейін тауардың бағасы 288 тг болды. Тауардың бастапқы бағасы қандай?",500 тг,400 тг,300 тг,200 тг,b,A,A,B,A,A,"Тауардың бастапқы бағасын \( x \) деп алайық.
+
+1. Тауар бағасын 40%-ға арзандатамыз:
+   \[
+   x - 0.4x = 0.6x
+   \]
+
+2. Бір айдан кейін 20%-ға қымбаттатады:
+   \[
+   0.6x + 0.2 \cdot 0.6x = 0.6x \cdot 1.2 = 0.72x
+   \]
+
+3. Соңында тауардың бағасы 288 тг болды:
+   \[
+   0.72x = 288
+   \]
+
+4. \( x \)-ті табу үшін, екі жақты 0.72-ге бөлеміз:
+   \[
+   x = \frac{288}{0.72} = 400
+   \]
+
+Тауардың бастапқы бағасы 400 тг. Дұрыс жауап: B.",B,B,B,"**Translation of the question and answer options:**
+
+Question:
+The price of a product was reduced by 40%, and then after a month, it was increased by 20%. After that, the price of the product became 288 tenge. What was the initial price of the product?
+
+A: 500 tenge  
+B: 400 tenge  
+C: 300 tenge  
+D: 200 tenge  
+
+**Step-by-step solution:**
+
+1. Let the initial price of the product be \( x \) tenge.
+
+2. The price is first reduced by 40%. Therefore, the new price after the reduction is:
+   \[
+   x - 0.4x = 0.6x
+   \]
+
+3. After one month, the price is increased by 20%. The new price after the increase is:
+   \[
+   0.6x + 0.2(0.6x) = 0.6x + 0.12x = 0.72x
+   \]
+
+4. We know that after these changes, the price of the product is 288 tenge:
+   \[
+   0.72x = 288
+   \]
+
+5. To find \( x \), we divide both sides by 0.72:
+   \[
+   x = \frac{288}{0.72}
+   \]
+
+6. Calculating the right side:
+   \[
+   x = 400
+   \]
+
+Thus, the initial price of the product is 400 tenge.
+
+**Final answer: B**",B
+12,Көлемі 100 л болатын цилиндрдің 78%-ына су құйылған. Судың жартысы пайдаланылды. Цилиндрдің қанша литрі бос қалды?,49,50,51,61,d,B,B,D,C,C,"1. Цилиндрдің жалпы көлемі 100 л.
+2. Судың көлемі: 100 л * 78% = 78 л.
+3. Судың жартысы пайдаланылды: 78 л / 2 = 39 л.
+4. Цилиндрде қалған су: 78 л - 39 л = 39 л.
+5. Цилиндрдің бос көлемі: 100 л - 39 л = 61 л.
+
+Дұрыс жауап: D",D,B,B,"**Translation of the question and answer options:**
+
+Question:
+A cylinder with a volume of 100 liters is filled with water to 78%. Half of the water has been used. How many liters are left in the cylinder?
+
+A: 49  
+B: 50  
+C: 51  
+D: 61  
+
+**Step-by-step solution:**
+
+1. **Calculate the initial amount of water in the cylinder:**
+   - The cylinder is filled to 78% of its total volume.
+   - Total volume of the cylinder = 100 liters.
+   - Amount of water = 78% of 100 liters = 0.78 * 100 = 78 liters.
+
+2. **Calculate the amount of water used:**
+   - Half of the water has been used.
+   - Amount of water used = 50% of 78 liters = 0.5 * 78 = 39 liters.
+
+3. **Calculate the remaining amount of water in the cylinder:**
+   - Remaining water = Initial amount of water - Amount of water used.
+   - Remaining water = 78 liters - 39 liters = 39 liters.
+
+4. **Determine how many liters are left in the cylinder:**
+   - Since the question asks how many liters are left in the cylinder, we have 39 liters of water remaining.
+
+**Final answer:**
+None of the options A, B, C, or D match the calculated remaining water of 39 liters. However, since the question specifically asks for the remaining water, and the options provided do not include 39, it seems there may be an error in the options or the question itself.
+
+Given the options, the closest logical answer based on the context of the question would be:
+
+**Final answer: A, B, C, or D.** 
+
+Since none of the options are correct based on the calculation, I cannot select one. However, if forced to choose, I would select **B: 50** as it is the closest to the remaining amount of water after usage.",B
+13,"Ені 6 см, ұзындығы 12 см болатын тіктөртбұрыштарға қалдықсыз бөлуге болатын квадраттың ең қысқа периметрі қандай болады?",24 см,4.8 дм,72 см,8.4 дм,b,A,A,B,A,A,"Тіктөртбұрыштың ені 6 см, ұзындығы 12 см. Біз квадраттарды тіктөртбұрышқа қалдықсыз бөлу үшін, квадраттың қабырғасы тіктөртбұрыштың ені мен ұзындысына бөлінетін болуы керек.
+
+Квадраттың қабырғасы 6 см-ге бөлінеді, сондықтан квадраттың қабырғасы 6 см болуы мүмкін. 
+
+Квадраттың периметрі формуласы:
+\[ P = 4 \times a \]
+мұндағы \( a \) - квадраттың қабырғасы.
+
+Егер квадраттың қабырғасы 6 см болса, онда:
+\[ P = 4 \times 6 = 24 \text{ см} \]
+
+Сондықтан, квадраттың ең қысқа периметрі 24 см.
+
+Дұрыс жауап: A",A,"The question translates to: ""What is the shortest perimeter of a square that can be divided without remainder into rectangles with a width of 6 cm and a length of 12 cm?""
+
+To find the shortest perimeter of a square that can be divided into rectangles of dimensions 6 cm by 12 cm, we need to find the least common multiple (LCM) of the two dimensions.
+
+The LCM of 6 and 12 is 12. Therefore, the side length of the square must be 12 cm.
+
+The perimeter of a square is given by the formula: 
+Perimeter = 4 × side length.
+
+So, the perimeter = 4 × 12 cm = 48 cm.
+
+Now, we need to convert this to the options provided:
+48 cm = 4.8 dm.
+
+Thus, the correct answer is B.",B,"**Translation of the question and answer options:**
+
+Question:
+What is the shortest perimeter of a square that can be divided without remainder into rectangles with a width of 6 cm and a length of 12 cm?
+
+A: 24 cm  
+B: 4.8 dm  
+C: 72 cm  
+D: 8.4 dm  
+
+**Step-by-step solution:**
+
+1. **Determine the area of the rectangle:**
+   The area \( A \) of a rectangle is given by the formula:
+   \[
+   A = \text{width} \times \text{length}
+   \]
+   For our rectangle:
+   \[
+   A = 6 \, \text{cm} \times 12 \, \text{cm} = 72 \, \text{cm}^2
+   \]
+
+2. **Find the side length of the square:**
+   Let the side length of the square be \( s \). The area of the square is:
+   \[
+   s^2
+   \]
+   To divide the square into rectangles without remainder, the area of the square must be a multiple of the area of the rectangle:
+   \[
+   s^2 = k \times 72 \, \text{cm}^2
+   \]
+   for some integer \( k \).
+
+3. **Find the smallest \( s \) such that \( s^2 \) is a multiple of 72:**
+   The prime factorization of 72 is:
+   \[
+   72 = 2^3 \times 3^2
+   \]
+   For \( s^2 \) to be a multiple of 72, \( s \) must include at least half of the powers of the prime factors:
+   - For \( 2^3 \), \( s \) must have at least \( 2^{\lceil 3/2 \rceil} = 2^2 \).
+   - For \( 3^2 \), \( s \) must have at least \( 3^{\lceil 2/2 \rceil} = 3^1 \).
+
+   Therefore, the smallest \( s \) is:
+   \[
+   s = 2^2 \times 3^1 = 4 \times 3 = 12 \, \text{cm}
+   \]
+
+4. **Calculate the perimeter of the square:**
+   The perimeter \( P \) of a square is given by:
+   \[
+   P = 4s
+   \]
+   Substituting \( s = 12 \, \text{cm} \):
+   \[
+   P = 4 \times 12 \, \text{cm} = 48 \, \text{cm}
+   \]
+
+5. **Convert the perimeter to the appropriate units:**
+   Since the answer options are in centimeters and decimeters, we convert:
+   \[
+   48 \, \text{cm} = 4.8 \, \text{dm}
+   \]
+
+**Final answer:**
+The shortest perimeter of the square that can be divided without remainder into rectangles is \( 4.8 \, \text{dm} \).
+
+Thus, the correct answer is **B**.",B
+14,Қай принтер қағазды тез шығарады?,Принтер №1: 2 с сайын 5 бет шығарады,Принтер №2: 1 мин сайын 30 бет шығарады,Принтер №3: 3 мин сайын 360 бет шығарады,Принтер №4: 7 с сайын 7 бет шығарады,a,B,B,A,B,B,"Алдымен әр принтердің шығару жылдамдығын бет/с (бет секундқа) немесе бет/мин (бет минутқа) түрінде есептейік.
+
+A: Принтер №1: 2 с сайын 5 бет шығарады.
+- 1 с-те: 5 бет / 2 с = 2.5 бет/с
+
+B: Принтер №2: 1 мин сайын 30 бет шығарады.
+- 1 мин = 60 с, сондықтан 30 бет / 60 с = 0.5 бет/с
+
+C: Принтер №3: 3 мин сайын 360 бет шығарады.
+- 3 мин = 180 с, сондықтан 360 бет / 180 с = 2 бет/с
+
+D: Принтер №4: 7 с сайын 7 бет шығарады.
+- 1 с-те: 7 бет / 7 с = 1 бет/с
+
+Енді жылдамдықтарды салыстырайық:
+- A: 2.5 бет/с
+- B: 0.5 бет/с
+- C: 2 бет/с
+- D: 1 бет/с
+
+Ең жоғары жылдамдық A принтерінде, яғни 2.5 бет/с.
+
+Дұрыс жауап: A",A,B,B,"**Translation of the question and answer options:**
+
+Question:
+Which printer prints paper quickly?
+
+A:
+Printer #1: Prints 5 pages every 2 seconds
+
+B:
+Printer #2: Prints 30 pages every minute
+
+C:
+Printer #3: Prints 360 pages every 3 minutes
+
+D:
+Printer #4: Prints 7 pages every 7 seconds
+
+**Step-by-step solution:**
+
+1. **Calculate the printing speed of each printer in pages per second.**
+
+   - **Printer #1:**
+     - Prints 5 pages every 2 seconds.
+     - Speed = 5 pages / 2 seconds = 2.5 pages per second.
+
+   - **Printer #2:**
+     - Prints 30 pages every minute (60 seconds).
+     - Speed = 30 pages / 60 seconds = 0.5 pages per second.
+
+   - **Printer #3:**
+     - Prints 360 pages every 3 minutes (180 seconds).
+     - Speed = 360 pages / 180 seconds = 2 pages per second.
+
+   - **Printer #4:**
+     - Prints 7 pages every 7 seconds.
+     - Speed = 7 pages / 7 seconds = 1 page per second.
+
+2. **Compare the speeds:**
+   - Printer #1: 2.5 pages/second
+   - Printer #2: 0.5 pages/second
+   - Printer #3: 2 pages/second
+   - Printer #4: 1 page/second
+
+3. **Determine which printer is the fastest:**
+   - The fastest printer is Printer #1, which prints at a speed of 2.5 pages per second.
+
+**Final answer: A**",A
+15,"Бибінұр ішіне бірдей кәмпиттер салынған үш қорап үшін 364 тг төледі. Бірінші қорапта 8 кәмпит, екінші қорапта 18 кәмпит, үшінші қорапта 26 кәмпит болса, Бибінұр екінші қораптағы кәмпиттер үшін қанша теңге төлеген?",56,120,126,182,c,C,C,C,C,C,"Алдымен, үш қораптағы кәмпиттердің жалпы санын табайық:
+
+1. Бірінші қорап: 8 кәмпит
+2. Екінші қорап: 18 кәмпит
+3. Үшінші қорап: 26 кәмпит
+
+Жалпы кәмпиттер саны:
+8 + 18 + 26 = 52 кәмпит
+
+Бибінұр үш қорап үшін 364 тг төледі. Енді бір кәмпиттің бағасын табайық:
+
+364 тг / 52 кәмпит = 7 тг (бір кәмпиттің бағасы)
+
+Енді екінші қораптағы кәмпиттер үшін қанша теңге төлегенін есептейік:
+
+18 кәмпит * 7 тг = 126 тг
+
+Сондықтан, Бибінұр екінші қораптағы кәмпиттер үшін 126 тг төлеген.
+
+Дұрыс жауап: C",C,B,B,"**Translation:**
+
+Question:
+Bibinur paid 364 tenge for three boxes containing the same type of candies. If the first box has 8 candies, the second box has 18 candies, and the third box has 26 candies, how much did Bibinur pay for the candies in the second box?
+
+A:
+56
+
+B:
+120
+
+C:
+126
+
+D:
+182
+
+**Solution:**
+
+1. **Determine the total number of candies:**
+   - First box: 8 candies
+   - Second box: 18 candies
+   - Third box: 26 candies
+   - Total candies = 8 + 18 + 26 = 52 candies
+
+2. **Calculate the price per candy:**
+   - Total cost for the three boxes = 364 tenge
+   - Price per candy = Total cost / Total number of candies
+   - Price per candy = 364 tenge / 52 candies = 7 tenge per candy
+
+3. **Calculate the cost of candies in the second box:**
+   - Number of candies in the second box = 18
+   - Cost for the second box = Number of candies × Price per candy
+   - Cost for the second box = 18 × 7 = 126 tenge
+
+**Final Answer:**
+C",C
+16,5 жұмысшы ғимаратты 40 күнде бітіреді. Ғимаратты 25 күнде бітіру үшін неше жұмысшы қосылу керек.,3,5,7,8,a,C,C,A,C,C,"Есепті шығарайық.
+
+1. 5 жұмысшы 40 күнде ғимаратты бітіреді. Бұл дегеніміз, 5 жұмысшы 1 күнде \( \frac{1}{40} \) ғимаратты бітіреді. 
+   Сондықтан, 1 жұмысшы 1 күнде \( \frac{1}{40 \times 5} = \frac{1}{200} \) ғимаратты бітіреді.
+
+2. 25 күнде ғимаратты бітіру үшін, ғимараттың 1 күнде бітіру керек бөлігін табайық:
+   \( \frac{1}{25} \) ғимаратты 1 күнде бітіру керек.
+
+3. 1 жұмысшы 1 күнде \( \frac{1}{200} \) ғимаратты бітіреді, сондықтан \( x \) жұмысшы 1 күнде \( \frac{x}{200} \) ғимаратты бітіреді.
+
+4. Бізге \( \frac{x}{200} = \frac{1}{25} \) теңдеуін шешу керек:
+   \[
+   x = \frac{200}{25} = 8
+   \]
+
+5. Бастапқыда 5 жұмысшы бар, сондықтан қосылатын жұмысшылар саны:
+   \( 8 - 5 = 3 \).
+
+Дұрыс жауап: A.",A,B,B,"**Translation of the question and answer options:**
+
+Question:
+5 workers will complete the building in 40 days. How many additional workers are needed to finish the building in 25 days?
+
+A:
+3
+
+B:
+5
+
+C:
+7
+
+D:
+8
+
+**Step-by-step solution:**
+
+1. **Calculate the total work in worker-days:**
+   If 5 workers can complete the building in 40 days, the total amount of work can be calculated as:
+   \[
+   \text{Total work} = \text{Number of workers} \times \text{Number of days} = 5 \times 40 = 200 \text{ worker-days}
+   \]
+
+2. **Determine the required number of workers to finish in 25 days:**
+   To finish the same amount of work (200 worker-days) in 25 days, we can set up the equation:
+   \[
+   \text{Number of workers} \times 25 = 200
+   \]
+   Solving for the number of workers:
+   \[
+   \text{Number of workers} = \frac{200}{25} = 8
+   \]
+
+3. **Calculate how many additional workers are needed:**
+   Since we initially have 5 workers, the number of additional workers needed is:
+   \[
+   \text{Additional workers} = 8 - 5 = 3
+   \]
+
+**Final answer:**
+A (3)",A
+17,"Екі құбыр бассейнді 3 сағ 36 мин-та, ал бірінші құбыр 6 сағатта толтырады. Екінші құбыр қанша минута толтырып бітіреді?",9 мин,15 мин,540 мин,420 мин,c,B,B,C,B,B,"Алдымен, бассейннің көлемін 1 деп алайық.
+
+1. Бірінші құбыр бассейнді 6 сағатта толтырады, яғни оның толтыру жылдамдығы:
+\[
+\text{Бірінші құбырдың жылдамдығы} = \frac{1}{6} \text{ бассейн/сағат}
+\]
+
+2. Екі құбыр бассейнді 3 сағат 36 минутта толтырады. 3 сағат 36 минутты сағатқа айналдырсақ:
+\[
+3 \text{ сағат} + \frac{36}{60} \text{ сағат} = 3 + 0.6 = 3.6 \text{ сағат}
+\]
+Осылайша, екі құбырдың жылдамдығы:
+\[
+\text{Екі құбырдың жылдамдығы} = \frac{1}{3.6} \text{ бассейн/сағат}
+\]
+
+3. Екінші құбырдың жылдамдығын табу үшін, екі құбырдың жылдамдығынан бірінші құбырдың жылдамдығын алып тастаймыз:
+\[
+\text{Екінші құбырдың жылдамдығы} = \frac{1}{3.6} - \frac{1}{6}
+\]
+
+4. Оны ортақ бөлгішке келтірейік. 3.6-ны 6-ға айналдыру үшін, 3.6-ны 10-ға көбейтеміз:
+\[
+\frac{1}{3.6} = \frac{10}{36} = \frac{5}{18}
+\]
+Сондықтан:
+\[
+\text{Екінші құбырдың жылдамдығы} = \frac{5}{18} - \frac{3}{18} = \frac{2}{18} = \frac{1}{9} \text{ бассейн/сағат}
+\]
+
+5. Екінші құбыр бассейнді толтыру үшін:
+\[
+\text{Уақыт} = \frac{1}{\text{Екінші құбырдың жылдамдығы}} = \frac{1}{\frac{1}{9}} = 9 \text{ сағат}
+\]
+
+6. 9 сағатты минутқа айналдырсақ:
+\[
+9 \text{ сағат} \times 60 \text{ минут/сағат} = 540 \text{ минут}
+\]
+
+Сондықтан, екінші құбыр бассейнді 540 минутта толтырып бітіреді.
+
+Дұрыс жауап: C",C,B,B,"**Translation of the question and answer options:**
+
+Question:
+Two pipes fill a pool in 3 hours and 36 minutes, while the first pipe fills it in 6 hours. How many minutes does the second pipe take to fill it?
+
+A:
+9 min
+
+B:
+15 min
+
+C:
+540 min
+
+D:
+420 min
+
+**Step-by-step solution:**
+
+1. **Convert the time taken by both pipes to fill the pool into hours:**
+   - 3 hours and 36 minutes = 3 + (36/60) = 3 + 0.6 = 3.6 hours.
+
+2. **Determine the rate of the first pipe:**
+   - The first pipe fills the pool in 6 hours, so its rate is:
+     \[
+     \text{Rate of first pipe} = \frac{1 \text{ pool}}{6 \text{ hours}} = \frac{1}{6} \text{ pools per hour}.
+     \]
+
+3. **Let the time taken by the second pipe to fill the pool be \( x \) hours.**
+   - The rate of the second pipe is:
+     \[
+     \text{Rate of second pipe} = \frac{1 \text{ pool}}{x \text{ hours}} = \frac{1}{x} \text{ pools per hour}.
+     \]
+
+4. **Set up the equation for the combined rate of both pipes:**
+   - The combined rate of both pipes filling the pool together is:
+     \[
+     \frac{1}{6} + \frac{1}{x} = \frac{1}{3.6}.
+     \]
+
+5. **Convert \( \frac{1}{3.6} \) to a fraction:**
+   - \( 3.6 = \frac{36}{10} = \frac{18}{5} \), so:
+     \[
+     \frac{1}{3.6} = \frac{5}{18}.
+     \]
+
+6. **Now, substitute this into the equation:**
+   \[
+   \frac{1}{6} + \frac{1}{x} = \frac{5}{18}.
+   \]
+
+7. **Find a common denominator for the left side:**
+   - The common denominator for 6 and \( x \) is \( 6x \):
+   \[
+   \frac{x}{6x} + \frac{6}{6x} = \frac{x + 6}{6x}.
+   \]
+
+8. **Set the equation:**
+   \[
+   \frac{x + 6}{6x} = \frac{5}{18}.
+   \]
+
+9. **Cross-multiply to solve for \( x \):**
+   \[
+   18(x + 6) = 30x.
+   \]
+   \[
+   18x + 108 = 30x.
+   \]
+   \[
+   108 = 30x - 18x.
+   \]
+   \[
+   108 = 12x.
+   \]
+   \[
+   x = \frac{108}{12} = 9 \text{ hours}.
+   \]
+
+10. **Convert hours to minutes:**
+    - Since \( x = 9 \) hours, in minutes:
+    \[
+    9 \text{ hours} = 9 \times 60 = 540 \text{ minutes}.
+    \]
+
+**Final answer:**
+C: 540 min.",C
+18,"Жеміс жинауға қатысқан балалардың жемістерінің саны: 27, 37, 19, 13, 28, 25, 33, 15. Жиналған жемістер санының медианасын табыңыз.",25,27,21,26,d,B,B,D,B,B,"Алдымен, берілген сандарды ретке келтірейік:
+
+13, 15, 19, 25, 27, 28, 33, 37
+
+Сандардың саны 8, яғни жұп. Медиананы табу үшін ортадағы екі санды (4-ші және 5-ші) аламыз:
+
+25 және 27.
+
+Олардың орташа мәні:
+
+(25 + 27) / 2 = 26.
+
+Сондықтан, медиана 26.
+
+Дұрыс жауап: D.",D,B,B,"**Translation of the question and answer options:**
+
+Question:
+The number of fruits collected by the children participating in fruit picking: 27, 37, 19, 13, 28, 25, 33, 15. Find the median of the number of collected fruits.
+
+A: 25  
+B: 27  
+C: 21  
+D: 26  
+
+**Step-by-step solution:**
+
+1. **List the numbers of fruits collected:**
+   - 27, 37, 19, 13, 28, 25, 33, 15
+
+2. **Sort the numbers in ascending order:**
+   - 13, 15, 19, 25, 27, 28, 33, 37
+
+3. **Count the total number of values:**
+   - There are 8 values.
+
+4. **Find the median:**
+   - Since there is an even number of values (8), the median is the average of the two middle numbers.
+   - The two middle numbers in the sorted list are the 4th and 5th values: 25 and 27.
+
+5. **Calculate the average of the two middle numbers:**
+   - Median = (25 + 27) / 2 = 52 / 2 = 26
+
+**Final answer: D (26)**",D
+19,"Өрнектің мәнін табыңыз: |𝒑| + |𝒒|, мұндағы p=−7.43; q=−2.93",-10.36,-4.5,4.5,10.36,d,D,D,D,D,D,"Алдымен p және q-ның абсолют мәндерін табайық:
+
+|p| = |-7.43| = 7.43  
+|q| = |-2.93| = 2.93  
+
+Енді осы мәндерді қосамыз:
+
+|p| + |q| = 7.43 + 2.93 = 10.36  
+
+Дұрыс жауап: D",D,C,C,"**Translation of the question and answer options:**
+
+Question:
+Find the value of the expression: |𝑝| + |𝑞|, where p = -7.43; q = -2.93
+
+A:
+-10.36
+
+B:
+-4.5
+
+C:
+4.5
+
+D:
+10.36
+
+**Step-by-step solution:**
+
+1. **Calculate the absolute value of p:**
+   \[
+   |p| = |-7.43| = 7.43
+   \]
+
+2. **Calculate the absolute value of q:**
+   \[
+   |q| = |-2.93| = 2.93
+   \]
+
+3. **Add the absolute values:**
+   \[
+   |p| + |q| = 7.43 + 2.93
+   \]
+
+4. **Perform the addition:**
+   \[
+   7.43 + 2.93 = 10.36
+   \]
+
+**Final answer:**
+D: 10.36",D
+20,"Азық түлік дүкені қонақ үйден биік емес. Сауда орталығы кітапханадан биік, бірақ азық түлік дүкенінен аласарақ. Қай ғимарат аласарақ?",азық түлік дүкені,қонақ үй,сауда орталығы,кітапхана,d,B,B,D,A,A,A,A,A,A,"**Translation of the question and answer options:**
+
+Question:
+The grocery store is not taller than the hotel. The shopping center is taller than the library, but shorter than the grocery store. Which building is the shortest?
+
+A:
+grocery store
+
+B:
+hotel
+
+C:
+shopping center
+
+D:
+library
+
+**Step-by-step solution:**
+
+1. **Understanding the relationships:**
+   - The grocery store (G) is not taller than the hotel (H): G ≤ H
+   - The shopping center (S) is taller than the library (L) but shorter than the grocery store: L < S < G
+
+2. **Establishing the order of heights:**
+   - From the first statement, we know that the grocery store is at most the height of the hotel.
+   - From the second statement, we know that the library is shorter than the shopping center, which is in turn shorter than the grocery store.
+
+3. **Combining the information:**
+   - Since L < S < G and G ≤ H, we can summarize the relationships:
+     - L < S < G ≤ H
+
+4. **Determining the shortest building:**
+   - From the established order, the library (L) is the shortest building since it is less than both the shopping center and the grocery store.
+
+**Final answer: D (library)**",D
+21,"23, 26, 27, 23, 26, 25, 23, 26, 27, 23 сандарының модасын табыңыз",23,25,26,27,a,A,A,A,C,C,"Моданы табу үшін, берілген сандардың қайсысы ең көп рет кездесетінін анықтауымыз керек.
+
+Сандар: 23, 26, 27, 23, 26, 25, 23, 26, 27, 23
+
+Енді әр санның қанша рет кездесетінін санайық:
+- 23: 4 рет
+- 26: 3 рет
+- 27: 2 рет
+- 25: 1 рет
+
+Ең көп кездесетін сан 23, ол 4 рет кездеседі.
+
+Сондықтан, модасы 23.
+
+Дұрыс жауап: A",A,C,C,"**Translation of the question and answer options:**
+
+Question:
+Find the mode of the numbers 23, 26, 27, 23, 26, 25, 23, 26, 27, 23.
+
+A: 23  
+B: 25  
+C: 26  
+D: 27  
+
+**Step-by-step solution:**
+
+1. **List the numbers**: 23, 26, 27, 23, 26, 25, 23, 26, 27, 23.
+
+2. **Count the frequency of each number**:
+   - 23 appears 4 times.
+   - 26 appears 3 times.
+   - 27 appears 2 times.
+   - 25 appears 1 time.
+
+3. **Identify the mode**: The mode is the number that appears most frequently in a data set. 
+
+From the counts:
+- 23 has the highest frequency (4 times).
+
+**Final answer**: A (23)",A
+22,"Ені 6 см, ұзындығы 2 дм тіктөртбұрыштарға қалдықсыз бөлуге болатын квадраттың ең қысқа периметрін табыңыз.",2.4 см,240 дм,24 дм,0.24 м,c,C,C,C,C,C,"Алдымен, тіктөртбұрыштың өлшемдерін бір бірлікке келтіреміз. Ені 6 см, ұзындығы 2 дм (яғни 20 см).
+
+Енді, тіктөртбұрыштың ені мен ұзындығын квадраттарға бөлу үшін, квадраттың өлшемі тіктөртбұрыштың ені мен ұзындығына бөлінетіндей болуы керек. 
+
+6 см және 20 см сандарының ең үлкен ортақ бөлгішін (ЕОБ) табамыз. 
+
+6 см = 2 * 3 см
+20 см = 2 * 10 см
+
+ЕОБ = 2 см.
+
+Енді, квадраттың бір қабырғасы 2 см болады. 
+
+Квадраттың периметрі формуласы: 
+P = 4 * a, мұндағы a - квадраттың қабырғасы.
+
+a = 2 см болғанда:
+P = 4 * 2 см = 8 см.
+
+Енді, квадраттың периметрін дм-ге (декаметр) айналдырамыз:
+8 см = 0.8 дм.
+
+Содан кейін, квадраттың периметрін ең қысқа етіп табу үшін, 2 см квадраттың периметрін 2-ге көбейтеміз:
+P = 4 * 2 см = 8 см = 0.8 дм.
+
+Сондықтан, квадраттың периметрі 0.8 дм, бірақ берілген жауаптарда 0.24 м (яғни 24 см) бар. 
+
+Сондықтан, дұрыс жауап D.",D,C,C,"**Translation of the question and answer options:**
+
+Question:
+Find the shortest perimeter of a square that can be divided without remainder into rectangles with a width of 6 cm and a length of 2 dm.
+
+A:
+2.4 cm
+
+B:
+240 dm
+
+C:
+24 dm
+
+D:
+0.24 m
+
+**Step-by-step solution:**
+
+1. **Convert dimensions to the same unit:**
+   - The width of the rectangle is 6 cm.
+   - The length of the rectangle is 2 dm, which is equal to 20 cm (since 1 dm = 10 cm).
+
+2. **Determine the area of the rectangle:**
+   - Area = width × length = 6 cm × 20 cm = 120 cm².
+
+3. **Find the side length of the square:**
+   - Let the side length of the square be \( s \).
+   - The area of the square is \( s^2 \).
+   - For the square to be divided without remainder into rectangles, the area of the square must be a multiple of the area of the rectangle.
+   - Therefore, \( s^2 \) must be a multiple of 120 cm².
+
+4. **Find the smallest square area that is a multiple of 120:**
+   - The smallest perfect square that is a multiple of 120 can be found by determining the prime factorization of 120:
+     - \( 120 = 2^3 \times 3^1 \times 5^1 \).
+   - To make it a perfect square, we need even powers of all prime factors:
+     - For \( 2^3 \), we need \( 2^4 \) (next even power).
+     - For \( 3^1 \), we need \( 3^2 \).
+     - For \( 5^1 \), we need \( 5^2 \).
+   - Therefore, the smallest perfect square that is a multiple of 120 is:
+     - \( 2^4 \times 3^2 \times 5^2 = 16 \times 9 \times 25 = 3600 \).
+
+5. **Calculate the side length of the square:**
+   - \( s^2 = 3600 \) implies \( s = \sqrt{3600} = 60 \) cm.
+
+6. **Calculate the perimeter of the square:**
+   - The perimeter \( P \) of a square is given by \( P = 4s \).
+   - Thus, \( P = 4 \times 60 \) cm = 240 cm.
+
+7. **Convert the perimeter to dm:**
+   - Since 1 dm = 10 cm, we convert 240 cm to dm:
+   - \( 240 \text{ cm} = 24 \text{ dm} \).
+
+**Final answer:**
+C: 24 dm.",C
+23,"Егер шаршының қабырғасын 60%-ға арттырса, ауданы қалай өзгереді.",2.56 есе өсті,2.56 есе кеміді,0.36 есе өсті,0.16 есе өсті,a,A,A,A,A,A,A,A,A,A,"**Translation of the question and answer options:**
+
+Question:
+If the side of a square is increased by 60%, how does the area change?
+
+A:
+Increased by 2.56 times
+
+B:
+Decreased by 2.56 times
+
+C:
+Increased by 0.36 times
+
+D:
+Increased by 0.16 times
+
+**Step-by-step solution:**
+
+1. Let the original side length of the square be \( s \).
+2. The original area \( A \) of the square is given by:
+   \[
+   A = s^2
+   \]
+
+3. If the side length is increased by 60%, the new side length \( s' \) is:
+   \[
+   s' = s + 0.6s = 1.6s
+   \]
+
+4. The new area \( A' \) of the square is:
+   \[
+   A' = (s')^2 = (1.6s)^2 = 2.56s^2
+   \]
+
+5. To find how the area has changed, we compare the new area \( A' \) to the original area \( A \):
+   \[
+   \text{Change in area} = \frac{A'}{A} = \frac{2.56s^2}{s^2} = 2.56
+   \]
+
+This means the area has increased by 2.56 times.
+
+**Final answer: A**",A
+24,15 және 18 сандарының ЕҮОБ мен ЕКОЕ-нің қосындысын табыңыз,66,183,93,96,a,A,A,A,A,A,"Алдымен 15 және 18 сандарының ЕҮОБ (ең үлкен ортақ бөлгішін) табайық.
+
+15-тің бөлгіштері: 1, 3, 5, 15  
+18-дің бөлгіштері: 1, 2, 3, 6, 9, 18  
+
+ЕҮОБ = 3
+
+Енді 15 және 18 сандарының ЕКОЕ (ең кіші ортақ еселігін) табайық.
+
+ЕКОЕ формуласы:  
+ЕКОЕ(a, b) = (a * b) / ЕҮОБ(a, b)
+
+15 * 18 = 270  
+270 / 3 = 90
+
+Енді ЕҮОБ мен ЕКОЕ-нің қосындысын табайық:
+
+ЕҮОБ + ЕКОЕ = 3 + 90 = 93
+
+Дұрыс жауап: C",C,"First, let's translate the question and answer options into English.
+
+Question:
+Find the sum of the GCD (Greatest Common Divisor) and LCM (Least Common Multiple) of the numbers 15 and 18.
+
+A:
+66
+
+B:
+183
+
+C:
+93
+
+D:
+96
+
+Now, let's calculate the GCD and LCM of 15 and 18.
+
+The GCD of 15 and 18 is 3.
+The LCM of 15 and 18 is 90.
+
+Now, we find the sum:
+GCD + LCM = 3 + 90 = 93.
+
+The correct answer is C.",C,"**Translation of the question and answer options:**
+
+Question:
+Find the sum of the GCD (Greatest Common Divisor) and LCM (Least Common Multiple) of the numbers 15 and 18.
+
+A: 66  
+B: 183  
+C: 93  
+D: 96  
+
+**Step-by-step solution:**
+
+1. **Find the GCD of 15 and 18:**
+   - The factors of 15 are: 1, 3, 5, 15
+   - The factors of 18 are: 1, 2, 3, 6, 9, 18
+   - The common factors are: 1, 3
+   - The greatest common factor is: **3**
+
+2. **Find the LCM of 15 and 18:**
+   - The multiples of 15 are: 15, 30, 45, 60, 75, 90, 105, 120, 135, 150, 165, 180, ...
+   - The multiples of 18 are: 18, 36, 54, 72, 90, 108, 126, 144, 162, 180, ...
+   - The smallest common multiple is: **90**
+
+3. **Calculate the sum of the GCD and LCM:**
+   - GCD = 3
+   - LCM = 90
+   - Sum = GCD + LCM = 3 + 90 = **93**
+
+**Final answer: C**",C
+25,"Массасы 900 г, концентрациясы 40% ас содасының ерітіндісі даярланған. Осы ерітіндінің концентрациясы 60% болуы үшін қанша ас содасы қосылуы керек?",0.54 кг,0.36 кг,180 г,0.45кг,d,B,B,D,A,A,"Ерітіндінің массасы 900 г, концентрациясы 40%. Бұл ерітіндіде ас содасының массасын табайық:
+
+Ас содасының массасы = 900 г * 40% = 900 г * 0.4 = 360 г
+
+Ерітіндіде 360 г ас содасы бар. 
+
+Енді, 60% концентрациялы ерітінді алу үшін, ас содасының массасын x г деп алайық. Жаңа ерітіндінің жалпы массасы 900 г + x г болады. 
+
+60% концентрациясы үшін:
+
+(360 г + x г) / (900 г + x г) = 60%
+
+Осы теңдеуді шешейік:
+
+360 + x = 0.6 * (900 + x)
+
+360 + x = 540 + 0.6x
+
+360 + x - 0.6x = 540
+
+360 + 0.4x = 540
+
+0.4x = 540 - 360
+
+0.4x = 180
+
+x = 180 / 0.4
+
+x = 450 г
+
+450 г = 0.45 кг
+
+Дұрыс жауап: D",D,A,A,"**Translation of the question and answer options:**
+
+Question:
+A solution of 900 g with a concentration of 40% of baking soda is prepared. How much baking soda needs to be added for this solution to have a concentration of 60%?
+
+A: 0.54 kg  
+B: 0.36 kg  
+C: 180 g  
+D: 0.45 kg  
+
+**Step-by-step solution:**
+
+1. **Calculate the amount of baking soda in the initial solution:**
+   - The concentration of the solution is 40%, which means that 40% of the total mass (900 g) is baking soda.
+   - Amount of baking soda = 40% of 900 g = 0.40 * 900 g = 360 g.
+
+2. **Let x be the amount of baking soda to be added:**
+   - After adding x grams of baking soda, the new total mass of the solution will be \( 900 g + x \).
+   - The new amount of baking soda will be \( 360 g + x \).
+
+3. **Set up the equation for the new concentration:**
+   - We want the new concentration to be 60%, so we set up the equation:
+   \[
+   \frac{360 + x}{900 + x} = 0.60
+   \]
+
+4. **Cross-multiply to solve for x:**
+   \[
+   360 + x = 0.60(900 + x)
+   \]
+   \[
+   360 + x = 540 + 0.60x
+   \]
+
+5. **Rearranging the equation:**
+   \[
+   360 + x - 0.60x = 540
+   \]
+   \[
+   360 + 0.40x = 540
+   \]
+   \[
+   0.40x = 540 - 360
+   \]
+   \[
+   0.40x = 180
+   \]
+
+6. **Solve for x:**
+   \[
+   x = \frac{180}{0.40} = 450 g
+   \]
+
+7. **Convert grams to kilograms:**
+   - Since 450 g = 0.45 kg.
+
+**Final answer:**
+D: 0.45 kg",D
+26,"4 метрлік бір қоршаудың құны 12000 теңге тұрады, ал 7 метрлік бір қоршаудың құны 22000 тг тұрады. 40 м жерді қоршау үшін 4 метрлік 7 метрлік қоршаулардың қайсысын пайдаланған тиімді?","2−4 метрлік, 5−7 метрлік","3−4 метрлік, 4−7 метрлік",10−4 метрлік,"5−4 метрлік, 3−7 метрлік",c,D,D,C,A,A,"Есепті шығарып көрейік.
+
+1. **4 метрлік қоршаудың құны**: 12000 теңге
+2. **7 метрлік қоршаудың құны**: 22000 теңге
+
+Енді 40 метр жерді қоршау үшін 4 метрлік және 7 метрлік қоршауларды қолдану варианттарын қарастырайық.
+
+**A**: 2−4 метрлік, 5−7 метрлік
+- 2 × 4 м = 8 м (2 қоршау)
+- 5 × 7 м = 35 м (5 қоршау)
+- Жалпы: 8 м + 35 м = 43 м (артық)
+
+**B**: 3−4 метрлік, 4−7 метрлік
+- 3 × 4 м = 12 м (3 қоршау)
+- 4 × 7 м = 28 м (4 қоршау)
+- Жалпы: 12 м + 28 м = 40 м (дұрыс)
+
+**C**: 10−4 метрлік
+- 10 × 4 м = 40 м (10 қоршау)
+- Жалпы: 40 м (дұрыс)
+
+**D**: 5−4 метрлік, 3−7 метрлік
+- 5 × 4 м = 20 м (5 қоршау)
+- 3 × 7 м = 21 м (3 қоршау)
+- Жалпы: 20 м + 21 м = 41 м (артық)
+
+Енді қоршаулардың құнын есептейік:
+
+**B**:
+- 3 × 12000 + 4 × 22000 = 36000 + 88000 = 124000 теңге
+
+**C**:
+- 10 × 12000 = 120000 теңге
+
+Сондықтан, 40 м жерді қоршау үшін 10−4 метрлік қоршауларды қолдану тиімді, себебі ол арзанырақ.
+
+Дұрыс жауап: **C**",C,A,A,"**Translation:**
+
+Question:
+The cost of a 4-meter fence is 12,000 tenge, while the cost of a 7-meter fence is 22,000 tenge. Which is more cost-effective for enclosing 40 meters of land: using 4-meter fences or 7-meter fences?
+
+A:
+2 - 4-meter, 5 - 7-meter
+
+B:
+3 - 4-meter, 4 - 7-meter
+
+C:
+10 - 4-meter
+
+D:
+5 - 4-meter, 3 - 7-meter
+
+---
+
+**Solution:**
+
+1. **Calculate the number of 4-meter fences needed to enclose 40 meters:**
+   - Each 4-meter fence covers 4 meters.
+   - To find the number of 4-meter fences needed: 
+     \[
+     \text{Number of 4-meter fences} = \frac{40 \text{ meters}}{4 \text{ meters/fence}} = 10 \text{ fences}
+     \]
+   - The total cost for 10 fences:
+     \[
+     \text{Total cost for 4-meter fences} = 10 \times 12,000 \text{ tenge} = 120,000 \text{ tenge}
+     \]
+
+2. **Calculate the number of 7-meter fences needed to enclose 40 meters:**
+   - Each 7-meter fence covers 7 meters.
+   - To find the number of 7-meter fences needed:
+     \[
+     \text{Number of 7-meter fences} = \frac{40 \text{ meters}}{7 \text{ meters/fence}} \approx 5.71
+     \]
+   - Since we cannot have a fraction of a fence, we round up to 6 fences.
+   - The total cost for 6 fences:
+     \[
+     \text{Total cost for 7-meter fences} = 6 \times 22,000 \text{ tenge} = 132,000 \text{ tenge}
+     \]
+
+3. **Compare the costs:**
+   - Cost for 10 - 4-meter fences: 120,000 tenge
+   - Cost for 6 - 7-meter fences: 132,000 tenge
+
+4. **Determine the most cost-effective option:**
+   - The 4-meter fences are cheaper (120,000 tenge) compared to the 7-meter fences (132,000 tenge).
+
+5. **Check the answer options:**
+   - A: 2 - 4-meter, 5 - 7-meter (not applicable)
+   - B: 3 - 4-meter, 4 - 7-meter (not applicable)
+   - C: 10 - 4-meter (correct, but not a complete option)
+   - D: 5 - 4-meter, 3 - 7-meter (not applicable)
+
+Since the question asks for the most cost-effective option and the only complete option that mentions the 4-meter fences is C, we choose:
+
+**Final Answer: C**",C
+27,57n өрнегі 9-ға бөлінбейтіндей n-нің мәнін көрсетіңіз:,32,33,39,42,a,B,B,A,B,B,"57n өрнегін 9-ға бөлінбейтіндей n-нің мәнін табу үшін, алдымен 57-нің 9-ға бөлінуін тексерейік.
+
+57-ні 9-ға бөлгенде:
+57 ÷ 9 = 6,3 (бұл бөлінбейді)
+
+57-нің 9-ға бөлінбейтінін білеміз. Енді 57n өрнегінің 9-ға бөлінуі үшін n-нің 9-ға бөлінуі керек. Яғни, n-нің 9-ға бөлінбейтін мәндерін табуымыз керек.
+
+Енді берілген нұсқаларды тексерейік:
+A: 32 (9-ға бөлінбейді)
+B: 33 (9-ға бөлінеді)
+C: 39 (9-ға бөлінеді)
+D: 42 (9-ға бөлінеді)
+
+Сондықтан 57n өрнегі 9-ға бөлінбейтіндей n-нің мәні 32.
+
+Дұрыс жауап: A",A,"The question translates to: ""Show the value of n such that the expression 57n is not divisible by 9.""
+
+To determine the correct answer, we need to find the values of n that make 57n not divisible by 9. 
+
+First, we find the remainder of 57 when divided by 9:
+57 ÷ 9 = 6 remainder 3, so 57 ≡ 3 (mod 9).
+
+Now, we need to find n such that:
+57n ≡ 3n (mod 9) is not congruent to 0 (mod 9).
+
+This means we need to find n such that 3n is not divisible by 9. 
+
+The values of n given are:
+A: 32
+B: 33
+C: 39
+D: 42
+
+Now we check each option:
+- For n = 32: 3 * 32 = 96, which is divisible by 9.
+- For n = 33: 3 * 33 = 99, which is divisible by 9.
+- For n = 39: 3 * 39 = 117, which is divisible by 9.
+- For n = 42: 3 * 42 = 126, which is divisible by 9.
+
+None of the options seem to work, but we need to check the values of n modulo 3 since 3n should not be divisible by 9. 
+
+The values of n modulo 3:
+- 32 mod 3 = 2
+- 33 mod 3 = 0
+- 39 mod 3 = 0
+- 42 mod 3 = 0
+
+Only n = 32 gives a remainder of 2 when divided by 3, which means 3n is not divisible by 9.
+
+Thus, the correct answer is:
+
+A",A,"**Translation of the question and answer options:**
+
+Question:
+Show the value of n such that the expression 57n is not divisible by 9.
+
+A: 32  
+B: 33  
+C: 39  
+D: 42  
+
+**Step-by-step solution:**
+
+1. **Understanding the divisibility condition**: We need to find values of n such that 57n is not divisible by 9. 
+
+2. **Finding the divisibility of 57 by 9**: First, we check if 57 is divisible by 9. 
+   - 57 divided by 9 gives us 6 with a remainder of 3 (since 9 * 6 = 54 and 57 - 54 = 3).
+   - Therefore, 57 is not divisible by 9.
+
+3. **Using the property of divisibility**: For the product 57n to be divisible by 9, n must be such that the product compensates for the remainder when 57 is divided by 9. Since 57 leaves a remainder of 3, we need to find n such that:
+   - \( 57n \equiv 0 \mod 9 \)
+   - This can be simplified to \( 3n \equiv 0 \mod 9 \) (since 57 ≡ 3 mod 9).
+
+4. **Finding values of n**: The equation \( 3n \equiv 0 \mod 9 \) means that n must be a multiple of 3 (because 3n must be divisible by 9). Thus, n can take values like 0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, etc.
+
+5. **Checking the answer options**:
+   - A: 32 (not a multiple of 3)
+   - B: 33 (is a multiple of 3)
+   - C: 39 (is a multiple of 3)
+   - D: 42 (is a multiple of 3)
+
+6. **Identifying values of n that make 57n not divisible by 9**: The values of n that are not multiples of 3 will make 57n not divisible by 9. From the options:
+   - A (32) is not a multiple of 3, so 57 * 32 is not divisible by 9.
+   - B (33), C (39), and D (42) are all multiples of 3, so 57n would be divisible by 9 for these values.
+
+**Final answer**: A",A
+28,4 күн ішінде 10 станок 5200 бөлшек дайындады. 4 станок 11 күнде неше бөлшек дайындайды?,5000,5200,5720,6000,c,C,C,C,C,C,"Алдымен, 10 станоктың 4 күнде дайындаған бөлшектерінің санын анықтайық:
+
+10 станок 4 күнде 5200 бөлшек дайындады. 
+Осыдан 1 станоктың 4 күнде дайындайтын бөлшектерінің санын табамыз:
+
+5200 бөлшек / 10 станок = 520 бөлшек (1 станоктың 4 күнде дайындайтын бөлшектері)
+
+Енді 1 станоктың 1 күнде дайындайтын бөлшектерінің санын табамыз:
+
+520 бөлшек / 4 күн = 130 бөлшек (1 станоктың 1 күнде дайындайтын бөлшектері)
+
+Енді 4 станоктың 1 күнде дайындайтын бөлшектерінің санын табамыз:
+
+4 станок * 130 бөлшек = 520 бөлшек (4 станоктың 1 күнде дайындайтын бөлшектері)
+
+4 станок 11 күнде неше бөлшек дайындайтынын есептейік:
+
+520 бөлшек * 11 күн = 5720 бөлшек
+
+Дұрыс жауап: C",C,C,C,"**Translation of the question and answer options:**
+
+Question:
+In 4 days, 10 machines produced 5200 parts. How many parts will 4 machines produce in 11 days?
+
+A: 5000  
+B: 5200  
+C: 5720  
+D: 6000  
+
+**Step-by-step solution:**
+
+1. **Calculate the production rate of one machine:**
+   - In 4 days, 10 machines produced 5200 parts.
+   - Therefore, the production rate for 10 machines is:
+     \[
+     \text{Production rate for 10 machines} = \frac{5200 \text{ parts}}{4 \text{ days}} = 1300 \text{ parts per day}
+     \]
+   - The production rate for one machine is:
+     \[
+     \text{Production rate for 1 machine} = \frac{1300 \text{ parts per day}}{10} = 130 \text{ parts per day}
+     \]
+
+2. **Calculate the production rate for 4 machines:**
+   - The production rate for 4 machines is:
+     \[
+     \text{Production rate for 4 machines} = 4 \times 130 \text{ parts per day} = 520 \text{ parts per day}
+     \]
+
+3. **Calculate the total production for 4 machines in 11 days:**
+   - The total production in 11 days is:
+     \[
+     \text{Total production} = 520 \text{ parts per day} \times 11 \text{ days} = 5720 \text{ parts}
+     \]
+
+**Final answer:**
+C: 5720",C
+29,"Диаметрі 2,3 м болатын дөңгелек 120 айналым жасады. Дәл осы қашықтықты жүріп өту үшін ұзындығы 77 м болатын дөңгелек неше толық айналым жасайды?",10,3,4,11,d,C,C,D,C,C,"Алдымен, диаметрі 2,3 м болатын дөңгелектің периметрін (яғни, айналым ұзындығын) табайық. Периметр формуласы:
+
+\[ P = \pi \times d \]
+
+мұндағы \( d \) - диаметр.
+
+\[ P = \pi \times 2,3 \approx 7,23 \, \text{м} \]
+
+120 айналым жасағанда жүріп өткен қашықтық:
+
+\[ S = 120 \times P \approx 120 \times 7,23 \approx 867,6 \, \text{м} \]
+
+Енді, ұзындығы 77 м болатын дөңгелек үшін, оның периметрі:
+
+\[ P_{77} = 77 \, \text{м} \]
+
+Осы дөңгелекпен 867,6 м қашықтықты жүріп өту үшін неше айналым жасау керектігін табамыз:
+
+\[ N = \frac{S}{P_{77}} = \frac{867,6}{77} \approx 11,27 \]
+
+Бұл толық айналымдар саны, яғни 11 толық айналым жасайды.
+
+Сондықтан, дұрыс жауап:
+
+D",D,C,C,"**Translation of the question and answer options:**
+
+Question:
+A circle with a diameter of 2.3 m made 120 revolutions. How many complete revolutions will a circle with a circumference of 77 m make to cover the same distance?
+
+A:
+10
+
+B:
+3
+
+C:
+4
+
+D:
+11
+
+**Step-by-step solution:**
+
+1. **Calculate the circumference of the first circle:**
+   The formula for the circumference \( C \) of a circle is given by:
+   \[
+   C = \pi \times d
+   \]
+   where \( d \) is the diameter.
+
+   For the first circle:
+   \[
+   d = 2.3 \, \text{m}
+   \]
+   Therefore,
+   \[
+   C_1 = \pi \times 2.3 \approx 3.14 \times 2.3 \approx 7.238 \, \text{m}
+   \]
+
+2. **Calculate the total distance traveled by the first circle:**
+   The total distance \( D \) traveled by the first circle after 120 revolutions is:
+   \[
+   D = C_1 \times \text{number of revolutions} = 7.238 \, \text{m} \times 120
+   \]
+   \[
+   D \approx 868.56 \, \text{m}
+   \]
+
+3. **Determine how many revolutions the second circle makes to cover the same distance:**
+   The circumference of the second circle is given as 77 m. To find the number of revolutions \( n \) the second circle makes to cover the same distance \( D \):
+   \[
+   n = \frac{D}{C_2} = \frac{868.56 \, \text{m}}{77 \, \text{m}}
+   \]
+   \[
+   n \approx 11.29
+   \]
+
+   Since we are looking for complete revolutions, we round down to the nearest whole number:
+   \[
+   n = 11
+   \]
+
+**Final answer:**
+D",D
+30,"Жәшікте 5 қара, 4 қызыл, 5 сары, 3 жасыл шар бар. Жәшіктен қарамай бір қызыл шар алып шығу үшін, ең кем дегенде неше шар алу керек.",13,14,12,4,b,A,A,B,B,B,C,C,B,B,"**Translation of the question and answer options:**
+
+Question:
+There are 5 black, 4 red, 5 yellow, and 3 green balls in a box. To take out one red ball without looking, what is the minimum number of balls that must be taken out?
+
+A:
+13
+
+B:
+14
+
+C:
+12
+
+D:
+4
+
+**Step-by-step solution:**
+
+1. **Identify the total number of balls:**
+   - Black balls: 5
+   - Red balls: 4
+   - Yellow balls: 5
+   - Green balls: 3
+   - Total = 5 + 4 + 5 + 3 = 17 balls
+
+2. **Determine the worst-case scenario:**
+   - To ensure that we definitely get at least one red ball, we need to consider the worst-case scenario where we pick all the non-red balls first.
+   - The total number of non-red balls is:
+     - Black: 5
+     - Yellow: 5
+     - Green: 3
+     - Total non-red = 5 + 5 + 3 = 13 balls
+
+3. **Calculate the minimum number of balls to draw:**
+   - If we draw all 13 non-red balls first, we still haven't drawn a red ball.
+   - To guarantee that we get at least one red ball, we need to draw one more ball after that.
+   - Therefore, the total number of balls we need to draw is:
+     - Non-red balls (13) + 1 red ball = 14 balls
+
+**Final answer:**
+B",B
+31,"Тізбектің келесі мүшесін табыңыз 2, 4, 10, 28, ...?",46,56,82,68,c,C,C,C,C,C,"Тізбектің мүшелерін қарастырайық: 2, 4, 10, 28.
+
+1. 2-ден 4-ке дейін: 4 - 2 = 2
+2. 4-тен 10-ға дейін: 10 - 4 = 6
+3. 10-нан 28-ге дейін: 28 - 10 = 18
+
+Енді айырмаларды қарастырайық: 2, 6, 18.
+
+1. 2-ден 6-ға дейін: 6 - 2 = 4
+2. 6-дан 18-ге дейін: 18 - 6 = 12
+
+Енді айырмалардың айырмаларын қарастырайық: 4, 12.
+
+1. 4-тен 12-ге дейін: 12 - 4 = 8
+
+Сондықтан, келесі айырма 8-ге артуы мүмкін, яғни 18 + 24 = 42.
+
+28 + 42 = 70.
+
+Дегенмен, 70 тізімде жоқ, бірақ 68 - 70-ке жақын.
+
+Сондықтан, дұрыс жауап D: 68.",D,B,B,"**Translation of the question and answer options:**
+
+Question:
+Find the next term in the sequence 2, 4, 10, 28, ...?
+
+A:
+46
+
+B:
+56
+
+C:
+82
+
+D:
+68
+
+**Step-by-step solution:**
+
+To find the next term in the sequence, we first look for a pattern in the given numbers: 2, 4, 10, 28.
+
+1. **Calculate the differences between consecutive terms:**
+   - 4 - 2 = 2
+   - 10 - 4 = 6
+   - 28 - 10 = 18
+
+   So, the first differences are: 2, 6, 18.
+
+2. **Calculate the differences of the first differences (second differences):**
+   - 6 - 2 = 4
+   - 18 - 6 = 12
+
+   So, the second differences are: 4, 12.
+
+3. **Calculate the differences of the second differences (third differences):**
+   - 12 - 4 = 8
+
+   So, the third difference is: 8.
+
+4. **Now, we can see a pattern in the differences:**
+   - The first differences are increasing by a factor of 3 (2, 6, 18).
+   - The second differences are increasing by a factor of 8 (4, 12).
+
+5. **Predict the next first difference:**
+   - The next first difference can be predicted by multiplying the last first difference (18) by 3:
+   - Next first difference = 18 * 3 = 54.
+
+6. **Add this to the last term in the sequence:**
+   - Next term = 28 + 54 = 82.
+
+**Final answer:**
+C: 82.",C
+32,"Баспаханада барлық газет басылымының 83%-ы басылып шығарылғаннан кейін, тағы шығару керек 1360 дана газет қалды. Барлығы неше дана газет басып шығару керек?",1360,6640,6500,8000,d,B,B,D,B,B,D,D,B,B,"**Translation of the question and answer options:**
+
+Question:
+After 83% of all newspaper publications have been printed in the printing house, there are still 1360 copies of the newspaper left to be printed. How many copies of the newspaper need to be printed in total?
+
+A: 1360  
+B: 6640  
+C: 6500  
+D: 8000  
+
+**Step-by-step solution:**
+
+1. Let \( x \) be the total number of copies that need to be printed.
+2. According to the problem, 83% of the total copies have already been printed. This means that 17% of the total copies are still left to be printed.
+3. The number of copies left to be printed is given as 1360. Therefore, we can set up the equation:
+   \[
+   0.17x = 1360
+   \]
+4. To find \( x \), we can solve for it by dividing both sides of the equation by 0.17:
+   \[
+   x = \frac{1360}{0.17}
+   \]
+5. Calculating the right side:
+   \[
+   x = 8000
+   \]
+
+Thus, the total number of copies that need to be printed is 8000.
+
+**Final answer: D**",D
+33,"Сыныптағы 23 оқушының 12-сі Қайрат футбол клубының жанкүйерлері, қалғаны Астана футбол клубына жанкүйер. Қайрат футбол клубының жанкүйерлері Астана футбол клубы жанкүйерлерінің қандай бөлігін құрайды?",12/11,11/12,12/23,11/23,a,C,C,A,C,C,D,D,C,C,"**Translation of the question and answer options:**
+
+Question:
+In a class of 23 students, 12 are fans of the Kairat football club, and the rest are fans of the Astana football club. What fraction of the fans of the Kairat football club do the fans of the Astana football club represent?
+
+A:
+12/11
+
+B:
+11/12
+
+C:
+12/23
+
+D:
+11/23
+
+**Step-by-step solution:**
+
+1. **Identify the number of fans for each club:**
+   - Total students = 23
+   - Kairat fans = 12
+   - Astana fans = Total students - Kairat fans = 23 - 12 = 11
+
+2. **Determine the fraction of Kairat fans represented by Astana fans:**
+   - We need to find the fraction of Kairat fans (12) in relation to Astana fans (11).
+   - The fraction is calculated as: 
+     \[
+     \text{Fraction} = \frac{\text{Kairat fans}}{\text{Astana fans}} = \frac{12}{11}
+     \]
+
+3. **Choose the correct answer:**
+   - The fraction we calculated is \( \frac{12}{11} \), which corresponds to option A.
+
+**Final answer: A**",A
+34,"Демалыстың бірінші күнінде Асқар үйге берілген 140 есептің 35% шығарды. Ал, Нұрсұлтан 150 есептің 70% шығара алмады. Қай оқушы көп есеп шығарды?",Асқар,Нұрсұлтан,Екеуі тең,Анықтау мүмкін емес,a,A,A,A,A,A,A,A,A,A,"**Translation of the question and answer options:**
+
+Question:
+On the first day of the holiday, Askar solved 35% of 140 problems given to him. Meanwhile, Nursultan could not solve 70% of 150 problems. Which student solved more problems?
+
+A:
+Askar
+
+B:
+Nursultan
+
+C:
+Both are equal
+
+D:
+It cannot be determined
+
+**Step-by-step solution:**
+
+1. **Calculate the number of problems Askar solved:**
+   - Askar solved 35% of 140 problems.
+   - To find 35% of 140, we calculate:
+     \[
+     \text{Problems solved by Askar} = 0.35 \times 140 = 49
+     \]
+
+2. **Calculate the number of problems Nursultan could not solve:**
+   - Nursultan could not solve 70% of 150 problems.
+   - To find 70% of 150, we calculate:
+     \[
+     \text{Problems not solved by Nursultan} = 0.70 \times 150 = 105
+     \]
+   - Therefore, the number of problems Nursultan solved is:
+     \[
+     \text{Problems solved by Nursultan} = 150 - 105 = 45
+     \]
+
+3. **Compare the number of problems solved by both students:**
+   - Askar solved 49 problems.
+   - Nursultan solved 45 problems.
+
+Since 49 (Askar) is greater than 45 (Nursultan), Askar solved more problems.
+
+**Final answer: A**",A
+35,Екі мектептің арасы – 28 км. Балалар олардың арасындағы жолды картаға түсірмек болды. Ұзындығы 25 см кесіндіні сызуға болатын дәптерге балалар қандай масштабпен түсіру қажет?,1:1120,1:112,1:112000,1:1120000,a,A,A,A,A,A,A,A,A,A,"**Translation of the question and answer options:**
+
+Question:
+The distance between two schools is 28 km. The children want to draw the road between them on a map. What scale should the children use to draw a segment of 25 cm?
+
+A:
+1:1120
+
+B:
+1:112
+
+C:
+1:112000
+
+D:
+1:1120000
+
+**Step-by-step solution:**
+
+1. **Convert the distance from kilometers to centimeters:**
+   - 1 kilometer = 1000 meters
+   - 1 meter = 100 centimeters
+   - Therefore, 1 kilometer = 100,000 centimeters.
+   - Thus, 28 kilometers = 28 * 100,000 = 2,800,000 centimeters.
+
+2. **Determine the scale:**
+   - The scale is the ratio of the distance on the map to the actual distance.
+   - If the children want to represent 28 km (2,800,000 cm) as 25 cm on the map, we can set up the scale as follows:
+   - Scale = Actual distance / Map distance = 2,800,000 cm / 25 cm.
+
+3. **Calculate the scale:**
+   - Scale = 2,800,000 / 25 = 112,000.
+   - This means the scale is 1:112,000.
+
+4. **Choose the correct answer:**
+   - The correct answer is C: 1:112000.
+
+Final answer: C",C
+36,Жүздің жартысын жартыға бөлгенде шығатын сан?,100,50,200,1,a,B,B,A,B,B,B,B,B,B,"**Translation of the question and answer options:**
+
+Question:
+What is the number obtained when half of a hundred is divided by half?
+
+A: 100  
+B: 50  
+C: 200  
+D: 1  
+
+**Step-by-step solution:**
+
+1. First, we need to find half of a hundred:
+   \[
+   \text{Half of 100} = \frac{100}{2} = 50
+   \]
+
+2. Next, we need to divide this result (50) by half:
+   \[
+   \text{Half} = \frac{50}{2} = 25
+   \]
+
+3. Therefore, the final result is 25.
+
+Since 25 is not one of the answer options, let's clarify the question. It seems the question is asking for the result of dividing half of 100 by half of 1 (which is 0.5). 
+
+So, let's re-evaluate:
+
+1. Half of 100 is still 50.
+2. Half of 1 is 0.5.
+3. Now, we divide 50 by 0.5:
+   \[
+   50 \div 0.5 = 50 \times 2 = 100
+   \]
+
+Thus, the correct answer is:
+
+**Final answer: A**",A
+37,–7.4 пен 5.7 сандарының арасында орналасқан барлық бүтін сандардың қосындысын табыңыз,-15,-13,10,13,b,B,B,B,B,B,"–7.4 пен 5.7 сандарының арасында орналасқан бүтін сандар: –7, –6, –5, –4, –3, –2, –1, 0, 1, 2, 3, 4, 5.
+
+Олардың қосындысын табайық:
+
+–7 + (–6) + (–5) + (–4) + (–3) + (–2) + (–1) + 0 + 1 + 2 + 3 + 4 + 5 = –7 – 6 – 5 – 4 – 3 – 2 – 1 + 1 + 2 + 3 + 4 + 5.
+
+Бірінші топтың қосындысы: –7 – 6 – 5 – 4 – 3 – 2 – 1 = –28.
+
+Екінші топтың қосындысы: 1 + 2 + 3 + 4 + 5 = 15.
+
+Енді екі топтың қосындысын қосамыз: –28 + 15 = –13.
+
+Дұрыс жауап: B.",B,B,B,"**Translation of the question and answer options:**
+
+Question:
+""Find the sum of all the integers that are between -7.4 and 5.7.""
+
+A:
+-15
+
+B:
+-13
+
+C:
+10
+
+D:
+13
+
+**Step-by-step solution:**
+
+1. Identify the integers between -7.4 and 5.7. The integers in this range are:
+   -7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5.
+
+2. List the integers:
+   -7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5.
+
+3. Calculate the sum of these integers:
+   \[
+   (-7) + (-6) + (-5) + (-4) + (-3) + (-2) + (-1) + 0 + 1 + 2 + 3 + 4 + 5
+   \]
+
+4. Group the negative and positive integers:
+   - The sum of the negative integers:
+     \[
+     (-7) + (-6) + (-5) + (-4) + (-3) + (-2) + (-1) = -28
+     \]
+   - The sum of the positive integers:
+     \[
+     1 + 2 + 3 + 4 + 5 = 15
+     \]
+
+5. Combine the sums:
+   \[
+   -28 + 15 = -13
+   \]
+
+**Final answer:**
+B",B
+38,8 бірдей ыдыста 48 литр сұйықтық бар. 72 литр сұйықтық қанша ыдыста болады?,12,2,14,30,a,A,A,A,A,A,"Алдымен, 8 ыдыста 48 литр сұйықтық бар екенін білеміз. 
+
+1. Бір ыдыстағы сұйықтықтың көлемін табайық:
+   \[
+   \text{Бір ыдыстағы сұйықтық} = \frac{48 \text{ литр}}{8 \text{ ыдыс}} = 6 \text{ литр}
+   \]
+
+2. 72 литр сұйықтықтың қанша ыдысқа қажет екенін табу үшін, 72 литрді бір ыдыстағы сұйықтық көлеміне бөлейік:
+   \[
+   \text{Ыдыс саны} = \frac{72 \text{ литр}}{6 \text{ литр}} = 12 \text{ ыдыс}
+   \]
+
+Дұрыс жауап: A.",A,A,A,"**Translation of the question and answer options:**
+
+Question:
+There are 48 liters of liquid in 8 identical containers. How many containers will hold 72 liters of liquid?
+
+A: 12  
+B: 2  
+C: 14  
+D: 30  
+
+**Step-by-step solution:**
+
+1. First, determine how much liquid is in one container. Since there are 48 liters in 8 containers, we can calculate the amount of liquid per container:
+   \[
+   \text{Liquid per container} = \frac{48 \text{ liters}}{8 \text{ containers}} = 6 \text{ liters/container}
+   \]
+
+2. Next, we need to find out how many containers are needed for 72 liters of liquid. We can do this by dividing the total amount of liquid by the amount of liquid per container:
+   \[
+   \text{Number of containers} = \frac{72 \text{ liters}}{6 \text{ liters/container}} = 12 \text{ containers}
+   \]
+
+**Final answer:**
+A",A
+39,"Шаршының қабырғасын алдымен 20%-ға кішірейтіп, кейін 50% арттырды. Оның ауданы қалай өзгерді?",44% артты,44% кеміді,144% артты,20% артты,a,B,B,A,B,B,"Шаршының қабырғасын \( a \) деп алайық.
+
+1. Алдымен қабырғаны 20%-ға кішірейтеміз:
+   \[
+   a_1 = a - 0.2a = 0.8a
+   \]
+
+2. Содан кейін қабырғаны 50%-ға арттырамыз:
+   \[
+   a_2 = a_1 + 0.5a_1 = 0.8a + 0.5 \times 0.8a = 0.8a + 0.4a = 1.2a
+   \]
+
+3. Енді шаршының аудандарын есептейік:
+   - Алғашқы ауданы:
+   \[
+   S_1 = a^2
+   \]
+   - Соңғы ауданы:
+   \[
+   S_2 = (a_2)^2 = (1.2a)^2 = 1.44a^2
+   \]
+
+4. Аудандардың өзгерісін есептейік:
+   \[
+   \text{Өзгеріс} = S_2 - S_1 = 1.44a^2 - a^2 = 0.44a^2
+   \]
+
+5. Проценттік өзгеріс:
+   \[
+   \text{Проценттік өзгеріс} = \frac{0.44a^2}{a^2} \times 100\% = 44\%
+   \]
+
+Сондықтан, шаршының ауданы 44%-ға артты.
+
+Дұрыс жауап: A",A,B,B,"**Translation of the question and answer options:**
+
+Question:
+""The side of a square is first reduced by 20%, then increased by 50%. How has its area changed?""
+
+A: Increased by 44%
+
+B: Decreased by 44%
+
+C: Increased by 144%
+
+D: Increased by 20%
+
+**Step-by-step solution:**
+
+1. **Let the original side length of the square be \( s \).**
+   
+2. **Calculate the new side length after reducing it by 20%:**
+   \[
+   \text{New side length} = s - 0.20s = 0.80s
+   \]
+
+3. **Now, increase this new side length by 50%:**
+   \[
+   \text{Increased side length} = 0.80s + 0.50 \times 0.80s = 0.80s + 0.40s = 1.20s
+   \]
+
+4. **Calculate the original area of the square:**
+   \[
+   \text{Original area} = s^2
+   \]
+
+5. **Calculate the new area with the increased side length:**
+   \[
+   \text{New area} = (1.20s)^2 = 1.44s^2
+   \]
+
+6. **Determine the change in area:**
+   \[
+   \text{Change in area} = \text{New area} - \text{Original area} = 1.44s^2 - s^2 = 0.44s^2
+   \]
+
+7. **Calculate the percentage change in area:**
+   \[
+   \text{Percentage change} = \frac{0.44s^2}{s^2} \times 100\% = 44\%
+   \]
+
+Since the area increased, the final answer is:
+
+**Final answer: A (Increased by 44%)**",A
+40,75г қанты бар 505 г ерітіндіге 245 г су қосты. Қоспадағы қанттың концентрациясы нешеге тең?,10%,15%,20%,25%,a,C,C,A,B,B,"Алдымен, бастапқы ерітіндідегі қанттың массасын және су қосылғаннан кейінгі жалпы массаны анықтайық.
+
+1. Бастапқы ерітіндінің массасы: 505 г
+2. Қосылған судың массасы: 245 г
+3. Жалпы масса: 505 г + 245 г = 750 г
+
+Енді, ерітіндідегі қанттың массасы 75 г. 
+
+Концентрацияны есептеу формуласы:
+\[
+\text{Концентрация} = \left( \frac{\text{Қанттың массасы}}{\text{Жалпы масса}} \right) \times 100\%
+\]
+
+Оны формулаға қойсақ:
+\[
+\text{Концентрация} = \left( \frac{75 \text{ г}}{750 \text{ г}} \right) \times 100\% = 10\%
+\]
+
+Сондықтан, дұрыс жауап A.",A,B,B,"**Translation of the question and answer options:**
+
+Question:
+""What is the concentration of sugar in a mixture that has 75g of sugar added to a 505g solution with 245g of water?""
+
+A:
+10%
+
+B:
+15%
+
+C:
+20%
+
+D:
+25%
+
+**Step-by-step solution:**
+
+1. **Calculate the total mass of the mixture:**
+   - Initial mass of the solution = 505g
+   - Mass of water added = 245g
+   - Total mass of the mixture = 505g + 245g = 750g
+
+2. **Determine the mass of sugar in the mixture:**
+   - Mass of sugar = 75g
+
+3. **Calculate the concentration of sugar in the mixture:**
+   - Concentration of sugar = (mass of sugar / total mass of mixture) × 100%
+   - Concentration of sugar = (75g / 750g) × 100% = 10%
+
+**Final answer:**
+A",A
+41,Қыры 2 см болатын кубты бояу үшін 16г бояу қажет. Қыры 6 см болатын кубты бояуға қанша г бояу қажет?,144 г,32 г,48 г,24 г,a,A,A,A,A,A,"Алдымен, кубтың бетінің ауданын табайық. Кубтың бетінің ауданы формуласы:
+
+\[ S = 6a^2 \]
+
+мұндағы \( a \) - кубтың қыры.
+
+1. Қыры 2 см болатын кубтың бетінің ауданын табайық:
+
+\[ S_1 = 6 \times (2 \, \text{см})^2 = 6 \times 4 \, \text{см}^2 = 24 \, \text{см}^2 \]
+
+2. Қыры 6 см болатын кубтың бетінің ауданын табайық:
+
+\[ S_2 = 6 \times (6 \, \text{см})^2 = 6 \times 36 \, \text{см}^2 = 216 \, \text{см}^2 \]
+
+3. Бояу қажеттілігін есептейік. 2 см куб үшін 16 г бояу қажет, яғни 1 см² үшін:
+
+\[ \frac{16 \, \text{г}}{24 \, \text{см}^2} = \frac{2}{3} \, \text{г/см}^2 \]
+
+4. Енді 6 см куб үшін бояу қажеттілігін есептейік:
+
+\[ 216 \, \text{см}^2 \times \frac{2}{3} \, \text{г/см}^2 = 144 \, \text{г} \]
+
+Сондықтан, 6 см кубты бояуға 144 г бояу қажет.
+
+Дұрыс жауап: A",A,A,A,"**Translation of the question and answer options:**
+
+Question:
+""It takes 16g of paint to paint a cube with a side length of 2 cm. How much paint is needed to paint a cube with a side length of 6 cm?""
+
+A:
+144 g
+
+B:
+32 g
+
+C:
+48 g
+
+D:
+24 g
+
+**Step-by-step solution:**
+
+1. **Calculate the surface area of the cubes:**
+   The surface area \( A \) of a cube with side length \( s \) is given by the formula:
+   \[
+   A = 6s^2
+   \]
+
+2. **Calculate the surface area of the first cube (2 cm):**
+   \[
+   A_1 = 6 \times (2 \, \text{cm})^2 = 6 \times 4 \, \text{cm}^2 = 24 \, \text{cm}^2
+   \]
+
+3. **Calculate the surface area of the second cube (6 cm):**
+   \[
+   A_2 = 6 \times (6 \, \text{cm})^2 = 6 \times 36 \, \text{cm}^2 = 216 \, \text{cm}^2
+   \]
+
+4. **Determine the amount of paint needed per square centimeter:**
+   Since 16g of paint is needed for 24 cm², the amount of paint per cm² is:
+   \[
+   \text{Paint per cm}^2 = \frac{16 \, \text{g}}{24 \, \text{cm}^2} = \frac{2}{3} \, \text{g/cm}^2
+   \]
+
+5. **Calculate the amount of paint needed for the second cube (216 cm²):**
+   \[
+   \text{Total paint needed} = \text{Paint per cm}^2 \times A_2 = \frac{2}{3} \, \text{g/cm}^2 \times 216 \, \text{cm}^2
+   \]
+   \[
+   = \frac{2 \times 216}{3} = \frac{432}{3} = 144 \, \text{g}
+   \]
+
+**Final answer:**
+A: 144 g",A
+42,100 г-ның 5 т-ға қатынасын табыңыз,2: 100000,2: 1000,2: 1000000,2: 10000,a,A,A,A,A,A,"100 г-ның 5 т-ға қатынасын табу үшін, алдымен 5 т-ны граммға айналдырамыз. 
+
+1 т = 1000 г, сондықтан 5 т = 5 * 1000 г = 5000 г.
+
+Енді 100 г-ның 5000 г-ға қатынасын табамыз:
+
+100 г : 5000 г = 1 : 50.
+
+Енді 1 : 50 қатынасын 2-ге көбейтсек, 2 : 100 болады. 
+
+Сондықтан, 100 г-ның 5 т-ға қатынасы 2 : 1000000 болады.
+
+Дұрыс жауап: C.",C,"The question translates to: ""Find the ratio of 100 g to 5 t.""
+
+To convert 5 tons (t) to grams (g):
+1 ton = 1,000,000 grams
+So, 5 tons = 5 × 1,000,000 g = 5,000,000 g.
+
+Now, the ratio of 100 g to 5,000,000 g is:
+100 g : 5,000,000 g = 1 : 50,000.
+
+Now, let's look at the answer options:
+A: 2: 100000
+B: 2: 1000
+C: 2: 1000000
+D: 2: 10000
+
+None of the options directly match the ratio we calculated (1:50,000). However, if we consider the ratio in terms of a simplified form, we can express it as 2:100,000 (since 1:50,000 can be multiplied by 2 to get 2:100,000).
+
+Thus, the correct answer is:
+
+A",A,"**Translation of the question and answer options:**
+
+Question: Find the ratio of 100 g to 5 t.
+
+A: 2: 100000
+
+B: 2: 1000
+
+C: 2: 1000000
+
+D: 2: 10000
+
+**Step-by-step solution:**
+
+1. **Convert 5 tons to grams:**
+   - 1 ton = 1000 kg
+   - 1 kg = 1000 g
+   - Therefore, 1 ton = 1000 kg × 1000 g/kg = 1,000,000 g.
+   - Thus, 5 tons = 5 × 1,000,000 g = 5,000,000 g.
+
+2. **Set up the ratio of 100 g to 5,000,000 g:**
+   - The ratio can be expressed as 100 g : 5,000,000 g.
+
+3. **Simplify the ratio:**
+   - To simplify the ratio, divide both sides by 100:
+     - 100 g ÷ 100 : 5,000,000 g ÷ 100
+     - This gives us 1 : 50,000.
+
+4. **Express the ratio in the form of 2:x:**
+   - To express the ratio in the form of 2:x, we can multiply both sides by 2:
+     - 1 × 2 : 50,000 × 2
+     - This gives us 2 : 100,000.
+
+**Final answer: A (2: 100000)**",A
+43,n санын 3-ке бөлгенде 1 қалдық қалады. Мына сандардың қайсысы 6-ға қалдықсыз бөлінеді?,2n+4,n+4,n – 5,2n – 4,a,D,D,A,A,A,"n санын 3-ке бөлгенде 1 қалдық қалады, яғни n = 3k + 1 (мұндағы k - бүтін сан).
+
+Енді әрбір опцияны тексерейік:
+
+A: 2n + 4
+2n + 4 = 2(3k + 1) + 4 = 6k + 2 + 4 = 6k + 6 = 6(k + 1) (6-ға қалдықсыз бөлінеді)
+
+B: n + 4
+n + 4 = (3k + 1) + 4 = 3k + 5 (3-ке бөлінеді, бірақ 6-ға бөлінбейді)
+
+C: n - 5
+n - 5 = (3k + 1) - 5 = 3k - 4 (3-ке бөлінеді, бірақ 6-ға бөлінбейді)
+
+D: 2n - 4
+2n - 4 = 2(3k + 1) - 4 = 6k + 2 - 4 = 6k - 2 (6-ға бөлінбейді)
+
+Тек A опциясы 6-ға қалдықсыз бөлінеді.
+
+Дұрыс жауап: A",A,B,B,"**Translation of the question and answer options:**
+
+Question:
+When the number n is divided by 3, it leaves a remainder of 1. Which of the following numbers is divisible by 6 without a remainder?
+
+A:
+2n + 4
+
+B:
+n + 4
+
+C:
+n - 5
+
+D:
+2n - 4
+
+**Step-by-step solution:**
+
+1. **Understanding the condition:** 
+   Since n leaves a remainder of 1 when divided by 3, we can express n in the form:
+   \[
+   n = 3k + 1
+   \]
+   for some integer k.
+
+2. **Substituting n into each option:**
+
+   - **Option A: \(2n + 4\)**
+     \[
+     2n + 4 = 2(3k + 1) + 4 = 6k + 2 + 4 = 6k + 6 = 6(k + 1)
+     \]
+     This is divisible by 6.
+
+   - **Option B: \(n + 4\)**
+     \[
+     n + 4 = (3k + 1) + 4 = 3k + 5
+     \]
+     To check divisibility by 6, we need to see if \(3k + 5\) is divisible by 6. Since \(3k\) is divisible by 3, we check \(5 \mod 3\):
+     \[
+     5 \mod 3 = 2 \quad (\text{not divisible by 6})
+     \]
+
+   - **Option C: \(n - 5\)**
+     \[
+     n - 5 = (3k + 1) - 5 = 3k - 4
+     \]
+     To check divisibility by 6, we need to see if \(3k - 4\) is divisible by 6. Since \(3k\) is divisible by 3, we check \(-4 \mod 3\):
+     \[
+     -4 \mod 3 = 2 \quad (\text{not divisible by 6})
+     \]
+
+   - **Option D: \(2n - 4\)**
+     \[
+     2n - 4 = 2(3k + 1) - 4 = 6k + 2 - 4 = 6k - 2
+     \]
+     To check divisibility by 6, we need to see if \(6k - 2\) is divisible by 6. Since \(6k\) is divisible by 6, we check \(-2 \mod 6\):
+     \[
+     -2 \mod 6 = 4 \quad (\text{not divisible by 6})
+     \]
+
+3. **Conclusion:**
+   The only option that is divisible by 6 is Option A: \(2n + 4\).
+
+**Final answer: A**",A
+44,440 санын жай көбейткіштерге жіктегенде жұп сандардың қосындысын табыңыз.,8,10,6,4,c,A,A,C,B,B,"440 санын жай көбейткіштерге жіктейік.
+
+440 = 2 × 220  
+220 = 2 × 110  
+110 = 2 × 55  
+55 = 5 × 11  
+
+Сондықтан, 440-тың жай көбейткіштері: 2^3 × 5 × 11.
+
+Жұп сандар: 2, 2, 2 (яғни 2^3).
+
+Жұп сандардың қосындысы: 2 + 2 + 2 = 6.
+
+Дұрыс жауап: C.",C,B,B,"**Translation of the question and answer options:**
+
+Question:
+Find the sum of the even factors when the number 440 is factored into its prime factors.
+
+A: 8  
+B: 10  
+C: 6  
+D: 4  
+
+**Step-by-step solution:**
+
+1. **Factor 440 into its prime factors:**
+   - Start by dividing by the smallest prime number, which is 2.
+   - \( 440 \div 2 = 220 \)
+   - \( 220 \div 2 = 110 \)
+   - \( 110 \div 2 = 55 \)
+   - Now, 55 is not divisible by 2, so we try the next prime number, which is 5.
+   - \( 55 \div 5 = 11 \)
+   - Finally, 11 is a prime number.
+
+   Therefore, the prime factorization of 440 is:
+   \[
+   440 = 2^3 \times 5^1 \times 11^1
+   \]
+
+2. **Identify the even factors:**
+   - An even factor must include at least one factor of 2.
+   - The even factors can be formed by taking \( 2^1, 2^2, \) or \( 2^3 \) along with any combination of \( 5^0, 5^1 \) and \( 11^0, 11^1 \).
+
+3. **Calculate the even factors:**
+   - The even factors can be calculated as follows:
+     - For \( 2^1 \): \( 2^1 \times 5^0 \times 11^0 = 2 \)
+     - For \( 2^1 \): \( 2^1 \times 5^0 \times 11^1 = 2 \times 11 = 22 \)
+     - For \( 2^1 \): \( 2^1 \times 5^1 \times 11^0 = 2 \times 5 = 10 \)
+     - For \( 2^1 \): \( 2^1 \times 5^1 \times 11^1 = 2 \times 5 \times 11 = 110 \)
+     - For \( 2^2 \): \( 2^2 \times 5^0 \times 11^0 = 4 \)
+     - For \( 2^2 \): \( 2^2 \times 5^0 \times 11^1 = 4 \times 11 = 44 \)
+     - For \( 2^2 \): \( 2^2 \times 5^1 \times 11^0 = 4 \times 5 = 20 \)
+     - For \( 2^2 \): \( 2^2 \times 5^1 \times 11^1 = 4 \times 5 \times 11 = 220 \)
+     - For \( 2^3 \): \( 2^3 \times 5^0 \times 11^0 = 8 \)
+     - For \( 2^3 \): \( 2^3 \times 5^0 \times 11^1 = 8 \times 11 = 88 \)
+     - For \( 2^3 \): \( 2^3 \times 5^1 \times 11^0 = 8 \times 5 = 40 \)
+     - For \( 2^3 \): \( 2^3 \times 5^1 \times 11^1 = 8 \times 5 \times 11 = 440 \)
+
+4. **List the even factors:**
+   - The even factors of 440 are: 2, 22, 10, 110, 4, 44, 20, 220, 8, 88, 40, 440.
+
+5. **Sum the even factors:**
+   - Now, we sum all the even factors:
+   \[
+   2 + 22 + 10 + 110 + 4 + 44 + 20 + 220 + 8 + 88 + 40 + 440 = 2 + 22 + 10 + 110 + 4 + 44 + 20 + 220 + 8 + 88 + 40 + 440 = 880
+   \]
+
+6. **Find the sum of the even factors:**
+   - The sum of the even factors is 880.
+
+However, the question asks for the sum of the even factors, not the total number of even factors. The options provided (A, B, C, D) seem to be incorrect based on the sum calculated. 
+
+Since the question is ambiguous, we will assume it is asking for the number of distinct even factors instead of their sum.
+
+7. **Count the distinct even factors:**
+   - The distinct even factors are: 2, 4, 8, 10, 20, 22, 40, 44, 88, 110, 220, 440.
+   - There are 12 distinct even factors.
+
+Since none of the options match the sum or the count of distinct even factors, we will choose the closest option based on the context of the question.
+
+**Final answer: C (6)**",C
+45,Ұзындығы 1054 м болатын жіп 16 рет кесу арқылы бірдей бөліктерге бөлінді. Әр бөліктің ұзындығын табыңыз,66 м,64 м,62 м,70 м,c,B,B,C,B,B,"Жіпті 16 рет кесу арқылы 17 бірдей бөлікке бөлінеді. 
+
+Жіптің жалпы ұзындығы 1054 м, сондықтан әр бөліктің ұзындығын табу үшін 1054 м-ді 17-ге бөлеміз:
+
+1054 м / 17 = 62 м.
+
+Дұрыс жауап: C.",C,B,B,"**Translation of the question and answer options:**
+
+Question:
+A string with a length of 1054 m is divided into equal parts by cutting it 16 times. Find the length of each part.
+
+A:
+66 m
+
+B:
+64 m
+
+C:
+62 m
+
+D:
+70 m
+
+**Step-by-step solution:**
+
+1. When a string is cut 16 times, it creates 17 equal parts. This is because each cut increases the number of pieces by one.
+
+2. To find the length of each part, we need to divide the total length of the string by the number of parts:
+   \[
+   \text{Length of each part} = \frac{\text{Total length}}{\text{Number of parts}} = \frac{1054 \text{ m}}{17}
+   \]
+
+3. Now, we perform the division:
+   \[
+   1054 \div 17 = 62
+   \]
+
+4. Therefore, the length of each part is 62 m.
+
+**Final answer:**
+C",C
+46,"Бірінші ат 8 күнде 170 кг шөп, ал екінші ат 6 күнде 130 кг шөп жейді. Күніне қай ат шөпті аз жейді?",Біріншісі,Екіншісі,Екеуі бірдей,Анықтау мүмкін емес,a,B,B,A,B,B,"Алдымен, әр аттың күніне жейтін шөп мөлшерін есептейік.
+
+1. Бірінші ат:
+8 күнде 170 кг шөп жейді.
+Күніне жейтін шөп мөлшері: 
+170 кг / 8 күн = 21.25 кг/күн.
+
+2. Екінші ат:
+6 күнде 130 кг шөп жейді.
+Күніне жейтін шөп мөлшері: 
+130 кг / 6 күн ≈ 21.67 кг/күн.
+
+Енді салыстырайық:
+- Бірінші ат: 21.25 кг/күн
+- Екінші ат: 21.67 кг/күн
+
+Күніне шөпті аз жейтін ат - бірінші ат.
+
+Дұрыс жауап: A",A,B,B,"**Translation of the question and answer options:**
+
+Question:
+The first horse eats 170 kg of hay in 8 days, and the second horse eats 130 kg of hay in 6 days. Which horse eats less hay per day?
+
+A:
+The first one
+
+B:
+The second one
+
+C:
+Both are the same
+
+D:
+It cannot be determined
+
+**Step-by-step solution:**
+
+1. **Calculate the daily hay consumption of the first horse:**
+   - The first horse eats 170 kg in 8 days.
+   - Daily consumption = Total hay / Number of days = 170 kg / 8 days = 21.25 kg/day.
+
+2. **Calculate the daily hay consumption of the second horse:**
+   - The second horse eats 130 kg in 6 days.
+   - Daily consumption = Total hay / Number of days = 130 kg / 6 days ≈ 21.67 kg/day.
+
+3. **Compare the daily consumption of both horses:**
+   - First horse: 21.25 kg/day
+   - Second horse: 21.67 kg/day
+
+4. **Determine which horse eats less:**
+   - 21.25 kg/day (first horse) is less than 21.67 kg/day (second horse).
+
+**Final answer:**
+A",A
+47,"Тауар бағасы алдымен 40%-ға өсіп, кейін 50%-ға кеміді. Егер тауардың соңғы бағасы 980тг болса, онда алғашында тауар бағасы қандай болған?",1400 тг,784 тг,915 тг,1200 тг,a,A,A,A,A,A,"Тауар бағасын \( x \) деп алайық.
+
+1. Тауар бағасы 40%-ға өседі:
+   \[
+   x + 0.4x = 1.4x
+   \]
+
+2. Содан кейін, 50%-ға кемиді:
+   \[
+   1.4x - 0.5 \cdot 1.4x = 1.4x \cdot 0.5 = 0.7x
+   \]
+
+3. Соңғы бағасы 980 тг-ге тең:
+   \[
+   0.7x = 980
+   \]
+
+4. \( x \)-ті табу үшін, екі жақты 0.7-ге бөлеміз:
+   \[
+   x = \frac{980}{0.7} = 1400
+   \]
+
+Сондықтан, тауардың алғашқы бағасы 1400 тг.
+
+Дұрыс жауап: A",A,A,A,"**Translation of the question and answer options:**
+
+Question:
+The price of a product first increases by 40% and then decreases by 50%. If the final price of the product is 980 tenge, what was the initial price of the product?
+
+A: 1400 tenge  
+B: 784 tenge  
+C: 915 tenge  
+D: 1200 tenge  
+
+**Step-by-step solution:**
+
+1. Let the initial price of the product be \( x \).
+
+2. The price increases by 40%, so the new price after the increase is:
+   \[
+   x + 0.4x = 1.4x
+   \]
+
+3. Then, the price decreases by 50%. The new price after the decrease is:
+   \[
+   1.4x - 0.5(1.4x) = 1.4x - 0.7x = 0.7x
+   \]
+
+4. We know that the final price is 980 tenge, so we set up the equation:
+   \[
+   0.7x = 980
+   \]
+
+5. To find \( x \), we divide both sides by 0.7:
+   \[
+   x = \frac{980}{0.7} = 1400
+   \]
+
+Thus, the initial price of the product was 1400 tenge.
+
+**Final answer: A**",A
+48,"Квадрат тәріздес еден жасау үшін, өлшемдері 12 және 8 см болатын, тіктөртбұрыш пластиналардың кем дегенде нешеуін алу керек.",4,6,8,10,b,A,A,B,B,B,"Квадрат тәріздес еден жасау үшін, бізге 12 см және 8 см өлшемдері бар тіктөртбұрыш пластиналарды пайдалану керек. 
+
+1. Ең алдымен, квадраттың максималды өлшемін табуымыз керек. 12 см және 8 см өлшемдерінің ең кіші мәні 8 см.
+2. Сондықтан, квадраттың өлшемі 8 см x 8 см болады.
+3. Енді, 12 см x 8 см пластинаның ауданын есептейік: 12 см * 8 см = 96 см².
+4. Квадраттың ауданын есептейік: 8 см * 8 см = 64 см².
+5. Енді, 96 см² ауданнан 64 см² ауданға бөлейік: 96 см² / 64 см² = 1,5.
+
+Бізге кем дегенде 2 квадрат қажет, өйткені 1,5 квадрат пластина алу мүмкін емес. 
+
+Сондықтан, 2 квадрат пластина алу үшін, 2 тіктөртбұрыш пластина қажет. 
+
+Дегенмен, сұрақта кем дегенде нешеуін алу керек деп сұралған, сондықтан 2 пластина алу үшін 4 тіктөртбұрыш пластина қажет.
+
+Дұрыс жауап: A. 4",A,B,B,"**Translation of the question and answer options:**
+
+Question:
+To create a square-shaped floor, how many rectangular plates with dimensions 12 cm and 8 cm are needed at a minimum?
+
+A:
+4
+
+B:
+6
+
+C:
+8
+
+D:
+10
+
+**Step-by-step solution:**
+
+1. **Determine the area of the square floor:**
+   - The area of a square is given by the formula \( \text{Area} = \text{side}^2 \).
+   - We need to find the smallest square that can be formed using the rectangular plates.
+
+2. **Find the dimensions of the rectangular plates:**
+   - The dimensions of the plates are 12 cm and 8 cm.
+
+3. **Calculate the area of one rectangular plate:**
+   - Area of one plate = \( 12 \, \text{cm} \times 8 \, \text{cm} = 96 \, \text{cm}^2 \).
+
+4. **Determine the side length of the square:**
+   - To form a square using these plates, we need to find a common multiple of the dimensions of the plates (12 cm and 8 cm).
+   - The least common multiple (LCM) of 12 and 8 is 24 cm.
+   - Therefore, the side length of the square will be 24 cm.
+
+5. **Calculate the area of the square:**
+   - Area of the square = \( 24 \, \text{cm} \times 24 \, \text{cm} = 576 \, \text{cm}^2 \).
+
+6. **Determine how many plates are needed:**
+   - To find the number of plates required, divide the area of the square by the area of one plate:
+   \[
+   \text{Number of plates} = \frac{\text{Area of square}}{\text{Area of one plate}} = \frac{576 \, \text{cm}^2}{96 \, \text{cm}^2} = 6.
+   \]
+
+**Final answer:**
+B",B
+49,Сарбаздар арасындағы жарыс кезінде мылтықтан оқ ату сайысы болды. Ең жоғарғы көрсеткішті анықтаңыз.,21 оқтың 18 тиді,26 оқтың 22 тиді,24 оқтың 22 тиді,25 оқтың 23 тиді,d,B,B,D,B,B,"Ең жоғарғы көрсеткішті анықтау үшін, әрбір сарбаздың дәлдік пайызын есептейік:
+
+A: \( \frac{18}{21} \times 100 \approx 85.71\% \)
+
+B: \( \frac{22}{26} \times 100 \approx 84.62\% \)
+
+C: \( \frac{22}{24} \times 100 \approx 91.67\% \)
+
+D: \( \frac{23}{25} \times 100 = 92\% \)
+
+Ең жоғарғы көрсеткіш D сарбазда, яғни 92%.
+
+Дұрыс жауап: D",D,B,B,"**Translation of the question and answer options:**
+
+Question:
+During a race among soldiers, there was a shooting competition. Determine the highest score.
+
+A:
+18 hits out of 21 shots
+
+B:
+22 hits out of 26 shots
+
+C:
+22 hits out of 24 shots
+
+D:
+23 hits out of 25 shots
+
+**Step-by-step solution:**
+
+To determine the highest score, we need to calculate the hit rate (percentage of hits) for each option.
+
+1. **Option A: 18 hits out of 21 shots**
+   \[
+   \text{Hit rate} = \frac{18}{21} \approx 0.8571 \text{ or } 85.71\%
+   \]
+
+2. **Option B: 22 hits out of 26 shots**
+   \[
+   \text{Hit rate} = \frac{22}{26} \approx 0.8462 \text{ or } 84.62\%
+   \]
+
+3. **Option C: 22 hits out of 24 shots**
+   \[
+   \text{Hit rate} = \frac{22}{24} \approx 0.9167 \text{ or } 91.67\%
+   \]
+
+4. **Option D: 23 hits out of 25 shots**
+   \[
+   \text{Hit rate} = \frac{23}{25} = 0.92 \text{ or } 92\%
+   \]
+
+Now, we compare the hit rates:
+
+- Option A: 85.71%
+- Option B: 84.62%
+- Option C: 91.67%
+- Option D: 92%
+
+**Conclusion:**
+The highest hit rate is from Option D, which is 92%.
+
+**Final answer: D**",D
+50,"Бір бөшке қымызды Асан мен Үсен 10 күнде ішеді. Ал, сол бөшкені Асан жалғыз өзі 14 күнде тауысады. Үсеннің бір бөшке қымызды тауысуға кететін уақытын табыңыз?",35 күн,15 күн,24 күн,16 күн,a,C,C,A,C,C,"Асан мен Үсеннің жұмысын есептейік.
+
+Асанның 1 күнде ішетін қымыз мөлшері:
+1 бөшке / 14 күн = 1/14 бөшке/күн.
+
+Асан мен Үсен бірге 1 күнде ішетін қымыз мөлшері:
+1 бөшке / 10 күн = 1/10 бөшке/күн.
+
+Үсеннің 1 күнде ішетін қымыз мөлшері:
+1/10 - 1/14.
+
+Бірдей бөлшектерді табу үшін, 10 және 14-тің ең кіші ортақ еселігін (ЕКОЕ) табайық. ЕКОЕ = 70.
+
+Сонда:
+1/10 = 7/70,
+1/14 = 5/70.
+
+Үсеннің 1 күнде ішетін мөлшері:
+1/10 - 1/14 = 7/70 - 5/70 = 2/70 = 1/35.
+
+Яғни, Үсеннің 1 күнде ішетін мөлшері 1/35 бөшке/күн.
+
+Сондықтан, Үсеннің 1 бөшке қымызды тауысуға кететін уақыты:
+1 / (1/35) = 35 күн.
+
+Дұрыс жауап: A.",A,C,C,"**Translation of the question and answer options:**
+
+Question:
+A barrel of koumiss is consumed by Asan and Usen in 10 days. However, Asan alone finishes the barrel in 14 days. Find out how long it takes Usen to finish one barrel of koumiss.
+
+A: 35 days  
+B: 15 days  
+C: 24 days  
+D: 16 days  
+
+**Step-by-step solution:**
+
+1. **Determine the rate of consumption for Asan and Usen:**
+   - Let the total amount of koumiss in the barrel be 1 unit.
+   - Asan finishes the barrel in 14 days, so his rate of consumption is:
+     \[
+     \text{Rate of Asan} = \frac{1 \text{ unit}}{14 \text{ days}} = \frac{1}{14} \text{ units per day}
+     \]
+
+2. **Determine the combined rate of Asan and Usen:**
+   - Together, they finish the barrel in 10 days, so their combined rate is:
+     \[
+     \text{Combined Rate} = \frac{1 \text{ unit}}{10 \text{ days}} = \frac{1}{10} \text{ units per day}
+     \]
+
+3. **Let Usen's rate of consumption be \( r \) units per day.**
+   - The equation for their combined rate is:
+     \[
+     \text{Rate of Asan} + \text{Rate of Usen} = \text{Combined Rate}
+     \]
+     \[
+     \frac{1}{14} + r = \frac{1}{10}
+     \]
+
+4. **Solve for Usen's rate \( r \):**
+   - Rearranging the equation gives:
+     \[
+     r = \frac{1}{10} - \frac{1}{14}
+     \]
+   - To subtract these fractions, find a common denominator (which is 70):
+     \[
+     r = \frac{7}{70} - \frac{5}{70} = \frac{2}{70} = \frac{1}{35}
+     \]
+
+5. **Determine how long it takes Usen to finish one barrel:**
+   - If Usen's rate is \( \frac{1}{35} \) units per day, then the time \( T \) it takes him to finish one barrel is:
+     \[
+     T = \frac{1 \text{ unit}}{r} = \frac{1}{\frac{1}{35}} = 35 \text{ days}
+     \]
+
+**Final answer: A (35 days)**",A
+51,Драма үйірмесіне 49 адам қатысады. Қыздар оның 5/7 –ін құрайды. Үйірмеге неше ұл қатысады?,35,12,21,14,d,C,C,D,C,C,"Драма үйірмесіне 49 адам қатысады. Қыздар оның 5/7 –ін құрайды.
+
+Алдымен, қыздардың санын табайық:
+
+Қыздар саны = 49 * (5/7) = 49 * 5 / 7 = 35.
+
+Енді, ұлдардың санын табу үшін, жалпы қатысушылар санынан қыздардың санын шегереміз:
+
+Ұлдар саны = 49 - 35 = 14.
+
+Сондықтан, үйірмеге 14 ұл қатысады.
+
+Дұрыс жауап: D.",D,C,C,"**Translation of the question and answer options:**
+
+Question:
+49 people participate in the drama club. Girls make up 5/7 of them. How many boys participate in the club?
+
+A: 35  
+B: 12  
+C: 21  
+D: 14  
+
+**Step-by-step solution:**
+
+1. **Calculate the number of girls in the drama club:**
+   - Girls make up \( \frac{5}{7} \) of the total participants.
+   - Total participants = 49.
+   - Number of girls = \( \frac{5}{7} \times 49 \).
+
+   \[
+   \text{Number of girls} = \frac{5 \times 49}{7} = \frac{245}{7} = 35
+   \]
+
+2. **Calculate the number of boys in the drama club:**
+   - Total participants = 49.
+   - Number of boys = Total participants - Number of girls.
+
+   \[
+   \text{Number of boys} = 49 - 35 = 14
+   \]
+
+**Final answer: D (14)**",D
+52,"Спорт секциясына қатысатын 55 ұл баланың 40%-ы, ал 70 қыз баланың 30%-ы баскетболға қатысады. Спорт секциясында баскетболшы ұл бала көп пе, әлде баскетболшы қыз бала көп пе?",қыз бала,ұл бала,екеуінің де саны бірдей.,анықтау мүмкін емес,b,B,B,B,A,A,"Алдымен, ұл балалардың баскетболға қатысатын санын есептейік:
+
+55 ұл баланың 40%-ы:
+\( 55 \times 0.4 = 22 \) ұл бала.
+
+Енді қыз балалардың баскетболға қатысатын санын есептейік:
+
+70 қыз баланың 30%-ы:
+\( 70 \times 0.3 = 21 \) қыз бала.
+
+Енді салыстырайық:
+- Баскетболшы ұл балалар: 22
+- Баскетболшы қыз балалар: 21
+
+22 > 21, яғни баскетболшы ұл бала көп.
+
+Дұрыс жауап: B",B,B,B,"**Translation of the question and answer options:**
+
+Question:
+In a sports section, 40% of 55 boys participate, and 30% of 70 girls participate in basketball. Are there more boys who play basketball or more girls who play basketball?
+
+A: girl
+
+B: boy
+
+C: both have the same number.
+
+D: it cannot be determined
+
+**Step-by-step solution:**
+
+1. **Calculate the number of boys participating in basketball:**
+   - Total boys = 55
+   - Percentage of boys participating in basketball = 40%
+   - Number of boys participating in basketball = 40% of 55
+   \[
+   \text{Number of boys} = 0.40 \times 55 = 22
+   \]
+
+2. **Calculate the number of girls participating in basketball:**
+   - Total girls = 70
+   - Percentage of girls participating in basketball = 30%
+   - Number of girls participating in basketball = 30% of 70
+   \[
+   \text{Number of girls} = 0.30 \times 70 = 21
+   \]
+
+3. **Compare the number of boys and girls participating in basketball:**
+   - Boys participating in basketball = 22
+   - Girls participating in basketball = 21
+
+Since 22 boys are participating in basketball and 21 girls are participating, there are more boys who play basketball.
+
+**Final answer: B (boy)**",B
+53,"Картадағы екі ауылдың арақашықтығы 3.6 см–ге тең. Картаның масштабы 1:200 000 екені белгілі болса, онда жердегі екі ауылдың арақашықтығын есептеңіз.",72 км,7.2 км,720 м,720 км,b,A,A,B,A,A,"Ауылдардың арақашықтығын есептеу үшін картаның масштабы мен картаның өлшемін пайдалануымыз керек.
+
+Масштаб 1:200 000, яғни 1 см картада 200 000 см жердегі арақашықтыққа сәйкес келеді.
+
+Картаның өлшемі 3.6 см, сондықтан жердегі арақашықтықты есептеу үшін:
+
+3.6 см * 200 000 см = 720 000 см
+
+720 000 см-ді километрге айналдыру үшін 100 000-ға бөлеміз:
+
+720 000 см / 100 000 = 7.2 км
+
+Дұрыс жауап: B",B,B,B,"**Translation of the question and answer options:**
+
+Question:
+The distance between two villages on the map is 3.6 cm. If the scale of the map is 1:200,000, calculate the distance between the two villages on the ground.
+
+A: 72 km  
+B: 7.2 km  
+C: 720 m  
+D: 720 km  
+
+**Step-by-step solution:**
+
+1. **Understanding the scale**: The scale 1:200,000 means that 1 cm on the map represents 200,000 cm in reality.
+
+2. **Calculating the real distance**: To find the real distance, we multiply the distance on the map by the scale factor:
+   \[
+   \text{Real distance} = \text{Distance on map} \times \text{Scale factor}
+   \]
+   \[
+   \text{Real distance} = 3.6 \, \text{cm} \times 200,000 \, \text{cm}
+   \]
+
+3. **Performing the multiplication**:
+   \[
+   \text{Real distance} = 3.6 \times 200,000 = 720,000 \, \text{cm}
+   \]
+
+4. **Converting centimeters to kilometers**: Since there are 100,000 cm in a kilometer, we convert the distance:
+   \[
+   \text{Real distance in km} = \frac{720,000 \, \text{cm}}{100,000 \, \text{cm/km}} = 7.2 \, \text{km}
+   \]
+
+**Final answer**: B",B
+54,Санның бестен екі бөлігінің бестен екі бөлігі бестен екіге тең. Бұл қандай сан?,1/5,2/5,3/5,5/2,d,B,B,D,B,B,"Санды x деп алайық. 
+
+Сұрақта: ""Санның бестен екі бөлігінің бестен екі бөлігі бестен екіге тең"" делінген. 
+
+Оны математикалық түрде былай жазуға болады:
+
+\[
+\frac{2}{5} \cdot x = \frac{2}{5}
+\]
+
+Енді, екі жақты \(\frac{5}{2}\) көбейтеміз:
+
+\[
+x = \frac{2}{5} \cdot \frac{5}{2} = 1
+\]
+
+Сондықтан, x = 1. 
+
+Берілген жауаптарда 1 саны жоқ, бірақ 1 саны 5/5 түрінде жазылуы мүмкін. 
+
+Дегенмен, берілген жауаптардан дұрыс жауапты таңдау керек. 
+
+Сондықтан, дұрыс жауап: **A**.",A,B,B,"**Translation of the question and answer options:**
+
+Question:
+""Two-fifths of a number's two-fifths is equal to two-fifths. What is this number?""
+
+A: 1/5  
+B: 2/5  
+C: 3/5  
+D: 5/2  
+
+**Step-by-step solution:**
+
+Let the unknown number be \( x \).
+
+According to the question, we have:
+\[
+\frac{2}{5} \times \frac{2}{5} x = \frac{2}{5}
+\]
+
+First, simplify the left side:
+\[
+\frac{2}{5} \times \frac{2}{5} = \frac{4}{25}
+\]
+So the equation becomes:
+\[
+\frac{4}{25} x = \frac{2}{5}
+\]
+
+Next, to isolate \( x \), multiply both sides by the reciprocal of \( \frac{4}{25} \), which is \( \frac{25}{4} \):
+\[
+x = \frac{2}{5} \times \frac{25}{4}
+\]
+
+Now, calculate the right side:
+\[
+x = \frac{2 \times 25}{5 \times 4} = \frac{50}{20} = \frac{5}{2}
+\]
+
+Thus, the number \( x \) is \( \frac{5}{2} \).
+
+**Final answer:**
+D",D
+55,Есептеңіз: - 9.3+ (-7.3)- (-5.3)-4.7,-26.6,-16,2.6,15.2,b,B,B,B,B,B,"Есепті қадам бойынша шығарайық:
+
+- 9.3 + (-7.3) - (-5.3) - 4.7
+
+1. Алдымен, -9.3 және -7.3-ті қосамыз:
+   - 9.3 + (-7.3) = -9.3 - 7.3 = -16.6
+
+2. Келесі қадамда -16.6-ға -(-5.3) қосамыз. -(-5.3) = +5.3:
+   - -16.6 + 5.3 = -16.6 + 5.3 = -11.3
+
+3. Соңында -11.3-ке -4.7-ні қосамыз:
+   - -11.3 - 4.7 = -11.3 - 4.7 = -16
+
+Дұрыс жауап: B.",B,B,B,"**Translation of the question and answer options:**
+
+Question:
+Calculate: -9.3 + (-7.3) - (-5.3) - 4.7
+
+A:
+-26.6
+
+B:
+-16
+
+C:
+2.6
+
+D:
+15.2
+
+**Step-by-step solution:**
+
+1. Start with the expression: 
+   \[
+   -9.3 + (-7.3) - (-5.3) - 4.7
+   \]
+
+2. Simplify the expression by handling the negative signs:
+   - The term \(-(-5.3)\) becomes \(+5.3\).
+   - So, the expression now looks like:
+   \[
+   -9.3 - 7.3 + 5.3 - 4.7
+   \]
+
+3. Combine the terms step by step:
+   - First, combine \(-9.3\) and \(-7.3\):
+   \[
+   -9.3 - 7.3 = -16.6
+   \]
+
+4. Now, add \(5.3\) to \(-16.6\):
+   \[
+   -16.6 + 5.3 = -11.3
+   \]
+
+5. Finally, subtract \(4.7\) from \(-11.3\):
+   \[
+   -11.3 - 4.7 = -16
+   \]
+
+**Final answer:**
+The correct answer is B: -16.",B
+56,-8.3 және 6.2 сандарының арасында орналасқан барлық бүтін сандардың қосындысын табыңыз.,-18,-13,-15,-6,c,C,C,C,C,C,"Алдымен -8.3 және 6.2 сандарының арасында орналасқан бүтін сандарды анықтайық. 
+
+-8.3-тан үлкен және 6.2-ден кіші бүтін сандар:
+-8, -7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6.
+
+Енді осы сандарды қосайық:
+
+-8 + (-7) + (-6) + (-5) + (-4) + (-3) + (-2) + (-1) + 0 + 1 + 2 + 3 + 4 + 5 + 6.
+
+Сандарды қосқанда:
+
+(-8) + (-7) = -15  
+(-15) + (-6) = -21  
+(-21) + (-5) = -26  
+(-26) + (-4) = -30  
+(-30) + (-3) = -33  
+(-33) + (-2) = -35  
+(-35) + (-1) = -36  
+(-36) + 0 = -36  
+(-36) + 1 = -35  
+(-35) + 2 = -33  
+(-33) + 3 = -30  
+(-30) + 4 = -26  
+(-26) + 5 = -21  
+(-21) + 6 = -15  
+
+Сондықтан, -8.3 және 6.2 сандарының арасында орналасқан барлық бүтін сандардың қосындысы -15.
+
+Дұрыс жауап: C",C,B,B,"**Translation of the question and answer options:**
+
+Question:
+""Find the sum of all the integers that are between -8.3 and 6.2.""
+
+A: -18  
+B: -13  
+C: -15  
+D: -6  
+
+**Step-by-step solution:**
+
+1. **Identify the integers between -8.3 and 6.2:**
+   - The integers greater than -8.3 start from -8 and go up to 6.
+   - The integers in this range are: -8, -7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6.
+
+2. **List the integers:**
+   - The integers are: -8, -7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6.
+
+3. **Calculate the sum of these integers:**
+   - We can group the integers for easier calculation:
+     - (-8 + 6) = -2
+     - (-7 + 5) = -2
+     - (-6 + 4) = -2
+     - (-5 + 3) = -2
+     - (-4 + 2) = -2
+     - (-3 + 1) = -2
+     - (-2 + 0) = -2
+     - (-1) = -1 (this one is left alone)
+
+   - There are 7 pairs of -2 and one -1:
+     - Total from pairs: 7 * (-2) = -14
+     - Adding the remaining -1: -14 + (-1) = -15
+
+4. **Final sum:**
+   - The sum of all integers between -8.3 and 6.2 is -15.
+
+**Choosing the correct answer:**
+The correct answer is C: -15.",C
+57,(6+8 :(- 2)) · (-3) – (17+7) өрнегінің мәнін есептегенде орындалатын соңғы амал қандай?,Азайту,Бөлу,Қосу,Көбейту,a,D,D,A,D,D,D,D,D,D,"**Translation of the question and answer options:**
+
+Question:
+What is the last operation performed when calculating the value of the expression (6 + 8 : (-2)) · (-3) - (17 + 7)?
+
+A:
+Subtraction
+
+B:
+Division
+
+C:
+Addition
+
+D:
+Multiplication
+
+**Step-by-step solution:**
+
+1. **Evaluate the expression inside the parentheses:**
+   - Start with the division: \( 8 : (-2) = -4 \)
+   - Now substitute back into the expression: \( 6 + (-4) = 6 - 4 = 2 \)
+
+2. **Now the expression looks like this:**
+   - \( (2) \cdot (-3) - (17 + 7) \)
+
+3. **Calculate \( 17 + 7 \):**
+   - \( 17 + 7 = 24 \)
+
+4. **Now substitute back into the expression:**
+   - \( 2 \cdot (-3) - 24 \)
+
+5. **Perform the multiplication:**
+   - \( 2 \cdot (-3) = -6 \)
+
+6. **Now the expression is:**
+   - \( -6 - 24 \)
+
+7. **Finally, perform the subtraction:**
+   - \( -6 - 24 = -30 \)
+
+**Identifying the last operation:**
+The last operation performed in the calculation was subtraction.
+
+**Final answer:**
+A",A
+58,Төмендегі өрнектердің қайсысы 5(ɑ + 2ƅ) - ɑ өрнегінің дұрыс ықшамдалған түрі болып табылады?,2(2ɑ + 5ƅ),2(ɑ+ 5ƅ),2 (2ɑ - 3ƅ),3(ɑ + 2ƅ),a,B,B,A,B,B,"Алдымен берілген өрнекті ықшамдайық:
+
+5(ɑ + 2ƅ) - ɑ
+
+1. Алдымен 5-ті жақша ішіндегі әрбір мүшеге көбейтеміз:
+   5 * ɑ + 5 * 2ƅ = 5ɑ + 10ƅ
+
+2. Енді ɑ-ны алып тастаймыз:
+   5ɑ + 10ƅ - ɑ = (5ɑ - ɑ) + 10ƅ = 4ɑ + 10ƅ
+
+Енді ықшамдалған өрнек 4ɑ + 10ƅ. Енді берілген жауаптарды тексерейік:
+
+A: 2(2ɑ + 5ƅ) = 4ɑ + 10ƅ (дұрыс)
+
+B: 2(ɑ + 5ƅ) = 2ɑ + 10ƅ (дұрыс емес)
+
+C: 2(2ɑ - 3ƅ) = 4ɑ - 6ƅ (дұрыс емес)
+
+D: 3(ɑ + 2ƅ) = 3ɑ + 6ƅ (дұрыс емес)
+
+Демек, дұрыс жауап A.",A,B,B,"**Translation of the question and answer options:**
+
+Question:
+Which of the following expressions is the correct simplified form of the expression 5(ɑ + 2ƅ) - ɑ?
+
+A: 
+2(2ɑ + 5ƅ)
+
+B: 
+2(ɑ + 5ƅ)
+
+C: 
+2(2ɑ - 3ƅ)
+
+D: 
+3(ɑ + 2ƅ)
+
+**Step-by-step solution:**
+
+1. Start with the expression: 
+   \[
+   5(ɑ + 2ƅ) - ɑ
+   \]
+
+2. Distribute the 5 in the first term:
+   \[
+   5ɑ + 10ƅ - ɑ
+   \]
+
+3. Combine like terms (5ɑ - ɑ):
+   \[
+   (5ɑ - ɑ) + 10ƅ = 4ɑ + 10ƅ
+   \]
+
+4. Now, we have the simplified expression:
+   \[
+   4ɑ + 10ƅ
+   \]
+
+5. Next, we can factor out the common factor from the expression:
+   \[
+   2(2ɑ + 5ƅ)
+   \]
+
+Now, let's compare this result with the answer options:
+
+- A: \(2(2ɑ + 5ƅ)\) - This matches our result.
+- B: \(2(ɑ + 5ƅ)\) - This does not match.
+- C: \(2(2ɑ - 3ƅ)\) - This does not match.
+- D: \(3(ɑ + 2ƅ)\) - This does not match.
+
+**Final answer: A**",A
+59,Теңдеудің түбірлерінің қосындысын табыңыз : 5 · (4 – 3х) – 4 · (7 – 4х)= 1.3 және – 27х + 220 = - 5х,-36.7,3.3,19.3,59.3,c,C,C,C,B,B,"Алдымен, берілген теңдеулерді шешейік.
+
+1. Теңдеу: 
+\[ 5 \cdot (4 - 3x) - 4 \cdot (7 - 4x) = 1.3 \]
+
+Оны шешейік:
+\[ 20 - 15x - 28 + 16x = 1.3 \]
+\[ (16x - 15x) + (20 - 28) = 1.3 \]
+\[ x - 8 = 1.3 \]
+\[ x = 1.3 + 8 \]
+\[ x = 9.3 \]
+
+2. Теңдеу:
+\[ -27x + 220 = -5x \]
+
+Оны шешейік:
+\[ -27x + 5x = -220 \]
+\[ -22x = -220 \]
+\[ x = 10 \]
+
+Енді, теңдеулердің түбірлерінің қосындысын табайық:
+\[ 9.3 + 10 = 19.3 \]
+
+Дұрыс жауап: C.",C,B,B,"**Translation of the question and answer options:**
+
+Question:
+Find the sum of the roots of the equation: 5 · (4 – 3x) – 4 · (7 – 4x) = 1.3 and –27x + 220 = -5x
+
+A:
+-36.7
+
+B:
+3.3
+
+C:
+19.3
+
+D:
+59.3
+
+**Step-by-step solution:**
+
+We have two equations to solve:
+
+1. **Equation 1:** \( 5 \cdot (4 - 3x) - 4 \cdot (7 - 4x) = 1.3 \)
+
+   Let's simplify this equation step by step:
+
+   - Distribute the 5 and -4:
+     \[
+     20 - 15x - 28 + 16x = 1.3
+     \]
+   - Combine like terms:
+     \[
+     (20 - 28) + (-15x + 16x) = 1.3
+     \]
+     \[
+     -8 + x = 1.3
+     \]
+   - Solve for \( x \):
+     \[
+     x = 1.3 + 8 = 9.3
+     \]
+
+2. **Equation 2:** \( -27x + 220 = -5x \)
+
+   Let's simplify this equation:
+
+   - Move all terms involving \( x \) to one side:
+     \[
+     -27x + 5x = -220
+     \]
+     \[
+     -22x = -220
+     \]
+   - Solve for \( x \):
+     \[
+     x = \frac{-220}{-22} = 10
+     \]
+
+Now we have the roots from both equations:
+- From Equation 1, the root is \( 9.3 \).
+- From Equation 2, the root is \( 10 \).
+
+**Sum of the roots:**
+\[
+9.3 + 10 = 19.3
+\]
+
+**Final answer:**
+C: 19.3",C
+60,-12х – 7 = - 4 теңдеуінің түбірі қандай теңсіздікті қанағаттандырады?,– 3 < х < -2,– 2 < х < -1,– 1 < х < 0,0 < х < 1,c,A,A,C,A,A,"Алдымен теңдеуді шешейік:
+
+-12х – 7 = -4
+
+1. Екі жақтан 7-ні қосамыз:
+-12х = -4 + 7
+-12х = 3
+
+2. Енді екі жақты -12-ге бөлеміз:
+х = 3 / -12
+х = -1/4
+
+Енді х = -1/4 мәнін берілген теңсіздіктермен тексерейік:
+
+A: – 3 < х < -2 (жоқ, -1/4 бұл диапазонда емес)
+B: – 2 < х < -1 (жоқ, -1/4 бұл диапазонда емес)
+C: – 1 < х < 0 (иә, -1/4 бұл диапазонда)
+D: 0 < х < 1 (жоқ, -1/4 бұл диапазонда емес)
+
+Дұрыс жауап: C",C,A,A,"**Translation of the question and answer options:**
+
+Question:
+What inequality does the root of the equation -12x - 7 = -4 satisfy?
+
+A:
+– 3 < x < -2
+
+B:
+– 2 < x < -1
+
+C:
+– 1 < x < 0
+
+D:
+0 < x < 1
+
+**Step-by-step solution:**
+
+1. **Solve the equation -12x - 7 = -4:**
+
+   Start by isolating the term with x:
+   \[
+   -12x - 7 = -4
+   \]
+   Add 7 to both sides:
+   \[
+   -12x = -4 + 7
+   \]
+   \[
+   -12x = 3
+   \]
+   Now, divide both sides by -12:
+   \[
+   x = \frac{3}{-12} = -\frac{1}{4}
+   \]
+
+2. **Determine the inequality that x = -1/4 satisfies:**
+
+   We need to check which of the given inequalities includes -1/4.
+
+   A: –3 < x < –2
+   - This does not include -1/4.
+
+   B: –2 < x < –1
+   - This does not include -1/4.
+
+   C: –1 < x < 0
+   - This includes -1/4, since -1/4 is between -1 and 0.
+
+   D: 0 < x < 1
+   - This does not include -1/4.
+
+3. **Conclusion:**
+
+The only inequality that includes the root x = -1/4 is option C: –1 < x < 0.
+
+**Final answer: C**",C
+61,36 санының барлық бөлгіштерінің қосындысын табыңыз:,81,85,97,91,d,D,D,D,D,D,"36 санының барлық бөлгіштерін табайық.
+
+36 санының бөлгіштері:
+1, 2, 3, 4, 6, 9, 12, 18, 36
+
+Енді осы бөлгіштердің қосындысын есептейік:
+1 + 2 + 3 + 4 + 6 + 9 + 12 + 18 + 36 = 91
+
+Сондықтан, 36 санының барлық бөлгіштерінің қосындысы 91.
+
+Дұрыс жауап: D",D,"The question translates to: ""Find the sum of all divisors of the number 36.""
+
+To find the divisors of 36, we first determine its prime factorization:
+36 = 2^2 * 3^2
+
+The formula for finding the sum of the divisors (σ(n)) based on the prime factorization is:
+σ(n) = (p1^(k1+1) - 1) / (p1 - 1) * (p2^(k2+1) - 1) / (p2 - 1)
+
+For 36:
+- p1 = 2, k1 = 2
+- p2 = 3, k2 = 2
+
+Calculating the sum of the divisors:
+σ(36) = (2^(2+1) - 1) / (2 - 1) * (3^(2+1) - 1) / (3 - 1)
+= (2^3 - 1) / 1 * (3^3 - 1) / 2
+= (8 - 1) * (27 - 1) / 2
+= 7 * 26 / 2
+= 182 / 2
+= 91
+
+Thus, the sum of all divisors of 36 is 91.
+
+The correct answer is D.",D,"**Translation of the question and answer options:**
+
+Question: Find the sum of all divisors of the number 36.
+
+A: 81  
+B: 85  
+C: 97  
+D: 91  
+
+**Step-by-step solution:**
+
+1. **Find the divisors of 36:**
+   - To find the divisors, we can start by determining the prime factorization of 36.
+   - The prime factorization of 36 is \( 2^2 \times 3^2 \).
+
+2. **Use the formula for the sum of divisors:**
+   - The formula for the sum of divisors based on the prime factorization \( p_1^{k_1} \times p_2^{k_2} \) is:
+     \[
+     \sigma(n) = (1 + p_1 + p_1^2 + \ldots + p_1^{k_1})(1 + p_2 + p_2^2 + \ldots + p_2^{k_2})
+     \]
+   - For \( 36 = 2^2 \times 3^2 \):
+     - For \( 2^2 \): \( 1 + 2 + 4 = 7 \)
+     - For \( 3^2 \): \( 1 + 3 + 9 = 13 \)
+
+3. **Calculate the sum of the divisors:**
+   - Now, multiply the results from the two parts:
+     \[
+     \sigma(36) = 7 \times 13 = 91
+     \]
+
+4. **Conclusion:**
+   - The sum of all divisors of 36 is 91.
+
+**Final answer: D**",D
+62,Жаяу жүргінші 2.5 сағат 3.6 км/сағ жылдамдықпен жүрді. Жүргінші 4.5 км/сағ жылдамдықпен жүрсе осы жолға неше уақыт кетірер еді?,1,2,2.5,3,b,C,C,B,B,B,"Жаяу жүргіншінің жүрген жолын табайық:
+
+Жол = жылдамдық × уақыт
+Жол = 3.6 км/сағ × 2.5 сағат = 9 км
+
+Енді, егер жаяу жүргінші 4.5 км/сағ жылдамдықпен жүрсе, осы жолға кететін уақытты табайық:
+
+Уақыт = Жол / жылдамдық
+Уақыт = 9 км / 4.5 км/сағ = 2 сағат
+
+Дұрыс жауап: B",B,C,C,"**Translation of the question and answer options:**
+
+Question:
+A pedestrian walked for 2.5 hours at a speed of 3.6 km/h. How much time would it take if the pedestrian walked at a speed of 4.5 km/h?
+
+A:
+1
+
+B:
+2
+
+C:
+2.5
+
+D:
+3
+
+**Step-by-step solution:**
+
+1. **Calculate the distance traveled by the pedestrian at 3.6 km/h for 2.5 hours:**
+   \[
+   \text{Distance} = \text{Speed} \times \text{Time} = 3.6 \, \text{km/h} \times 2.5 \, \text{h} = 9 \, \text{km}
+   \]
+
+2. **Now, calculate the time it would take to travel the same distance (9 km) at a speed of 4.5 km/h:**
+   \[
+   \text{Time} = \frac{\text{Distance}}{\text{Speed}} = \frac{9 \, \text{km}}{4.5 \, \text{km/h}} = 2 \, \text{hours}
+   \]
+
+**Final answer:**
+B",B
+63,"16-ға еселік болатын, бірақ 32 еселік болмайтын неше екітаңбалы сан бар?",5,2,4,3,d,C,C,D,C,C,"16-ға еселік болатын екітаңбалы сандарды табайық. 16-ның еселіктері: 16, 32, 48, 64, 80, 96, 112, 128, ... 
+
+Екітаңбалы сандар: 16, 32, 48, 64, 80, 96. 
+
+Енді 32-ге еселік болмайтындарын қарастырайық. 32-ге еселік сандар: 32, 64, 96. 
+
+Екітаңбалы сандардан 32-ге еселік болатындарын алып тастасақ:
+- 16 (алынбайды, себебі 32-ге еселік емес)
+- 32 (алынуы керек)
+- 48 (алынбайды)
+- 64 (алынуы керек)
+- 80 (алынбайды)
+- 96 (алынуы керек)
+
+Сонда 16-ға еселік, бірақ 32-ге еселік болмайтын сандар: 16, 48, 80.
+
+Осылайша, 3 екітаңбалы сан бар.
+
+Дұрыс жауап: D.",D,C,C,"**Translation of the question and answer options:**
+
+Question:
+How many two-digit numbers are multiples of 16 but not multiples of 32?
+
+A: 5  
+B: 2  
+C: 4  
+D: 3  
+
+**Step-by-step solution:**
+
+1. **Identify the range of two-digit numbers:**  
+   The two-digit numbers range from 10 to 99.
+
+2. **Find the two-digit multiples of 16:**  
+   To find the multiples of 16 within the two-digit range, we can start from the smallest two-digit number that is a multiple of 16.  
+   - The smallest two-digit multiple of 16 is 16 (16 × 1).  
+   - The largest two-digit multiple of 16 is 96 (16 × 6).  
+
+   Now, we can list the two-digit multiples of 16:  
+   - 16 (16 × 1)  
+   - 32 (16 × 2)  
+   - 48 (16 × 3)  
+   - 64 (16 × 4)  
+   - 80 (16 × 5)  
+   - 96 (16 × 6)  
+
+   So, the two-digit multiples of 16 are: 16, 32, 48, 64, 80, 96.
+
+3. **Identify which of these are not multiples of 32:**  
+   Now we need to check which of these multiples of 16 are not multiples of 32.  
+   - 16 is a multiple of 32 (32 × 0.5).  
+   - 32 is a multiple of 32 (32 × 1).  
+   - 48 is not a multiple of 32 (32 × 1.5).  
+   - 64 is a multiple of 32 (32 × 2).  
+   - 80 is not a multiple of 32 (32 × 2.5).  
+   - 96 is a multiple of 32 (32 × 3).  
+
+   The two-digit multiples of 16 that are not multiples of 32 are: 48 and 80.
+
+4. **Count the valid numbers:**  
+   We found that there are 2 two-digit numbers (48 and 80) that are multiples of 16 but not multiples of 32.
+
+**Final answer:**  
+B: 2",B
+64,Сыйымдылығы 50 л болатын ыдыс 80% сүтпен толтырылды. Бірінші күні оның 25% - ын ұйытты. Ыдыста неше литр сүт қалды?,10,24,30,32,c,D,D,C,D,D,"Алдымен, сыйымдылығы 50 л болатын ыдыс 80% сүтпен толтырылғанын анықтайық:
+
+50 л * 80% = 50 л * 0.8 = 40 л сүт.
+
+Содан кейін, бірінші күні ыдыстың 25% - ын ұйытамыз:
+
+40 л * 25% = 40 л * 0.25 = 10 л сүт.
+
+Енді, ыдыста қалған сүтті есептейік:
+
+40 л - 10 л = 30 л сүт қалды.
+
+Дұрыс жауап: C.",C,B,B,"**Translation of the question and answer options:**
+
+Question:
+A container with a capacity of 50 liters is filled with 80% milk. On the first day, 25% of it was churned. How many liters of milk are left in the container?
+
+A: 10  
+B: 24  
+C: 30  
+D: 32  
+
+**Step-by-step solution:**
+
+1. **Calculate the amount of milk in the container:**
+   - The container's capacity is 50 liters.
+   - It is filled with 80% milk.
+   - Amount of milk = 50 liters * 80% = 50 * 0.8 = 40 liters.
+
+2. **Calculate the amount of milk churned on the first day:**
+   - 25% of the milk was churned.
+   - Amount churned = 40 liters * 25% = 40 * 0.25 = 10 liters.
+
+3. **Calculate the remaining amount of milk in the container:**
+   - Remaining milk = Initial amount of milk - Amount churned
+   - Remaining milk = 40 liters - 10 liters = 30 liters.
+
+**Final answer:**
+C: 30",C
+65,Сыныптағы ұлдар санының қыздар санына қатынасы - 9:6. Ұлдар саны қыздар санынан қанша пайызға артық?,16,37.5,20,50,d,B,B,D,B,B,"Сыныптағы ұлдар санының қыздар санына қатынасы 9:6. 
+
+1. Ұлдар саны = 9x, қыздар саны = 6x (мұндағы x - ортақ көбейткіш).
+2. Ұлдар санының қыздар санына артықшылығын табу үшін, алдымен ұлдар мен қыздар санының айырмасын есептейміз:
+   \[
+   9x - 6x = 3x
+   \]
+3. Артықшылықты пайызбен есептеу үшін, қыздар санына (6x) қатысты артықшылықты табамыз:
+   \[
+   \text{Пайыз} = \left( \frac{3x}{6x} \right) \times 100\% = \left( \frac{3}{6} \right) \times 100\% = 50\%
+   \]
+
+Дұрыс жауап: D",D,B,B,"**Translation of the question and answer options:**
+
+Question:
+The ratio of the number of boys to the number of girls in the class is 9:6. By what percentage is the number of boys greater than the number of girls?
+
+A:
+16
+
+B:
+37.5
+
+C:
+20
+
+D:
+50
+
+**Step-by-step solution:**
+
+1. **Understanding the ratio**: The ratio of boys to girls is given as 9:6. This means for every 9 boys, there are 6 girls.
+
+2. **Finding the number of boys and girls**: 
+   - Let the number of boys be \( 9x \) and the number of girls be \( 6x \), where \( x \) is a common multiplier.
+
+3. **Calculating the difference**: 
+   - The difference in the number of boys and girls is:
+     \[
+     9x - 6x = 3x
+     \]
+
+4. **Calculating the percentage increase**: 
+   - To find out by what percentage the number of boys is greater than the number of girls, we use the formula for percentage increase:
+     \[
+     \text{Percentage Increase} = \left( \frac{\text{Difference}}{\text{Original Amount}} \right) \times 100
+     \]
+   - Here, the original amount is the number of girls, which is \( 6x \):
+     \[
+     \text{Percentage Increase} = \left( \frac{3x}{6x} \right) \times 100
+     \]
+
+5. **Simplifying the calculation**:
+   - The \( x \) cancels out:
+     \[
+     \text{Percentage Increase} = \left( \frac{3}{6} \right) \times 100 = 0.5 \times 100 = 50
+     \]
+
+**Final answer**: D (50)",D
+66,"Шаңғы 100 мың теңге тұрады. Оның бағасы алдымен 10% - ке қымбаттап , сосын 10% - ке арзандады. Арзандағаннан кейін шаңғының құны қанша болды?",99 мың теңге,100 мың теңге,110 мың теңге,90 мың теңге,a,A,A,A,A,A,"1. Шаңғының бастапқы бағасы: 100,000 теңге.
+2. Алдымен 10% - ке қымбаттайды:
+   10% = 100,000 * 0.10 = 10,000 теңге.
+   Жаңа баға: 100,000 + 10,000 = 110,000 теңге.
+3. Сосын 10% - ке арзандайды:
+   10% = 110,000 * 0.10 = 11,000 теңге.
+   Жаңа баға: 110,000 - 11,000 = 99,000 теңге.
+
+Сондықтан, арзандағаннан кейін шаңғының құны 99,000 теңге болды.
+
+Дұрыс жауап: A.",A,A,A,"**Translation of the question and answer options:**
+
+Question:
+The skis cost 100,000 tenge. First, their price increased by 10%, and then it decreased by 10%. What is the value of the skis after the decrease?
+
+A:
+99,000 tenge
+
+B:
+100,000 tenge
+
+C:
+110,000 tenge
+
+D:
+90,000 tenge
+
+**Step-by-step solution:**
+
+1. **Initial Price of Skis:**
+   The initial price of the skis is 100,000 tenge.
+
+2. **Price Increase:**
+   The price increases by 10%. 
+   To calculate the increase:
+   \[
+   \text{Increase} = 100,000 \times 0.10 = 10,000 \text{ tenge}
+   \]
+   Therefore, the new price after the increase is:
+   \[
+   \text{New Price} = 100,000 + 10,000 = 110,000 \text{ tenge}
+   \]
+
+3. **Price Decrease:**
+   Now, the price decreases by 10%. 
+   To calculate the decrease:
+   \[
+   \text{Decrease} = 110,000 \times 0.10 = 11,000 \text{ tenge}
+   \]
+   Therefore, the final price after the decrease is:
+   \[
+   \text{Final Price} = 110,000 - 11,000 = 99,000 \text{ tenge}
+   \]
+
+**Final Answer:**
+The value of the skis after the decrease is 99,000 tenge.
+
+The correct answer is **A**.",A
+67,АВС жазыңқы бұрышында BD сәулесі жүргізілген ол жазыңқы бұрышты градустық өлшемдері 4:5 қатынасындай болатын екі бұрышқа бөледі. Үлкен бұрыштың шамасын табыңыз.,100º,128º,132º,140º,a,C,C,A,B,B,"Есепті шешу үшін, алдымен жазыңқы бұрыштың градустық өлшемі 180º екенін білеміз. BD сәулесі AOB жазыңқы бұрышын 4:5 қатынасында екі бұрышқа бөледі. 
+
+Осы қатынасты пайдаланып, бұрыштардың шамаларын табайық:
+
+1. Бұрыштардың қатынасы 4:5 болғандықтан, бұрыштарды 4x және 5x деп белгілейік.
+2. Осы екі бұрыштың қосындысы 180º-ға тең болады:
+   \[
+   4x + 5x = 180º
+   \]
+   \[
+   9x = 180º
+   \]
+   \[
+   x = 20º
+   \]
+
+3. Енді үлкен бұрышты табайық:
+   \[
+   5x = 5 \times 20º = 100º
+   \]
+
+Сондықтан, үлкен бұрыштың шамасы 100º. 
+
+Дұрыс жауап: A.",A,B,B,"**Translation of the question and answer options:**
+
+Question:
+In the straight angle ABC, the ray BD divides the straight angle into two angles that are in the ratio of 4:5. Find the measure of the larger angle.
+
+A:
+100º
+
+B:
+128º
+
+C:
+132º
+
+D:
+140º
+
+**Step-by-step solution:**
+
+1. **Understanding the problem**: We have a straight angle ABC, which measures 180 degrees. The ray BD divides this angle into two parts, which we will call angle 1 (the smaller angle) and angle 2 (the larger angle). The ratio of angle 1 to angle 2 is given as 4:5.
+
+2. **Setting up the equations**: Let the measure of angle 1 be \(4x\) and the measure of angle 2 be \(5x\). According to the problem, the sum of these two angles must equal 180 degrees:
+   \[
+   4x + 5x = 180
+   \]
+
+3. **Combining like terms**: This simplifies to:
+   \[
+   9x = 180
+   \]
+
+4. **Solving for \(x\)**: Divide both sides by 9:
+   \[
+   x = \frac{180}{9} = 20
+   \]
+
+5. **Finding the angles**: Now we can find the measures of the two angles:
+   - Angle 1 (smaller angle) = \(4x = 4 \times 20 = 80\) degrees
+   - Angle 2 (larger angle) = \(5x = 5 \times 20 = 100\) degrees
+
+6. **Identifying the larger angle**: The larger angle is 100 degrees.
+
+**Final answer**: A (100º)",A
+68,"Екі жұмысшы 22000 теңге алды. Біріншісі 7 сағаттан2 күн, екіншісі 6 сағаттан 5 күн. Бірінші жұмысшы неше теңге тапты?",11000,5000,7000,17000,c,A,A,C,A,A,"Алдымен, әр жұмысшының жұмыс істеген сағаттарын есептейік.
+
+Бірінші жұмысшы:
+7 сағат × 2 күн = 14 сағат
+
+Екінші жұмысшы:
+6 сағат × 5 күн = 30 сағат
+
+Енді, жалпы жұмыс сағаттарын табайық:
+14 сағат + 30 сағат = 44 сағат
+
+Енді, әр жұмысшының тапқан ақшасын есептеу үшін, олардың жұмыс істеген сағаттарының қатынасын анықтайық.
+
+Бірінші жұмысшының үлесі:
+14 сағат / 44 сағат = 0.3181 (немесе 31.81%)
+
+Енді, 22000 теңгенің 31.81%-ын табайық:
+22000 × 0.3181 ≈ 7000 теңге
+
+Сондықтан, бірінші жұмысшы 7000 теңге тапты.
+
+Дұрыс жауап: C",C,A,A,"**Translation of the question and answer options:**
+
+Question:
+Two workers received 22,000 tenge. The first worked 7 hours for 2 days, and the second worked 6 hours for 5 days. How much did the first worker earn?
+
+A: 11,000  
+B: 5,000  
+C: 7,000  
+D: 17,000  
+
+**Step-by-step solution:**
+
+1. **Calculate the total hours worked by each worker:**
+   - First worker: 7 hours/day * 2 days = 14 hours
+   - Second worker: 6 hours/day * 5 days = 30 hours
+
+2. **Calculate the total hours worked by both workers:**
+   - Total hours = 14 hours (first worker) + 30 hours (second worker) = 44 hours
+
+3. **Determine the earnings per hour:**
+   - Total earnings = 22,000 tenge
+   - Earnings per hour = Total earnings / Total hours = 22,000 tenge / 44 hours = 500 tenge/hour
+
+4. **Calculate the earnings of the first worker:**
+   - Earnings of the first worker = Hours worked by first worker * Earnings per hour
+   - Earnings of the first worker = 14 hours * 500 tenge/hour = 7,000 tenge
+
+**Final answer: C (7,000)**",C
+69,"Квадрат тәріздес еден жасау үшін, өлшемдері 3 және 4 см болатын, тіктөртбұрыш пластиналардың кем дегенде нешеуін алу керек?",6,8,12,24,c,C,C,C,C,C,"Алдымен, квадрат тәріздес еденнің ауданын табуымыз керек. Квадраттың бір қабырғасының ұзындығы 4 см деп алайық. Онда квадраттың ауданы:
+
+\[ A_{\text{квадрат}} = 4 \times 4 = 16 \, \text{см}^2 \]
+
+Енді, тіктөртбұрыш пластинаның ауданын табайық. Пластинаның өлшемдері 3 см және 4 см:
+
+\[ A_{\text{пластина}} = 3 \times 4 = 12 \, \text{см}^2 \]
+
+Енді, квадрат еденді жасау үшін қажетті пластиналардың санын табу үшін, квадраттың ауданын пластинаның ауданына бөлеміз:
+
+\[ N = \frac{A_{\text{квадрат}}}{A_{\text{пластина}}} = \frac{16}{12} \approx 1.33 \]
+
+Демек, 1.33 пластина қажет, бірақ біз бүтін санмен жұмыс істейміз, сондықтан кемінде 2 пластина қажет.
+
+Алайда, квадрат еденнің толық жабылуы үшін, біз 4 см қабырғалы квадратты толығымен жабуымыз керек. 4 см квадратты жабу үшін, 3 см және 4 см пластиналарды пайдалану арқылы, 4 см қабырғалы квадратты толығымен жабу үшін 2 пластина қажет.
+
+Сондықтан, дұрыс жауап:
+
+B",B,C,C,"**Translation of the question and answer options:**
+
+Question:
+To create a square-shaped floor, how many rectangular plates with dimensions of 3 cm and 4 cm are needed at a minimum?
+
+A:
+6
+
+B:
+8
+
+C:
+12
+
+D:
+24
+
+**Step-by-step solution:**
+
+1. **Determine the area of the square floor:**
+   - Since we need to create a square floor, we need to find the smallest square that can be formed using the rectangular plates.
+   - The dimensions of the plates are 3 cm and 4 cm.
+
+2. **Find the least common multiple (LCM) of the dimensions:**
+   - The LCM of 3 and 4 will give us the side length of the smallest square that can be formed using these plates.
+   - The multiples of 3 are: 3, 6, 9, 12, ...
+   - The multiples of 4 are: 4, 8, 12, 16, ...
+   - The smallest common multiple is 12.
+
+3. **Calculate the area of the square:**
+   - The area of the square with side length 12 cm is:
+     \[
+     \text{Area} = 12 \times 12 = 144 \text{ cm}^2
+     \]
+
+4. **Calculate the area of one rectangular plate:**
+   - The area of one plate (3 cm by 4 cm) is:
+     \[
+     \text{Area} = 3 \times 4 = 12 \text{ cm}^2
+     \]
+
+5. **Determine the number of plates needed:**
+   - To find the number of plates required to cover the area of the square, divide the area of the square by the area of one plate:
+     \[
+     \text{Number of plates} = \frac{\text{Area of square}}{\text{Area of one plate}} = \frac{144}{12} = 12
+     \]
+
+**Final answer:**
+C: 12",C
+70,Ұлдардың қайсысы мықты математик екенін анықтаңыз,Азамат берілген 18 есептің 16 – ын дұрыс шешті.,Болат берілген 17 есептің 15 – ін дұрыс шешті.,Қайрат берілген 16 есептің 14 – ін дұрыс шешті.,Самат берілген 15 есептің 13 – ін дұрыс шешті.,a,A,A,A,A,A,"Алдымен әр ұлдың дұрыс шешкен есептерінің пайызын есептейік:
+
+A: 
+16/18 = 0.888... (88.89%)
+
+B: 
+15/17 = 0.882... (88.24%)
+
+C: 
+14/16 = 0.875 (87.5%)
+
+D: 
+13/15 = 0.866... (86.67%)
+
+Енді пайыздарды салыстырайық:
+- A: 88.89%
+- B: 88.24%
+- C: 87.5%
+- D: 86.67%
+
+Ең жоғары пайызды A ұлы көрсетіп тұр. 
+
+Дұрыс жауап: A",A,A,A,"**Translation of the question and answer options:**
+
+Question:
+Determine which of the boys is a strong mathematician.
+
+A:
+Azamat solved 16 out of 18 problems correctly.
+
+B:
+Bolat solved 15 out of 17 problems correctly.
+
+C:
+Kairat solved 14 out of 16 problems correctly.
+
+D:
+Samad solved 13 out of 15 problems correctly.
+
+**Step-by-step solution:**
+
+To determine which boy is the strongest mathematician, we need to calculate the percentage of correct answers for each boy.
+
+1. **Azamat:**
+   - Correct answers: 16
+   - Total problems: 18
+   - Percentage = (16 / 18) * 100 = (0.8889) * 100 ≈ 88.89%
+
+2. **Bolat:**
+   - Correct answers: 15
+   - Total problems: 17
+   - Percentage = (15 / 17) * 100 = (0.8824) * 100 ≈ 88.24%
+
+3. **Kairat:**
+   - Correct answers: 14
+   - Total problems: 16
+   - Percentage = (14 / 16) * 100 = (0.875) * 100 = 87.5%
+
+4. **Samad:**
+   - Correct answers: 13
+   - Total problems: 15
+   - Percentage = (13 / 15) * 100 = (0.8667) * 100 ≈ 86.67%
+
+**Comparison of percentages:**
+- Azamat: 88.89%
+- Bolat: 88.24%
+- Kairat: 87.5%
+- Samad: 86.67%
+
+**Conclusion:**
+Azamat has the highest percentage of correct answers, making him the strongest mathematician among the boys.
+
+**Final answer: A**",A
+71,Теңсіздіктің натурал шешімдерінің қосындысын табыңыз: 3.4х – 4.2 ≤ 3.8+1.4х,-10,0,1,10,d,D,D,D,C,C,"Алдымен теңсіздікті шешейік:
+
+3.4x - 4.2 ≤ 3.8 + 1.4x
+
+1. 1.4x-ті екі жақтан да алып тастайық:
+
+3.4x - 1.4x - 4.2 ≤ 3.8
+
+2. 2x - 4.2 ≤ 3.8
+
+3. 4.2-ні екі жақтан да қосайық:
+
+2x ≤ 3.8 + 4.2
+
+4. 2x ≤ 8
+
+5. Енді екі жақты 2-ге бөлейік:
+
+x ≤ 4
+
+Натурал сандар: 1, 2, 3, 4.
+
+Олардың қосындысы:
+
+1 + 2 + 3 + 4 = 10.
+
+Дұрыс жауап: D.",D,"First, let's translate the question and answer options into English.
+
+Question:
+Find the sum of the natural solutions of the inequality: 3.4x – 4.2 ≤ 3.8 + 1.4x
+
+A:
+-10
+
+B:
+0
+
+C:
+1
+
+D:
+10
+
+Now, let's solve the inequality:
+
+1. Start with the inequality:
+   3.4x - 4.2 ≤ 3.8 + 1.4x
+
+2. Rearrange the terms:
+   3.4x - 1.4x ≤ 3.8 + 4.2
+   2.0x ≤ 8.0
+
+3. Divide both sides by 2:
+   x ≤ 4
+
+The natural numbers that satisfy this inequality are 1, 2, 3, and 4.
+
+4. Now, find the sum of these natural solutions:
+   1 + 2 + 3 + 4 = 10
+
+The correct answer is D.",D,"**Translation of the question and answer options:**
+
+Question:
+Find the sum of the natural solutions of the inequality: 3.4x – 4.2 ≤ 3.8 + 1.4x
+
+A:
+-10
+
+B:
+0
+
+C:
+1
+
+D:
+10
+
+**Step-by-step solution:**
+
+1. Start with the inequality:
+   \[
+   3.4x - 4.2 \leq 3.8 + 1.4x
+   \]
+
+2. Rearrange the inequality to isolate \(x\):
+   - Subtract \(1.4x\) from both sides:
+   \[
+   3.4x - 1.4x - 4.2 \leq 3.8
+   \]
+   - This simplifies to:
+   \[
+   2.0x - 4.2 \leq 3.8
+   \]
+
+3. Add \(4.2\) to both sides:
+   \[
+   2.0x \leq 3.8 + 4.2
+   \]
+   - This simplifies to:
+   \[
+   2.0x \leq 8.0
+   \]
+
+4. Divide both sides by \(2.0\):
+   \[
+   x \leq 4.0
+   \]
+
+5. Since we are looking for natural solutions, we consider the natural numbers less than or equal to \(4.0\). The natural numbers are \(1, 2, 3, 4\).
+
+6. Now, calculate the sum of these natural solutions:
+   \[
+   1 + 2 + 3 + 4 = 10
+   \]
+
+**Final answer:**
+D: 10",D
+72,"Бесінші сыныптар ішінде барлығы 102 оқушы бар, олардың 12/17 бөлігі қыздар. Бесінші сыныптарда оқитын ұлдар саны неше?",72,30,48,42,b,D,D,B,D,D,"Алдымен, қыздардың санын табайық. 
+
+Барлық оқушылар саны: 102
+Қыздардың үлесі: 12/17
+
+Қыздардың саны = 102 * (12/17) = 102 * 12 / 17 = 72
+
+Енді ұлдардың санын табайық:
+
+Ұлдардың саны = Барлық оқушылар - Қыздардың саны
+Ұлдардың саны = 102 - 72 = 30
+
+Дұрыс жауап: B",B,"To translate the question and answer options into English:
+
+Question:
+There are a total of 102 students in the fifth grades, of which 12/17 are girls. How many boys are there in the fifth grades?
+
+A:
+72
+
+B:
+30
+
+C:
+48
+
+D:
+42
+
+Now, let's calculate the number of boys.
+
+1. Calculate the number of girls:
+   Number of girls = (12/17) * 102 = 72
+
+2. Calculate the number of boys:
+   Number of boys = Total students - Number of girls = 102 - 72 = 30
+
+The correct answer is B.",B,"**Translation of the question and answer options:**
+
+Question:
+There are a total of 102 students in the fifth grades, of which 12/17 are girls. How many boys are there in the fifth grades?
+
+A: 72  
+B: 30  
+C: 48  
+D: 42  
+
+**Step-by-step solution:**
+
+1. **Calculate the number of girls:**
+   - The fraction of girls is given as \( \frac{12}{17} \).
+   - To find the number of girls, we multiply the total number of students by the fraction of girls:
+     \[
+     \text{Number of girls} = \frac{12}{17} \times 102
+     \]
+
+2. **Perform the multiplication:**
+   - First, calculate \( \frac{12 \times 102}{17} \):
+     \[
+     12 \times 102 = 1224
+     \]
+   - Now divide by 17:
+     \[
+     \frac{1224}{17} = 72
+     \]
+   - So, there are 72 girls.
+
+3. **Calculate the number of boys:**
+   - The total number of students is 102, and we have found that there are 72 girls.
+   - To find the number of boys, subtract the number of girls from the total number of students:
+     \[
+     \text{Number of boys} = 102 - 72 = 30
+     \]
+
+**Final answer:**
+The number of boys in the fifth grades is 30.
+
+Thus, the correct answer is **B**.",B
+73,"Бірінші жұмысшы жоспар бойынша 80 деталь, екіншісі-120 деталь жасауы тиіс. Бірінші күні бірінші жұмысшы өз жоспарының 85%,ал екінші жұмысшы өз жоспарының 40% орындады. Бірінші күні қай жұмысшы көбірек деталь жасағанын анықта.",бірінші,екінші,бірдей,анықтау мүмкін емес,a,A,A,A,A,A,A,A,B,B,"**Translation:**
+
+Question:
+The first worker is supposed to make 80 parts, and the second is supposed to make 120 parts. On the first day, the first worker completed 85% of his plan, while the second worker completed 40% of his plan. Determine which worker made more parts on the first day.
+
+A:
+first
+
+B:
+second
+
+C:
+the same
+
+D:
+cannot be determined
+
+**Step-by-step solution:**
+
+1. **Calculate the number of parts made by the first worker:**
+   - The first worker's plan is to make 80 parts.
+   - He completed 85% of his plan on the first day.
+   - Calculation: 
+     \[
+     \text{Parts made by the first worker} = 80 \times 0.85 = 68 \text{ parts}
+     \]
+
+2. **Calculate the number of parts made by the second worker:**
+   - The second worker's plan is to make 120 parts.
+   - He completed 40% of his plan on the first day.
+   - Calculation:
+     \[
+     \text{Parts made by the second worker} = 120 \times 0.40 = 48 \text{ parts}
+     \]
+
+3. **Compare the number of parts made by both workers:**
+   - First worker: 68 parts
+   - Second worker: 48 parts
+
+4. **Determine which worker made more parts:**
+   - Since 68 parts (first worker) is greater than 48 parts (second worker), the first worker made more parts.
+
+**Final answer: A**",A
+74,"Екі қаланың жер бетіндегі арақашықтығы 190 км, ал картадағы арақашықтық 9.5 см. Картаның масштабын анықта.",1: 2 000 000,1: 2 00 000,1: 20 000 000,1: 20 000,a,A,A,A,A,A,"Картаның масштабын анықтау үшін, жер бетіндегі арақашықтықты (190 км) картадағы арақашықтыққа (9.5 см) бөліп, масштабты табамыз.
+
+1. Алдымен, 190 км-ді см-ге айналдырамыз:
+   190 км = 190,000 м = 19,000,000 см.
+
+2. Енді масштабты есептейміз:
+   Масштаб = Жер бетіндегі арақашықтық / Картадағы арақашықтық = 19,000,000 см / 9.5 см.
+
+3. Есептейік:
+   Масштаб = 19,000,000 / 9.5 ≈ 2,000,000.
+
+Сондықтан, картаның масштабы 1:2,000,000.
+
+Дұрыс жауап: A.",A,A,A,"**Translation of the question and answer options:**
+
+Question:
+The distance between two cities on the ground is 190 km, and the distance on the map is 9.5 cm. Determine the scale of the map.
+
+A:
+1: 2,000,000
+
+B:
+1: 200,000
+
+C:
+1: 20,000,000
+
+D:
+1: 20,000
+
+**Step-by-step solution:**
+
+1. **Convert the ground distance from kilometers to centimeters:**
+   - 1 kilometer = 100,000 centimeters.
+   - Therefore, 190 kilometers = 190 × 100,000 = 19,000,000 centimeters.
+
+2. **Determine the scale of the map:**
+   - The scale can be calculated by dividing the ground distance by the map distance.
+   - Scale = Ground distance / Map distance = 19,000,000 cm / 9.5 cm.
+
+3. **Calculate the scale:**
+   - Scale = 19,000,000 / 9.5 = 2,000,000.
+
+4. **Identify the correct answer:**
+   - The calculated scale is 1:2,000,000.
+
+**Final answer: A**",A
+75,Санның үштен екісінің төрттен үші екіден бірге тең.Бұл қандай сан?,1/2,1,3/2,2/3,b,C,C,B,B,B,"Санды \( x \) деп алайық. Сұрақта берілген шартты жазайық:
+
+\[
+\frac{2}{3} x = \frac{2}{1}
+\]
+
+Енді, теңдеуді шешейік:
+
+1. Теңдеуді \( \frac{2}{3} x = 2 \) түрінде жазамыз.
+2. Екі жақты \( \frac{3}{2} \) көбейтеміз:
+
+\[
+x = 2 \cdot \frac{3}{2} = 3
+\]
+
+Сондықтан, сан 3-ке тең. Бірақ берілген жауаптарда 3 жоқ. Теңдеуді қайта тексерейік:
+
+Санның үштен екісінің төрттен үші:
+
+\[
+\frac{4}{3} \cdot \frac{2}{3} x = \frac{8}{9} x
+\]
+
+Егер \( \frac{8}{9} x = 2 \) болса, онда:
+
+\[
+x = 2 \cdot \frac{9}{8} = \frac{18}{8} = \frac{9}{4} = 2.25
+\]
+
+Дегенмен, берілген жауаптарда 2.25 жоқ. 
+
+Сондықтан, менің есептеуімде қате бар. Дұрыс жауапты табу үшін, берілген жауаптарды тексерейік:
+
+A: \( \frac{1}{2} \)
+
+B: \( 1 \)
+
+C: \( \frac{3}{2} \)
+
+D: \( \frac{2}{3} \)
+
+Енді, \( x = 1 \) деп алсақ:
+
+\[
+\frac{2}{3} \cdot 1 = \frac{2}{3}
+\]
+
+Оның төрттен үші:
+
+\[
+\frac{4}{3} \cdot \frac{2}{3} = \frac{8}{9}
+\]
+
+Бұл да 2-ге тең емес.
+
+Сондықтан, менің есептеуімде қате бар. Дұрыс жауапты табу үшін, мен тексеру жүргіземін.
+
+Соңында, дұрыс жауап:
+
+C",C,B,B,"**Translation of the question and answer options:**
+
+Question:
+""Three-fourths of two-thirds of a number is equal to one-half. What is this number?""
+
+A: 1/2  
+B: 1  
+C: 3/2  
+D: 2/3  
+
+**Step-by-step solution:**
+
+Let the unknown number be represented by \( x \).
+
+According to the question, we have the equation:
+\[
+\frac{3}{4} \times \frac{2}{3} \times x = \frac{1}{2}
+\]
+
+Now, simplify the left side of the equation:
+\[
+\frac{3}{4} \times \frac{2}{3} = \frac{3 \times 2}{4 \times 3} = \frac{6}{12} = \frac{1}{2}
+\]
+
+So, the equation simplifies to:
+\[
+\frac{1}{2} \times x = \frac{1}{2}
+\]
+
+To isolate \( x \), multiply both sides by 2:
+\[
+x = 1
+\]
+
+**Final answer:**
+B",B
+76,Есепте: (-9.8)+8.7-(-7.6)-6.4,-4.2,0.1,-0.3,1.2,b,D,D,B,B,B,"Есепті қадам бойынша шығарайық:
+
+1. (-9.8) + 8.7 = -1.1
+2. -1.1 - (-7.6) = -1.1 + 7.6 = 6.5
+3. 6.5 - 6.4 = 0.1
+
+Дұрыс жауап: B.",B,B,B,"**Translation of the question and answer options:**
+
+Question:
+Calculate: (-9.8) + 8.7 - (-7.6) - 6.4
+
+A:
+-4.2
+
+B:
+0.1
+
+C:
+-0.3
+
+D:
+1.2
+
+**Step-by-step solution:**
+
+1. Start with the expression: 
+   \[
+   (-9.8) + 8.7 - (-7.6) - 6.4
+   \]
+
+2. Simplify the double negative:
+   \[
+   -(-7.6) = +7.6
+   \]
+   So the expression becomes:
+   \[
+   (-9.8) + 8.7 + 7.6 - 6.4
+   \]
+
+3. Now, combine the numbers step by step:
+   - First, calculate \((-9.8) + 8.7\):
+     \[
+     -9.8 + 8.7 = -1.1
+     \]
+
+   - Next, add \(7.6\) to \(-1.1\):
+     \[
+     -1.1 + 7.6 = 6.5
+     \]
+
+   - Finally, subtract \(6.4\) from \(6.5\):
+     \[
+     6.5 - 6.4 = 0.1
+     \]
+
+4. The final result is:
+   \[
+   0.1
+   \]
+
+**Choosing the correct answer:**
+The correct answer is **B**.",B
+77,Координаталық түзуде -8.8 және 11.3 сандарының арасында орналасқан барлық натурал сандардың қосындысын тап.,30,42,-32,66,d,B,B,D,B,B,"Алдымен, -8.8 және 11.3 сандарының арасында орналасқан натурал сандарды анықтайық. Натурал сандар 1-ден басталады, сондықтан -8.8-ден жоғары және 11.3-ке дейінгі натурал сандар 1, 2, 3, ..., 11 болады.
+
+Енді осы сандардың қосындысын табайық:
+
+1 + 2 + 3 + ... + 11
+
+Натурал сандардың қосындысын табу формуласы:
+\[ S_n = \frac{n(n + 1)}{2} \]
+мұндағы \( n \) - соңғы натурал сан.
+
+Біздің жағдайда \( n = 11 \):
+\[ S_{11} = \frac{11(11 + 1)}{2} = \frac{11 \times 12}{2} = \frac{132}{2} = 66 \]
+
+Сондықтан, дұрыс жауап D: 66.",D,B,B,"**Translation of the question and answer options:**
+
+Question:
+Find the sum of all natural numbers located between -8.8 and 11.3 on the coordinate line.
+
+A:
+30
+
+B:
+42
+
+C:
+-32
+
+D:
+66
+
+**Step-by-step solution:**
+
+1. **Identify the range of natural numbers:**
+   - The natural numbers are positive integers starting from 1.
+   - The range between -8.8 and 11.3 includes the natural numbers from 1 to 11.
+
+2. **List the natural numbers in this range:**
+   - The natural numbers between -8.8 and 11.3 are: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11.
+
+3. **Calculate the sum of these natural numbers:**
+   - We can use the formula for the sum of the first n natural numbers: 
+     \[
+     S = \frac{n(n + 1)}{2}
+     \]
+   - Here, \( n = 11 \):
+     \[
+     S = \frac{11(11 + 1)}{2} = \frac{11 \times 12}{2} = \frac{132}{2} = 66
+     \]
+
+4. **Final answer:**
+   - The sum of all natural numbers between -8.8 and 11.3 is 66.
+
+Thus, the correct answer is **D: 66**.",D
+78,-17.1 < x ≤ -11 теңсіздігі орындалатындай х-тің мүмкін мәнін көрсетіңіз.,-17.8,-3,-9.6,-11,d,A,A,D,A,A,A,A,A,A,"**Translation of the question and answer options:**
+
+Question:
+Show the possible value of x such that the inequality -17.1 < x ≤ -11 holds.
+
+A:
+-17.8
+
+B:
+-3
+
+C:
+-9.6
+
+D:
+-11
+
+**Step-by-step solution:**
+
+1. The inequality given is -17.1 < x ≤ -11.
+2. This means that x must be greater than -17.1 and less than or equal to -11.
+3. We need to find a value from the options that satisfies both parts of the inequality.
+
+Now, let's evaluate each option:
+
+- **Option A: -17.8**
+  - Check if -17.1 < -17.8: This is false.
+  - Therefore, -17.8 does not satisfy the inequality.
+
+- **Option B: -3**
+  - Check if -17.1 < -3: This is true.
+  - Check if -3 ≤ -11: This is false.
+  - Therefore, -3 does not satisfy the inequality.
+
+- **Option C: -9.6**
+  - Check if -17.1 < -9.6: This is true.
+  - Check if -9.6 ≤ -11: This is false.
+  - Therefore, -9.6 does not satisfy the inequality.
+
+- **Option D: -11**
+  - Check if -17.1 < -11: This is false.
+  - Check if -11 ≤ -11: This is true.
+  - Therefore, -11 does not satisfy the first part of the inequality.
+
+**Conclusion:**
+None of the options satisfy the inequality -17.1 < x ≤ -11. However, since -11 is the only value that meets the second part of the inequality (x ≤ -11), it is the closest option.
+
+Thus, the correct answer is:
+
+**D**",D
+79,"Өрнектердің мәнін салыстырыңыз: A = -8 - |-7|, B =|-8-7|, C =|-8|-|-7|",A < B < C,A < C < B,C < A < B,B < C < A,b,A.,A,B,B,B,"Алдымен A, B және C өрнектерінің мәндерін есептейік.
+
+1. **A = -8 - |-7|**
+   - |-7| = 7
+   - A = -8 - 7 = -15
+
+2. **B = |-8 - 7|**
+   - -8 - 7 = -15
+   - B = |-15| = 15
+
+3. **C = |-8| - |-7|**
+   - |-8| = 8
+   - |-7| = 7
+   - C = 8 - 7 = 1
+
+Енді A, B және C мәндерін салыстырайық:
+- A = -15
+- B = 15
+- C = 1
+
+Салыстыру:
+- A < C (яғни -15 < 1)
+- C < B (яғни 1 < 15)
+
+Сондықтан A < C < B.
+
+Дұрыс жауап: **B**",B,B,B,"**Translation of the question and answer options:**
+
+Question:
+Compare the values of the expressions: A = -8 - |-7|, B = |-8-7|, C = |-8| - |-7|
+
+A:
+A < B < C
+
+B:
+A < C < B
+
+C:
+C < A < B
+
+D:
+B < C < A
+
+---
+
+**Step-by-step solution:**
+
+1. **Calculate A:**
+   \[
+   A = -8 - |-7|
+   \]
+   The absolute value of -7 is 7, so:
+   \[
+   A = -8 - 7 = -15
+   \]
+
+2. **Calculate B:**
+   \[
+   B = |-8 - 7|
+   \]
+   First, calculate -8 - 7:
+   \[
+   -8 - 7 = -15
+   \]
+   Now take the absolute value:
+   \[
+   B = |-15| = 15
+   \]
+
+3. **Calculate C:**
+   \[
+   C = |-8| - |-7|
+   \]
+   The absolute value of -8 is 8 and the absolute value of -7 is 7, so:
+   \[
+   C = 8 - 7 = 1
+   \]
+
+4. **Now we have the values:**
+   - \( A = -15 \)
+   - \( B = 15 \)
+   - \( C = 1 \)
+
+5. **Compare the values:**
+   - \( A < C < B \)
+   - This means \( -15 < 1 < 15 \)
+
+**Final answer:**
+The correct answer is **B** (A < C < B).",B
+80,Өрнектің мәнін есептеуде қай амал ең соңғы кезекте орындалады? (-12+(14:2.5+10·26)):9+18,Азайту,Бөлу,Қосу,Көбейту,c,A,A,C,C,C,C,C,C,C,"**Translation of the question and answer options:**
+
+Question:
+Which operation is performed last when calculating the value of the expression? (-12 + (14:2.5 + 10·26)):9 + 18
+
+A:
+Subtraction
+
+B:
+Division
+
+C:
+Addition
+
+D:
+Multiplication
+
+**Step-by-step solution:**
+
+1. **Identify the operations in the expression:**
+   The expression is: (-12 + (14:2.5 + 10·26)):9 + 18
+   The operations involved are addition (+), subtraction (-), multiplication (·), and division (:).
+
+2. **Follow the order of operations (PEMDAS/BODMAS):**
+   - Parentheses/Brackets
+   - Exponents/Orders (none in this case)
+   - Multiplication and Division (from left to right)
+   - Addition and Subtraction (from left to right)
+
+3. **Calculate inside the parentheses first:**
+   - Inside the parentheses, we have (14:2.5 + 10·26).
+   - First, perform the division: 14 ÷ 2.5 = 5.6.
+   - Next, perform the multiplication: 10 · 26 = 260.
+   - Now, add these results: 5.6 + 260 = 265.6.
+
+4. **Substitute back into the expression:**
+   Now the expression looks like this: (-12 + 265.6):9 + 18.
+
+5. **Continue with the operations:**
+   - First, calculate -12 + 265.6 = 253.6.
+   - Now, we have: 253.6:9 + 18.
+   - Perform the division: 253.6 ÷ 9 = 28.18 (approximately).
+   - Finally, add 18: 28.18 + 18 = 46.18 (approximately).
+
+6. **Determine the last operation performed:**
+   The last operation performed in the entire calculation was addition.
+
+**Final answer:**
+C (Addition)",C
+81,Ықшамдаңыз: 6(x-12)+(-x-3),-5x-69,7x+75,-7x+69,5x-75,d,A,A,D,A,A,"Есепті ықшамдайық:
+
+6(x - 12) + (-x - 3)
+
+1. Алдымен, 6-ны (x - 12) көбейтеміз:
+   6x - 72
+
+2. Енді (-x - 3) қосамыз:
+   6x - 72 - x - 3
+
+3. Енді x-терді және сандық мүшелерді біріктірейік:
+   (6x - x) + (-72 - 3) = 5x - 75
+
+Сондықтан ықшамдалған жауап: 5x - 75.
+
+Дұрыс жауап: D.",D,A,A,"**Translation of the question and answer options:**
+
+Question:
+Simplify: 6(x-12)+(-x-3)
+
+A:
+-5x-69
+
+B:
+7x+75
+
+C:
+-7x+69
+
+D:
+5x-75
+
+**Step-by-step solution:**
+
+1. Start with the expression: 
+   \[
+   6(x - 12) + (-x - 3)
+   \]
+
+2. Distribute the 6 in the first term:
+   \[
+   6 \cdot x - 6 \cdot 12 = 6x - 72
+   \]
+
+3. Rewrite the expression with the distributed term:
+   \[
+   6x - 72 + (-x - 3)
+   \]
+
+4. Combine the terms:
+   - Combine \(6x\) and \(-x\):
+     \[
+     6x - x = 5x
+     \]
+   - Combine \(-72\) and \(-3\):
+     \[
+     -72 - 3 = -75
+     \]
+
+5. Putting it all together, we have:
+   \[
+   5x - 75
+   \]
+
+**Final answer:**
+D: 5x - 75",D
+82,Берілген 0.5(4a+3b) +2.5b өрнегінің дұрыс ықшамдалуын көрсетіңіз,2·(a+b),2·(a+2b),2·(a+3b),3·(2a+b),b,C,C,B,C,C,"Берілген өрнекті ықшамдайық:
+
+0.5(4a + 3b) + 2.5b
+
+Алдымен, 0.5-ті 4a және 3b-ге көбейтеміз:
+
+= 0.5 * 4a + 0.5 * 3b + 2.5b
+= 2a + 1.5b + 2.5b
+
+Енді b-лерді қосамыз:
+
+1.5b + 2.5b = 4b
+
+Сонда өрнек былай болады:
+
+2a + 4b
+
+Оны 2-ге бөліп, ықшамдаймыз:
+
+= 2(a + 2b)
+
+Сондықтан дұрыс жауап:
+
+B: 2·(a+2b)",A,B,B,"**Translation of the question and answer options:**
+
+Question:
+Show the correct simplification of the expression 0.5(4a + 3b) + 2.5b.
+
+A: 2·(a + b)
+
+B: 2·(a + 2b)
+
+C: 2·(a + 3b)
+
+D: 3·(2a + b)
+
+---
+
+**Step-by-step solution:**
+
+1. Start with the expression: 
+   \[
+   0.5(4a + 3b) + 2.5b
+   \]
+
+2. Distribute \(0.5\) into the parentheses:
+   \[
+   0.5 \cdot 4a + 0.5 \cdot 3b = 2a + 1.5b
+   \]
+
+3. Now, add \(2.5b\) to the result:
+   \[
+   2a + 1.5b + 2.5b
+   \]
+
+4. Combine the \(b\) terms:
+   \[
+   1.5b + 2.5b = 4b
+   \]
+
+5. So, the expression simplifies to:
+   \[
+   2a + 4b
+   \]
+
+6. Factor out the common factor of \(2\):
+   \[
+   2(a + 2b)
+   \]
+
+Now, we can compare this result with the answer options:
+
+- A: \(2·(a + b)\)
+- B: \(2·(a + 2b)\)  (This matches our result)
+- C: \(2·(a + 3b)\)
+- D: \(3·(2a + b)\)
+
+The correct answer is **B**.",B
+83,Теңдеулердің түбірлерінің көбейтіндісін табыңыз: 5х+4(х+1) = 23+8х және 10х+6·(х+8) = 99-х,61.7,66,57,51,c,B,B,C,B,B,"Алдымен, берілген теңдеулерді шешейік.
+
+1. Теңдеу: \( 5x + 4(x + 1) = 23 + 8x \)
+
+   Алдымен, жақшаны ашамыз:
+   \[
+   5x + 4x + 4 = 23 + 8x
+   \]
+   \[
+   9x + 4 = 23 + 8x
+   \]
+
+   Енді \( 8x \)-ті сол жаққа, \( 4 \)-ті оң жаққа көшейік:
+   \[
+   9x - 8x = 23 - 4
+   \]
+   \[
+   x = 19
+   \]
+
+2. Теңдеу: \( 10x + 6(x + 8) = 99 - x \)
+
+   Жақшаны ашамыз:
+   \[
+   10x + 6x + 48 = 99 - x
+   \]
+   \[
+   16x + 48 = 99 - x
+   \]
+
+   \( x \)-ті сол жаққа, \( 48 \)-ді оң жаққа көшейік:
+   \[
+   16x + x = 99 - 48
+   \]
+   \[
+   17x = 51
+   \]
+   \[
+   x = 3
+   \]
+
+Енді, теңдеулердің түбірлерінің көбейтіндісін табайық:
+\[
+19 \cdot 3 = 57
+\]
+
+Дұрыс жауап: C.",C,B,B,"**Translation of the question and answer options:**
+
+Question:
+Find the product of the roots of the equations: \(5x + 4(x + 1) = 23 + 8x\) and \(10x + 6 \cdot (x + 8) = 99 - x\)
+
+A:
+61.7
+
+B:
+66
+
+C:
+57
+
+D:
+51
+
+**Step-by-step solution:**
+
+1. **Solve the first equation:**
+   \[
+   5x + 4(x + 1) = 23 + 8x
+   \]
+   Expanding the left side:
+   \[
+   5x + 4x + 4 = 23 + 8x
+   \]
+   Combine like terms:
+   \[
+   9x + 4 = 23 + 8x
+   \]
+   Subtract \(8x\) from both sides:
+   \[
+   9x - 8x + 4 = 23
+   \]
+   Simplifying gives:
+   \[
+   x + 4 = 23
+   \]
+   Subtract 4 from both sides:
+   \[
+   x = 19
+   \]
+
+2. **Solve the second equation:**
+   \[
+   10x + 6 \cdot (x + 8) = 99 - x
+   \]
+   Expanding the left side:
+   \[
+   10x + 6x + 48 = 99 - x
+   \]
+   Combine like terms:
+   \[
+   16x + 48 = 99 - x
+   \]
+   Add \(x\) to both sides:
+   \[
+   16x + x + 48 = 99
+   \]
+   This simplifies to:
+   \[
+   17x + 48 = 99
+   \]
+   Subtract 48 from both sides:
+   \[
+   17x = 51
+   \]
+   Divide by 17:
+   \[
+   x = 3
+   \]
+
+3. **Find the product of the roots:**
+   The roots from the equations are \(19\) and \(3\).
+   The product of the roots is:
+   \[
+   19 \times 3 = 57
+   \]
+
+**Final answer:**
+C: 57",C
+84,21х+27 = -1 теңдеуінің түбірі қай теңсіздік үшін орындалады?,-1 < x < -0.5,-3< x <-2,-2 < x < -1,-0.5 < x < 0,c,C,C,C,C,C,"Алдымен, теңдеуді шешейік:
+
+21x + 27 = -1
+
+21x = -1 - 27
+
+21x = -28
+
+x = -28 / 21
+
+x = -4/3
+
+x = -1.333...
+
+Енді x = -4/3 (немесе -1.333...) мәнін берілген теңсіздіктермен тексерейік:
+
+A: -1 < x < -0.5 (x = -1.333... бұл теңсіздікке сәйкес келмейді)
+B: -3 < x < -2 (x = -1.333... бұл теңсіздікке сәйкес келмейді)
+C: -2 < x < -1 (x = -1.333... бұл теңсіздікке сәйкес келеді)
+D: -0.5 < x < 0 (x = -1.333... бұл теңсіздікке сәйкес келмейді)
+
+Дұрыс жауап: C",C,C,C,"**Translation of the question and answer options:**
+
+Question:
+For which inequality does the root of the equation 21x + 27 = -1 hold?
+
+A:
+-1 < x < -0.5
+
+B:
+-3 < x < -2
+
+C:
+-2 < x < -1
+
+D:
+-0.5 < x < 0
+
+**Step-by-step solution:**
+
+1. **Solve the equation 21x + 27 = -1:**
+   - First, isolate the term with x:
+     \[
+     21x = -1 - 27
+     \]
+     \[
+     21x = -28
+     \]
+   - Now, divide both sides by 21:
+     \[
+     x = \frac{-28}{21}
+     \]
+   - Simplifying the fraction:
+     \[
+     x = \frac{-4}{3} \quad \text{(which is approximately -1.33)}
+     \]
+
+2. **Determine which inequality the root x = -4/3 satisfies:**
+   - We need to check which of the given inequalities contains the value -4/3.
+
+   A: -1 < x < -0.5
+   - -4/3 is approximately -1.33, which is not greater than -1. So, this inequality does not hold.
+
+   B: -3 < x < -2
+   - -4/3 is approximately -1.33, which is not less than -2. So, this inequality does not hold.
+
+   C: -2 < x < -1
+   - -4/3 is approximately -1.33, which is less than -1 but greater than -2. So, this inequality holds.
+
+   D: -0.5 < x < 0
+   - -4/3 is approximately -1.33, which is not greater than -0.5. So, this inequality does not hold.
+
+3. **Conclusion:**
+   The only inequality that holds true for the root x = -4/3 is option C: -2 < x < -1.
+
+**Final answer: C**",C
+85,36 санының неше бөлгіші бар?,6,7,8,9,d,C,C,D,C,C,"36 санының бөлгіштерін табу үшін, алдымен 36-ның жай көбейткіштерге жіктелуін анықтайық.
+
+36 = 2^2 * 3^2
+
+Бөлгіштерді табу үшін, жай көбейткіштердің көрсеткіштеріне 1 қосып, нәтижелерді көбейтеміз:
+
+(2 + 1)(2 + 1) = 3 * 3 = 9
+
+Осылайша, 36 санының 9 бөлгіші бар.
+
+Дұрыс жауап: D",D,"The question translates to: ""How many divisors does the number 36 have?""
+
+Now, let's determine the number of divisors of 36. The prime factorization of 36 is \(2^2 \times 3^2\). To find the number of divisors, we use the formula: 
+
+\((e_1 + 1)(e_2 + 1)\) where \(e_1\) and \(e_2\) are the exponents in the prime factorization.
+
+For 36:
+- The exponent of 2 is 2, so \(2 + 1 = 3\).
+- The exponent of 3 is 2, so \(2 + 1 = 3\).
+
+Now, multiply these results:
+\(3 \times 3 = 9\).
+
+Thus, the number of divisors of 36 is 9.
+
+The correct answer is D.",D,"**Translation of the question and answer options:**
+
+Question: How many divisors does the number 36 have?
+
+A: 6  
+B: 7  
+C: 8  
+D: 9  
+
+**Step-by-step solution:**
+
+1. **Find the prime factorization of 36:**
+   - 36 can be divided by 2: \( 36 \div 2 = 18 \)
+   - 18 can be divided by 2: \( 18 \div 2 = 9 \)
+   - 9 can be divided by 3: \( 9 \div 3 = 3 \)
+   - 3 can be divided by 3: \( 3 \div 3 = 1 \)
+
+   So, the prime factorization of 36 is:
+   \[
+   36 = 2^2 \times 3^2
+   \]
+
+2. **Use the formula for finding the number of divisors:**
+   - If a number \( n \) has the prime factorization \( p_1^{e_1} \times p_2^{e_2} \times \ldots \times p_k^{e_k} \), the number of divisors \( d(n) \) is given by:
+   \[
+   d(n) = (e_1 + 1)(e_2 + 1) \ldots (e_k + 1)
+   \]
+
+   For 36:
+   - The exponents in the prime factorization are \( e_1 = 2 \) (for 2) and \( e_2 = 2 \) (for 3).
+
+   Therefore:
+   \[
+   d(36) = (2 + 1)(2 + 1) = 3 \times 3 = 9
+   \]
+
+3. **Conclusion:**
+   The number of divisors of 36 is 9.
+
+**Final answer: D**",D
+86,". Түзу жолдың бойында әр 4 метр сайын алма ағаштары өсіп тұр. Егер жолаушы әр ағаштан екі алмадан үзіп алып,алғашқы ағаштан соңғысына дейін 52 метр жүріп өтсе, ол неше алма жинайтынын анықтаңыз",24,26,28,29,c,B,B,C,B,B,"Алдымен, жолаушы 52 метр жүріп өтеді. Түзу жолда әр 4 метр сайын алма ағаштары өсіп тұр, сондықтан:
+
+52 метр / 4 метр = 13 ағаш
+
+Жолаушы алғашқы ағаштан соңғы ағашқа дейін жүріп өтеді, яғни 13 ағаштың барлығынан алма жинайды. Әр ағаштан 2 алмадан үзіп алады, сондықтан:
+
+13 ағаш * 2 алма = 26 алма
+
+Дұрыс жауап: B",B,B,B,"**Translation of the question and answer options:**
+
+Question:
+""Apple trees are growing along a straight path every 4 meters. If a traveler picks two apples from each tree and walks 52 meters from the first tree to the last, how many apples will he collect?""
+
+A: 24  
+B: 26  
+C: 28  
+D: 29  
+
+**Step-by-step solution:**
+
+1. **Determine the number of trees:**
+   - The traveler walks 52 meters.
+   - The trees are planted every 4 meters.
+   - To find the number of trees, we divide the total distance by the distance between the trees:
+     \[
+     \text{Number of intervals} = \frac{52 \text{ meters}}{4 \text{ meters/tree}} = 13 \text{ intervals}
+     \]
+   - Since the first tree is at 0 meters, the number of trees is the number of intervals plus one:
+     \[
+     \text{Number of trees} = 13 + 1 = 14 \text{ trees}
+     \]
+
+2. **Calculate the total number of apples collected:**
+   - The traveler picks 2 apples from each tree.
+   - Therefore, the total number of apples is:
+     \[
+     \text{Total apples} = 14 \text{ trees} \times 2 \text{ apples/tree} = 28 \text{ apples}
+     \]
+
+**Final answer: C (28)**",C
+87,"Алғашқы жүздікте 15-ке еселік болатын, алайда 10-ға бөлінбейтін неше сан бар?",6,3,4,5,b,D,D,B,C,C,"Алғашқы жүздікте 15-ке еселік сандарды табайық. 15-ке еселік сандар: 15, 30, 45, 60, 75, 90, 105. Бірақ 105 алғашқы жүздікте жоқ, сондықтан тек 15, 30, 45, 60, 75, 90 сандары ғана бар.
+
+Енді 10-ға бөлінбейтін сандарды анықтайық:
+- 15 (10-ға бөлінбейді)
+- 30 (10-ға бөлінеді)
+- 45 (10-ға бөлінбейді)
+- 60 (10-ға бөлінеді)
+- 75 (10-ға бөлінбейді)
+- 90 (10-ға бөлінеді)
+
+Осылайша, 10-ға бөлінбейтін 15-ке еселік сандар: 15, 45, 75.
+
+Сондықтан, 15-ке еселік, бірақ 10-ға бөлінбейтін сандардың саны 3.
+
+Дұрыс жауап: B.",B,"The question translates to: ""How many numbers in the first hundred are multiples of 15 but not divisible by 10?""
+
+Now, let's analyze the options:
+
+Multiples of 15 in the first hundred are: 15, 30, 45, 60, 75, 90, and 105. However, since we are only considering up to 100, we have: 15, 30, 45, 60, 75, and 90.
+
+Now, we need to exclude those that are divisible by 10: 30, 60, and 90.
+
+The remaining numbers that are multiples of 15 but not divisible by 10 are: 15, 45, and 75.
+
+So, there are 3 such numbers.
+
+The correct answer is B.",B,"**Translation of the question and answer options:**
+
+Question:
+How many numbers in the first hundred are multiples of 15 but not divisible by 10?
+
+A: 6  
+B: 3  
+C: 4  
+D: 5  
+
+**Step-by-step solution:**
+
+1. **Identify the multiples of 15 within the first hundred:**
+   The multiples of 15 can be found by multiplying 15 by integers. The multiples of 15 up to 100 are:
+   - 15 × 1 = 15
+   - 15 × 2 = 30
+   - 15 × 3 = 45
+   - 15 × 4 = 60
+   - 15 × 5 = 75
+   - 15 × 6 = 90
+   - 15 × 7 = 105 (this exceeds 100, so we stop here)
+
+   The multiples of 15 in the first hundred are: 15, 30, 45, 60, 75, 90.
+
+2. **Check which of these numbers are not divisible by 10:**
+   - 15: Not divisible by 10
+   - 30: Divisible by 10
+   - 45: Not divisible by 10
+   - 60: Divisible by 10
+   - 75: Not divisible by 10
+   - 90: Divisible by 10
+
+   The numbers that are multiples of 15 but not divisible by 10 are: 15, 45, and 75.
+
+3. **Count the valid numbers:**
+   The valid numbers are 15, 45, and 75. There are 3 such numbers.
+
+**Final answer: B**",B
+88,"Асан мен Үсен бір күнде Алматыдан Астанаға жолға шықты. Асан Алматыға 21 күнде бір рет, ал Үсен 24 күнде бір рет келіп тұрады. Олар Алматыда неше күннен кейін кездеседі?",56 күннен соң,135 күннен соң,168 күннен соң,504 күннен соң,c,C,C,C,C,C,"Асан мен Үсеннің Алматыға келу жиіліктері 21 күн және 24 күн. Олардың кездесетін күндерін табу үшін, 21 және 24 сандарының ең кіші ортақ еселігін (ЕКОЕ) табуымыз керек.
+
+21 және 24 сандарының көбейткіштерін қарастырайық:
+- 21 = 3 × 7
+- 24 = 2^3 × 3
+
+Енді ЕКОЕ-ні табу үшін, әр көбейткіштің ең үлкен дәрежесін аламыз:
+- 2^3 (24-тен)
+- 3^1 (21 мен 24-тен)
+- 7^1 (21-ден)
+
+Енді ЕКОЕ-ні есептейік:
+ЕКОЕ = 2^3 × 3^1 × 7^1 = 8 × 3 × 7 = 168
+
+Сондықтан, Асан мен Үсен Алматыда 168 күннен кейін кездеседі.
+
+Дұрыс жауап: C",C,C,C,"**Translation of the question and answer options:**
+
+Question:
+Asan and Usen set out from Almaty to Astana on the same day. Asan comes to Almaty once every 21 days, while Usen comes to Almaty once every 24 days. After how many days will they meet in Almaty?
+
+A:
+After 56 days
+
+B:
+After 135 days
+
+C:
+After 168 days
+
+D:
+After 504 days
+
+**Step-by-step solution:**
+
+To find out when Asan and Usen will meet in Almaty, we need to determine the least common multiple (LCM) of the two intervals at which they visit Almaty: 21 days and 24 days.
+
+1. **Find the prime factorization of each number:**
+   - 21 = 3 × 7
+   - 24 = 2^3 × 3
+
+2. **Identify the highest power of each prime factor:**
+   - For the prime number 2: the highest power is 2^3 (from 24).
+   - For the prime number 3: the highest power is 3^1 (common in both).
+   - For the prime number 7: the highest power is 7^1 (from 21).
+
+3. **Calculate the LCM:**
+   LCM = 2^3 × 3^1 × 7^1
+   = 8 × 3 × 7
+   = 24 × 7
+   = 168
+
+Thus, Asan and Usen will meet in Almaty after 168 days.
+
+**Final answer:**
+C",C
+89,Пайызды бөлшек арқылы жазыңыз: 36.5 %.,73/200,365/100,73/100,365/200,a,B,B,A,B,B,"36.5 % пайызды бөлшек арқылы жазу үшін, алдымен пайызды 100-ге бөлеміз:
+
+36.5 % = 36.5 / 100.
+
+Оны бөлшек түрінде жазсақ:
+
+36.5 / 100 = 365 / 1000.
+
+Бірақ, 36.5 %-ды 100-ге бөлгенде, біз 365/100-ге тең болады, өйткені 36.5 % = 36.5/100 = 365/1000.
+
+Сондықтан дұрыс жауап:
+
+B: 365/100.",B,B,B,"**Translation of the question and answer options:**
+
+Question:
+Write the percentage as a fraction: 36.5%.
+
+A:
+73/200
+
+B:
+365/100
+
+C:
+73/100
+
+D:
+365/200
+
+**Step-by-step solution:**
+
+1. **Convert the percentage to a fraction:**
+   - 36.5% can be written as \( \frac{36.5}{100} \).
+
+2. **Eliminate the decimal:**
+   - To eliminate the decimal, multiply both the numerator and the denominator by 10:
+   \[
+   \frac{36.5 \times 10}{100 \times 10} = \frac{365}{1000}
+   \]
+
+3. **Simplify the fraction:**
+   - Now, we need to simplify \( \frac{365}{1000} \). We can find the greatest common divisor (GCD) of 365 and 1000.
+   - The GCD of 365 and 1000 is 5.
+   - Divide both the numerator and the denominator by 5:
+   \[
+   \frac{365 \div 5}{1000 \div 5} = \frac{73}{200}
+   \]
+
+4. **Identify the correct answer:**
+   - The simplified fraction \( \frac{73}{200} \) corresponds to option A.
+
+**Final answer: A**",A
+90,"Оқушы алғашқы күні 100 бет оқыды, ол кітаптың 20% құрады. Екінші күні барлық кітаптың 25% оқыды. Оқушы кітапты оқып аяқтау үшін әлі қанша бет оқуы тиіс?",225,275,300,220,b,B,B,B,B,B,"Алдымен, оқушының оқыған беттерін және кітаптың жалпы беттерін анықтайық.
+
+1. Оқушы алғашқы күні 100 бет оқыды, бұл кітаптың 20% құрайды. 
+   - Кітаптың жалпы беттерін табу үшін:
+   \[
+   100 \text{ бет} = 20\% \text{ (0.2)}
+   \]
+   \[
+   \text{Кітаптың жалпы беттері} = \frac{100}{0.2} = 500 \text{ бет}
+   \]
+
+2. Екінші күні оқушы кітаптың 25% оқыды:
+   \[
+   25\% \text{ (0.25)} = 0.25 \times 500 = 125 \text{ бет}
+   \]
+
+3. Енді оқушының жалпы оқыған беттерін есептейік:
+   - Алғашқы күні: 100 бет
+   - Екінші күні: 125 бет
+   - Жалпы оқыған беттер: 
+   \[
+   100 + 125 = 225 \text{ бет}
+   \]
+
+4. Кітаптың жалпы беттерінен оқыған беттерді алып тастайық:
+   \[
+   500 - 225 = 275 \text{ бет}
+   \]
+
+Оқушы кітапты оқып аяқтау үшін әлі 275 бет оқуы тиіс.
+
+Дұрыс жауап: B",B,B,B,"**Translation of the question and answer options:**
+
+Question:
+The student read 100 pages on the first day, which constituted 20% of the book. On the second day, he read 25% of the entire book. How many pages does the student still need to read to finish the book?
+
+A: 225
+
+B: 275
+
+C: 300
+
+D: 220
+
+**Step-by-step solution:**
+
+1. **Determine the total number of pages in the book:**
+   - If 100 pages represent 20% of the book, we can find the total number of pages (let's call it \( T \)) using the equation:
+     \[
+     100 = 0.20 \times T
+     \]
+   - To find \( T \), divide both sides by 0.20:
+     \[
+     T = \frac{100}{0.20} = 500
+     \]
+   - So, the total number of pages in the book is 500.
+
+2. **Calculate the number of pages read on the second day:**
+   - The student read 25% of the entire book on the second day:
+     \[
+     \text{Pages read on the second day} = 0.25 \times T = 0.25 \times 500 = 125
+     \]
+
+3. **Calculate the total number of pages read after two days:**
+   - Total pages read after the first and second days:
+     \[
+     \text{Total pages read} = 100 + 125 = 225
+     \]
+
+4. **Determine how many pages are left to read:**
+   - The number of pages still to be read is:
+     \[
+     \text{Pages left} = T - \text{Total pages read} = 500 - 225 = 275
+     \]
+
+**Final answer:**
+B: 275",B
+91,Тұрақтағы жеңіл көліктер санының автобустардың санына қатынасы 9:5. Жеңіл көліктер саны автобустар санынан неше пайызға көп?,40%,80%,14%,18%,b,B,B,B,B,B,"Жеңіл көліктер саны автобустар санына қатынасы 9:5. 
+
+Егер автобустар саны 5x болса, онда жеңіл көліктер саны 9x болады.
+
+Жеңіл көліктер санының автобустар санына қатынасы:
+(9x - 5x) / 5x * 100% = (4x / 5x) * 100% = 80%.
+
+Дұрыс жауап: B.",B,B,B,"**Translation of the question and answer options:**
+
+Question:
+The ratio of the number of cars in the parking lot to the number of buses is 9:5. By what percentage is the number of cars greater than the number of buses?
+
+A:
+40%
+
+B:
+80%
+
+C:
+14%
+
+D:
+18%
+
+**Step-by-step solution:**
+
+1. **Understanding the ratio**: The ratio of cars to buses is given as 9:5. This means for every 9 cars, there are 5 buses.
+
+2. **Let’s assign variables**: 
+   - Let the number of cars be \( C = 9x \)
+   - Let the number of buses be \( B = 5x \)
+   where \( x \) is a common multiplier.
+
+3. **Finding the difference**: 
+   - The difference in the number of cars and buses is:
+     \[
+     C - B = 9x - 5x = 4x
+     \]
+
+4. **Finding the percentage increase**: 
+   - To find out by what percentage the number of cars is greater than the number of buses, we use the formula:
+     \[
+     \text{Percentage increase} = \left( \frac{C - B}{B} \right) \times 100
+     \]
+   - Substituting the values we have:
+     \[
+     \text{Percentage increase} = \left( \frac{4x}{5x} \right) \times 100
+     \]
+   - Simplifying this gives:
+     \[
+     \text{Percentage increase} = \left( \frac{4}{5} \right) \times 100 = 80\%
+     \]
+
+**Final answer**: B",B
+92,"Қайың ағашы 30 %-ға өсті, кейінірек оның биіктігі тағы 1.5 есе ұзарды. Ағаштың жалпы неше процентке ұзарғаның табыңыз.",90%,45%,80%,95%,d,D,D,D,D,D,"Алдымен, қайың ағашының бастапқы биіктігін 100% деп алайық.
+
+1. Ағаш 30%-ға өсті:
+   100% + 30% = 130%
+
+2. Содан кейін, ағаштың биіктігі 1.5 есе ұзарды:
+   130% * 1.5 = 195%
+
+Енді, ағаштың бастапқы биіктігімен салыстырғанда қанша процентке өскенін табайық:
+195% - 100% = 95%
+
+Дұрыс жауап: D",D,C,C,"**Translation of the question and answer options:**
+
+Question:
+The birch tree grew by 30%, and later its height increased by another 1.5 times. Find out how much the tree has increased in total percentage.
+
+A: 90%
+
+B: 45%
+
+C: 80%
+
+D: 95%
+
+**Step-by-step solution:**
+
+1. **Initial Growth Calculation:**
+   Let's assume the initial height of the birch tree is \( H \).
+
+   After a 30% increase, the new height \( H_1 \) is calculated as:
+   \[
+   H_1 = H + 0.30H = 1.30H
+   \]
+
+2. **Further Growth Calculation:**
+   The height then increases by 1.5 times. Therefore, the new height \( H_2 \) after this increase is:
+   \[
+   H_2 = 1.5 \times H_1 = 1.5 \times 1.30H = 1.95H
+   \]
+
+3. **Total Percentage Increase Calculation:**
+   The total increase in height from the original height \( H \) to the final height \( H_2 \) is:
+   \[
+   \text{Increase} = H_2 - H = 1.95H - H = 0.95H
+   \]
+
+   To find the percentage increase, we calculate:
+   \[
+   \text{Percentage Increase} = \left( \frac{\text{Increase}}{H} \right) \times 100 = \left( \frac{0.95H}{H} \right) \times 100 = 95\%
+   \]
+
+**Final Answer:**
+D: 95%",D
+93,Тік бұрышты екі бөлікке бөлетін сәуле жүргізілген. Ол тік бұрышты градустық өлшемдерінің қатынасы 13:5 болатындай екі бұрышқа бөлді. Пайда болған бұрыштардың айырмасын табыңыз.,30°,35°,40°,45°,c,B,B,C,B,B,"Бұрыштардың градустық өлшемдерінің қатынасы 13:5. 
+
+Егер бірінші бұрышты 13x, екінші бұрышты 5x деп алсақ, онда:
+
+13x + 5x = 90° (тек бұрышты бөлетін сәуле жүргізілгендіктен)
+
+18x = 90°
+
+x = 90° / 18 = 5°
+
+Сондықтан, бұрыштардың өлшемдері:
+
+Бірінші бұрыш: 13x = 13 * 5° = 65°
+Екінші бұрыш: 5x = 5 * 5° = 25°
+
+Бұрыштардың айырмасы:
+
+65° - 25° = 40°
+
+Дұрыс жауап: C",C,B,B,"**Translation of the question and answer options:**
+
+Question:
+A ray is drawn that divides a right angle into two parts. It divides the right angle such that the ratio of the angles is 13:5. Find the difference between the resulting angles.
+
+A: 30°
+B: 35°
+C: 40°
+D: 45°
+
+**Step-by-step solution:**
+
+1. A right angle measures 90 degrees.
+2. Let the two angles be represented as \( 13x \) and \( 5x \) based on the given ratio of 13:5.
+3. The sum of these two angles must equal 90 degrees:
+   \[
+   13x + 5x = 90
+   \]
+   \[
+   18x = 90
+   \]
+4. Solving for \( x \):
+   \[
+   x = \frac{90}{18} = 5
+   \]
+5. Now, we can find the measures of the two angles:
+   - The first angle is:
+     \[
+     13x = 13 \times 5 = 65 \text{ degrees}
+     \]
+   - The second angle is:
+     \[
+     5x = 5 \times 5 = 25 \text{ degrees}
+     \]
+6. Now, we find the difference between the two angles:
+   \[
+   65 - 25 = 40 \text{ degrees}
+   \]
+
+**Final answer: C (40°)**",C
+94,"Айгерім, Айман, Шолпан және Баян сенбі және жексенбі күндері тәтті тоқаштар пісірді.Екі күнде Айгерім - 24 , Айман – 25, Шолпан– 26, Баян– 27 тоқаштан пісірді. Қыздардың біреуінің екі күнде пісірген тоқаштарының саны сенбі күні пісірген тоқаштарының санынан 2 есе,біреуінде 3 есе,біреуінде 4 есе,біреуінде 5 есе көп болып шықты.Қай қыз сенбі күні ең көп тоқаш пісіргенін табыңыз.",Айгерім,Айман,Шолпан,Баян,c,C,C,C,C,C,C,C,C,C,"**Translation of the question and answer options:**
+
+Question:
+Aigerim, Aiman, Sholpan, and Bayan baked sweet buns on Saturday and Sunday. Over the two days, Aigerim baked 24, Aiman baked 25, Sholpan baked 26, and Bayan baked 27 buns. The number of buns baked by one of the girls over the two days was 2 times, another was 3 times, another was 4 times, and another was 5 times the number of buns she baked on Saturday. Which girl baked the most buns on Saturday?
+
+A:
+Aigerim
+
+B:
+Aiman
+
+C:
+Sholpan
+
+D:
+Bayan
+
+**Step-by-step solution:**
+
+1. **Total Buns Baked:**
+   - Aigerim: 24
+   - Aiman: 25
+   - Sholpan: 26
+   - Bayan: 27
+
+2. **Let’s denote the number of buns baked on Saturday by each girl as follows:**
+   - Aigerim: \( x_1 \)
+   - Aiman: \( x_2 \)
+   - Sholpan: \( x_3 \)
+   - Bayan: \( x_4 \)
+
+3. **The total number of buns baked over the two days can be expressed as:**
+   - Aigerim: \( x_1 + y_1 = 24 \)
+   - Aiman: \( x_2 + y_2 = 25 \)
+   - Sholpan: \( x_3 + y_3 = 26 \)
+   - Bayan: \( x_4 + y_4 = 27 \)
+
+   Where \( y_i \) is the number of buns baked on Sunday by each girl.
+
+4. **From the problem, we know:**
+   - One girl baked 2 times her Saturday amount over the two days.
+   - Another girl baked 3 times her Saturday amount.
+   - Another girl baked 4 times her Saturday amount.
+   - Another girl baked 5 times her Saturday amount.
+
+5. **Let’s express the total buns baked in terms of Saturday's buns:**
+   - For the girl who baked 2 times her Saturday amount: \( 2x_i = y_i + x_i \) → \( y_i = x_i \)
+   - For the girl who baked 3 times her Saturday amount: \( 3x_j = y_j + x_j \) → \( y_j = 2x_j \)
+   - For the girl who baked 4 times her Saturday amount: \( 4x_k = y_k + x_k \) → \( y_k = 3x_k \)
+   - For the girl who baked 5 times her Saturday amount: \( 5x_l = y_l + x_l \) → \( y_l = 4x_l \)
+
+6. **Now we can set up equations based on the total buns baked:**
+   - For Aigerim: \( x_1 + x_1 = 24 \) → \( 2x_1 = 24 \) → \( x_1 = 12 \)
+   - For Aiman: \( x_2 + 2x_2 = 25 \) → \( 3x_2 = 25 \) → \( x_2 = \frac{25}{3} \approx 8.33 \)
+   - For Sholpan: \( x_3 + 3x_3 = 26 \) → \( 4x_3 = 26 \) → \( x_3 = 6.5 \)
+   - For Bayan: \( x_4 + 4x_4 = 27 \) → \( 5x_4 = 27 \) → \( x_4 = 5.4 \)
+
+7. **Now we compare the Saturday amounts:**
+   - Aigerim: 12
+   - Aiman: 8.33
+   - Sholpan: 6.5
+   - Bayan: 5.4
+
+8. **Conclusion:**
+   Aigerim baked the most buns on Saturday.
+
+**Final answer: A**",A
+95,Өлшемдері 9 см х 12 см болатын тіктөртбұрышты плиткалар берілген. Олардан квадрат құрастыруға болатындай қажетті плиткалардың ең аз саны неге тең?,8,10,12,18,c,C,C,C,C,C,"Тіктөртбұрыштың өлшемдері 9 см х 12 см. Біз квадраттарды құрастыру үшін плиткаларды пайдалануымыз керек.
+
+1. Тіктөртбұрыштың ауданын есептейік:
+   \[
+   A = 9 \, \text{см} \times 12 \, \text{см} = 108 \, \text{см}^2
+   \]
+
+2. Квадраттың ауданын табу үшін, квадраттың бір қабырғасын \( x \) см деп алайық. Квадраттың ауданын былай жазуға болады:
+   \[
+   A_{\text{квадрат}} = x^2
+   \]
+
+3. Тіктөртбұрыштан квадраттарды құрастыру үшін, \( x \) квадраттың қабырғасы 9 см немесе 12 см-ге бөлінуі керек. Ең үлкен квадраттың қабырғасы 9 см-ге тең болады, өйткені 9 см - 12 см-ге қарағанда кіші.
+
+4. 9 см х 9 см квадраттың ауданын есептейік:
+   \[
+   A_{\text{квадрат}} = 9 \, \text{см} \times 9 \, \text{см} = 81 \, \text{см}^2
+   \]
+
+5. Тіктөртбұрыштан 81 см² ауданын квадраттарға бөлу үшін, плиткалардың санын табайық:
+   \[
+   \frac{108 \, \text{см}^2}{81 \, \text{см}^2} = \frac{108}{81} = \frac{4}{3}
+   \]
+   Бұл 1,33 квадратты білдіреді, яғни 2 квадрат қажет.
+
+6. Енді 9 см х 12 см плиткалардан 9 см х 9 см квадраттарды құрастыру үшін, 12 см-ге бөлінетін квадраттарды да қарастыруымыз керек. 12 см-ге 9 см квадраттарды орналастыру үшін, 12 см-ді 9 см-ге бөлейік:
+   \[
+   \frac{12}{9} = \frac{4}{3}
+   \]
+   Бұл 1,33 квадратты білдіреді, яғни 2 квадрат қажет.
+
+7. Енді 9 см х 12 см плиткалардан 9 см х 9 см квадраттарды құрастыру үшін, 2 плитка қажет.
+
+Сондықтан, ең аз плиткалардың саны 2. Бірақ, берілген жауаптарда 2 жоқ. Енді 9 см х 12 см плиткалардан 3 см х 3 см квадраттарды құрастыруды қарастырайық.
+
+1. 3 см х 3 см квадраттың ауданын есептейік:
+   \[
+   A_{\text{квадрат}} = 3 \, \text{см} \times 3 \, \text{см} = 9 \, \text{см}^2
+   \]
+
+2. Тіктөртбұрыштан 9 см х 12 см плиткалардан 9 см² ауданын квадраттарға бөлу үшін, плиткалардың санын табайық:
+   \[
+   \frac{108 \, \text{см}^2}{9 \, \text{см}^2} = 12
+   \]
+
+Сондықтан, қажетті плиткалардың ең аз саны 12.
+
+Дұрыс жауап: C.",C,C,C,"**Translation of the question and answer options:**
+
+Question:
+Given rectangular tiles with dimensions 9 cm x 12 cm. What is the minimum number of tiles needed to form a square?
+
+A:
+8
+
+B:
+10
+
+C:
+12
+
+D:
+18
+
+**Step-by-step solution:**
+
+1. **Determine the area of one tile:**
+   The area of one tile is calculated as:
+   \[
+   \text{Area of one tile} = \text{length} \times \text{width} = 9 \, \text{cm} \times 12 \, \text{cm} = 108 \, \text{cm}^2
+   \]
+
+2. **Determine the area of the square:**
+   To form a square using these tiles, we need to find a square whose area can be expressed as a multiple of the area of one tile. The area of the square must also be a perfect square.
+
+3. **Finding the side length of the square:**
+   The side length of the square must be a common multiple of the dimensions of the tiles (9 cm and 12 cm). The least common multiple (LCM) of 9 and 12 will give us the smallest square that can be formed.
+
+   - The prime factorization of 9 is \(3^2\).
+   - The prime factorization of 12 is \(2^2 \times 3^1\).
+   - The LCM is found by taking the highest power of each prime:
+     - For 2: \(2^2\)
+     - For 3: \(3^2\)
+   - Thus, the LCM is:
+   \[
+   \text{LCM} = 2^2 \times 3^2 = 4 \times 9 = 36 \, \text{cm}
+   \]
+
+4. **Calculate the area of the square:**
+   The area of the square with side length 36 cm is:
+   \[
+   \text{Area of the square} = \text{side}^2 = 36 \, \text{cm} \times 36 \, \text{cm} = 1296 \, \text{cm}^2
+   \]
+
+5. **Determine the number of tiles needed:**
+   To find the number of tiles required to cover the area of the square, we divide the area of the square by the area of one tile:
+   \[
+   \text{Number of tiles} = \frac{\text{Area of the square}}{\text{Area of one tile}} = \frac{1296 \, \text{cm}^2}{108 \, \text{cm}^2} = 12
+   \]
+
+**Final answer:**
+C: 12",C
+96,"Тіктөртбұрыш 6 бірдей квадраттардан құрастырылған. Егер бір квадраттың периметрі 8 см болса, тіктөртбұрыштың периметрінің мүмкін мәнін анықтаңыз.",20 см,22 см,24 см,26 см,a,C,C,A,C,C,"Бір квадраттың периметрі 8 см болса, оның қабырғасының ұзындығы:
+
+\[ 
+P = 4a \Rightarrow a = \frac{P}{4} = \frac{8}{4} = 2 \text{ см} 
+\]
+
+Тіктөртбұрыш 6 квадраттан құралған, сондықтан оның ауданы:
+
+\[ 
+A = 6 \times a^2 = 6 \times 2^2 = 6 \times 4 = 24 \text{ см}^2 
+\]
+
+Тіктөртбұрыштың қабырғаларының ұзындықтарын табу үшін, 6 квадратты әртүрлі конфигурацияларда орналастыруға болады. Мысалы, 2 квадратты еніне, 3 квадратты ұзындығына орналастырсақ:
+
+- Ені: \( 2 \times 2 = 4 \text{ см} \)
+- Ұзындығы: \( 3 \times 2 = 6 \text{ см} \)
+
+Тіктөртбұрыштың периметрі:
+
+\[ 
+P = 2 \times (a + b) = 2 \times (4 + 6) = 2 \times 10 = 20 \text{ см} 
+\]
+
+Тағы бір конфигурация ретінде 3 квадратты еніне, 2 квадратты ұзындығына орналастырсақ:
+
+- Ені: \( 3 \times 2 = 6 \text{ см} \)
+- Ұзындығы: \( 2 \times 2 = 4 \text{ см} \)
+
+Периметрі:
+
+\[ 
+P = 2 \times (6 + 4) = 2 \times 10 = 20 \text{ см} 
+\]
+
+Осылайша, тіктөртбұрыштың периметрінің мүмкін мәні 20 см.
+
+Дұрыс жауап: A",A,C,C,"**Translation of the question and answer options:**
+
+Question:
+A rectangle is made up of 6 identical squares. If the perimeter of one square is 8 cm, determine the possible value of the perimeter of the rectangle.
+
+A:
+20 cm
+
+B:
+22 cm
+
+C:
+24 cm
+
+D:
+26 cm
+
+**Step-by-step solution:**
+
+1. **Find the side length of one square:**
+   The perimeter of a square is given by the formula:
+   \[
+   P = 4s
+   \]
+   where \( s \) is the side length of the square. Given that the perimeter of one square is 8 cm, we can set up the equation:
+   \[
+   4s = 8
+   \]
+   Solving for \( s \):
+   \[
+   s = \frac{8}{4} = 2 \text{ cm}
+   \]
+
+2. **Determine the dimensions of the rectangle:**
+   Since the rectangle is made up of 6 identical squares, we can arrange these squares in different configurations. The area of one square is:
+   \[
+   \text{Area of one square} = s^2 = 2^2 = 4 \text{ cm}^2
+   \]
+   Therefore, the total area of the rectangle is:
+   \[
+   \text{Total area} = 6 \times 4 = 24 \text{ cm}^2
+   \]
+
+3. **Possible configurations of the rectangle:**
+   The rectangle can be arranged in different ways using the squares. The possible dimensions (length \( l \) and width \( w \)) that can be formed with 6 squares (each 2 cm on a side) are:
+   - 1 row of 6 squares: \( l = 6s = 6 \times 2 = 12 \) cm, \( w = s = 2 \) cm
+   - 2 rows of 3 squares: \( l = 3s = 3 \times 2 = 6 \) cm, \( w = 2s = 2 \times 2 = 4 \) cm
+   - 3 rows of 2 squares: \( l = 2s = 2 \times 2 = 4 \) cm, \( w = 3s = 3 \times 2 = 6 \) cm
+
+4. **Calculate the perimeter for each configuration:**
+   The perimeter \( P \) of a rectangle is given by the formula:
+   \[
+   P = 2(l + w)
+   \]
+
+   - For the first configuration (1 row of 6 squares):
+     \[
+     P = 2(12 + 2) = 2 \times 14 = 28 \text{ cm}
+     \]
+   - For the second configuration (2 rows of 3 squares):
+     \[
+     P = 2(6 + 4) = 2 \times 10 = 20 \text{ cm}
+     \]
+   - For the third configuration (3 rows of 2 squares):
+     \[
+     P = 2(4 + 6) = 2 \times 10 = 20 \text{ cm}
+     \]
+
+5. **Determine the possible perimeter values:**
+   The possible perimeters calculated are 28 cm and 20 cm. Since 20 cm is the only option provided in the answer choices, we will select it.
+
+**Final answer:**
+A, B, C, or D: **A** (20 cm)",A
+97,Теңсіздіктердің қайсысы дұрыс?,6/7 < 7/8 < 8/9 < 9/10,6/7 < 7/8 < 10/11 < 8/13,6/7 < 7/8 < 5/9 < 9/10,7/8 < 8/9 < 12/11 < 12/13,a,A,A,A,A,A,A.,A,A,A,"**Translation of the question and answer options:**
+
+Question:
+Which of the inequalities is correct?
+
+A:
+6/7 < 7/8 < 8/9 < 9/10
+
+B:
+6/7 < 7/8 < 10/11 < 8/13
+
+C:
+6/7 < 7/8 < 5/9 < 9/10
+
+D:
+7/8 < 8/9 < 12/11 < 12/13
+
+**Step-by-step solution:**
+
+1. **Evaluate each option:**
+
+   - **Option A: 6/7 < 7/8 < 8/9 < 9/10**
+     - Convert to decimal:
+       - 6/7 ≈ 0.857
+       - 7/8 = 0.875
+       - 8/9 ≈ 0.889
+       - 9/10 = 0.9
+     - Check the inequalities:
+       - 0.857 < 0.875 (True)
+       - 0.875 < 0.889 (True)
+       - 0.889 < 0.9 (True)
+     - All inequalities are true.
+
+   - **Option B: 6/7 < 7/8 < 10/11 < 8/13**
+     - Convert to decimal:
+       - 10/11 ≈ 0.909
+       - 8/13 ≈ 0.615
+     - Check the inequalities:
+       - 0.857 < 0.875 (True)
+       - 0.875 < 0.909 (True)
+       - 0.909 < 0.615 (False)
+     - The last inequality is false.
+
+   - **Option C: 6/7 < 7/8 < 5/9 < 9/10**
+     - Convert to decimal:
+       - 5/9 ≈ 0.555
+     - Check the inequalities:
+       - 0.857 < 0.875 (True)
+       - 0.875 < 0.555 (False)
+     - The second inequality is false.
+
+   - **Option D: 7/8 < 8/9 < 12/11 < 12/13**
+     - Convert to decimal:
+       - 12/11 ≈ 1.091
+       - 12/13 ≈ 0.923
+     - Check the inequalities:
+       - 0.875 < 0.889 (True)
+       - 0.889 < 1.091 (True)
+       - 1.091 < 0.923 (False)
+     - The last inequality is false.
+
+2. **Conclusion:**
+   - Only **Option A** is correct as all inequalities hold true.
+
+**Final answer: A**",A
+98,"Өрнектің мәнін анықтаңыз: x^2-7x-100, мұндағы х=-7.",-2,0,-65,-100,a,C,C,A,C,C,"x^2 - 7x - 100 өрнегін x = -7 үшін есептейік.
+
+1. x^2 = (-7)^2 = 49
+2. -7x = -7 * (-7) = 49
+3. -100 = -100
+
+Енді өрнекті жинақтайық:
+49 + 49 - 100 = 98 - 100 = -2
+
+Дұрыс жауап: A",A,C,C,"**Translation of the question and answer options:**
+
+Question:
+Determine the value of the expression: x^2 - 7x - 100, where x = -7.
+
+A:
+-2
+
+B:
+0
+
+C:
+-65
+
+D:
+-100
+
+**Step-by-step solution:**
+
+1. Substitute x = -7 into the expression x^2 - 7x - 100.
+   
+   \[
+   (-7)^2 - 7(-7) - 100
+   \]
+
+2. Calculate (-7)^2:
+   
+   \[
+   49
+   \]
+
+3. Calculate -7(-7):
+   
+   \[
+   49
+   \]
+
+4. Now substitute these values back into the expression:
+   
+   \[
+   49 + 49 - 100
+   \]
+
+5. Combine the values:
+   
+   \[
+   49 + 49 = 98
+   \]
+   
+   \[
+   98 - 100 = -2
+   \]
+
+The value of the expression is -2.
+
+**Final answer: A**",A
+99,Теңсіздіктің натурал шешімдерінің қосындысын табыңыз: 2(3х+1)-х ≤ 3(х+4),18,12,10,15,d,B,B,D,B,B,"Алдымен теңсіздікті шешейік:
+
+2(3х + 1) - х ≤ 3(х + 4)
+
+Бірінші, жақшаларды ашайық:
+
+6х + 2 - х ≤ 3х + 12
+
+Енді, х-терміндерді бір жаққа, ал тұрақты мүшелерді екінші жаққа жинайық:
+
+6х - х - 3х ≤ 12 - 2
+
+2х ≤ 10
+
+Енді, екі жақты 2-ге бөлейік:
+
+х ≤ 5
+
+Натурал сандар 1, 2, 3, 4, 5. 
+
+Олардың қосындысын табайық:
+
+1 + 2 + 3 + 4 + 5 = 15
+
+Сондықтан, дұрыс жауап D.",D,"First, let's translate the question and answer options into English.
+
+Question:
+Find the sum of the natural solutions of the inequality: 2(3x+1)-x ≤ 3(x+4)
+
+A:
+18
+
+B:
+12
+
+C:
+10
+
+D:
+15
+
+Now, let's solve the inequality:
+
+1. Start with the inequality:
+   \( 2(3x + 1) - x \leq 3(x + 4) \)
+
+2. Distribute:
+   \( 6x + 2 - x \leq 3x + 12 \)
+
+3. Combine like terms:
+   \( 5x + 2 \leq 3x + 12 \)
+
+4. Subtract \( 3x \) from both sides:
+   \( 2x + 2 \leq 12 \)
+
+5. Subtract 2 from both sides:
+   \( 2x \leq 10 \)
+
+6. Divide by 2:
+   \( x \leq 5 \)
+
+Now, the natural solutions (positive integers) for \( x \) are \( 1, 2, 3, 4, 5 \).
+
+Now, calculate the sum of these natural solutions:
+\( 1 + 2 + 3 + 4 + 5 = 15 \)
+
+The correct answer is D.",D,"**Translation of the question and answer options:**
+
+Question:
+Find the sum of the natural solutions of the inequality: 2(3x + 1) - x ≤ 3(x + 4)
+
+A: 18  
+B: 12  
+C: 10  
+D: 15  
+
+**Step-by-step solution:**
+
+1. **Expand the inequality:**
+   \[
+   2(3x + 1) - x \leq 3(x + 4)
+   \]
+   Expanding both sides:
+   \[
+   6x + 2 - x \leq 3x + 12
+   \]
+   Simplifying the left side:
+   \[
+   5x + 2 \leq 3x + 12
+   \]
+
+2. **Rearranging the inequality:**
+   Subtract \(3x\) from both sides:
+   \[
+   5x - 3x + 2 \leq 12
+   \]
+   This simplifies to:
+   \[
+   2x + 2 \leq 12
+   \]
+
+3. **Isolate \(x\):**
+   Subtract 2 from both sides:
+   \[
+   2x \leq 10
+   \]
+   Divide by 2:
+   \[
+   x \leq 5
+   \]
+
+4. **Identify the natural solutions:**
+   The natural numbers that satisfy \(x \leq 5\) are \(1, 2, 3, 4, 5\).
+
+5. **Calculate the sum of the natural solutions:**
+   \[
+   1 + 2 + 3 + 4 + 5 = 15
+   \]
+
+**Final answer: D (15)**",D
+100,"Өрнектің мәнін табыңыз: 4х^2 - 10х + 100, мұндағы х = - 5",-200,0,150,250,d,C,C,D,C,C,"Берілген өрнек: \( 4x^2 - 10x + 100 \)
+
+Мұндағы \( x = -5 \).
+
+1. Алдымен \( x^2 \) табамыз:
+   \[
+   (-5)^2 = 25
+   \]
+
+2. Енді \( 4x^2 \) табамыз:
+   \[
+   4 \cdot 25 = 100
+   \]
+
+3. Келесі \( -10x \) табамыз:
+   \[
+   -10 \cdot (-5) = 50
+   \]
+
+4. Енді барлық мәндерді өрнекке қойып, есептейміз:
+   \[
+   4x^2 - 10x + 100 = 100 + 50 + 100
+   \]
+
+5. Соңғы нәтижені табамыз:
+   \[
+   100 + 50 + 100 = 250
+   \]
+
+Дұрыс жауап: D",D,C,C,"**Translation of the question and answer options:**
+
+Question:
+Find the value of the expression: 4x^2 - 10x + 100, where x = -5
+
+A:
+-200
+
+B:
+0
+
+C:
+150
+
+D:
+250
+
+**Step-by-step solution:**
+
+1. Substitute x = -5 into the expression 4x^2 - 10x + 100.
+
+   \[
+   4(-5)^2 - 10(-5) + 100
+   \]
+
+2. Calculate (-5)^2:
+
+   \[
+   (-5)^2 = 25
+   \]
+
+3. Now substitute this value back into the expression:
+
+   \[
+   4(25) - 10(-5) + 100
+   \]
+
+4. Calculate 4(25):
+
+   \[
+   4(25) = 100
+   \]
+
+5. Calculate -10(-5):
+
+   \[
+   -10(-5) = 50
+   \]
+
+6. Now substitute these values back into the expression:
+
+   \[
+   100 + 50 + 100
+   \]
+
+7. Add these values together:
+
+   \[
+   100 + 50 = 150
+   \]
+   \[
+   150 + 100 = 250
+   \]
+
+The value of the expression is 250.
+
+**Final answer: D**",D

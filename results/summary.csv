@@ -1,0 +1,35 @@
+dataset,task_type,source,metric,n,strategy,score
+IMDB,Sentiment classification,EN benchmark translated to KZ,accuracy,1000,En-Basic,0.957
+IMDB,Sentiment classification,EN benchmark translated to KZ,accuracy,1000,Native-Basic,0.937
+IMDB,Sentiment classification,EN benchmark translated to KZ,accuracy,1000,Cross-lingual,0.940
+AG News,Topic classification,EN benchmark translated to KZ,accuracy,500,En-Basic,0.886
+AG News,Topic classification,EN benchmark translated to KZ,accuracy,500,Native-Basic,0.870
+AG News,Topic classification,EN benchmark translated to KZ,accuracy,500,Cross-lingual,0.874
+AG News,Topic classification,EN benchmark translated to KZ,accuracy,100,Translate-En,0.850
+Belebele,Reading comprehension,Native Kazakh,accuracy,900,Native-Basic,0.804
+Belebele,Reading comprehension,Native Kazakh,accuracy,899,Cross-lingual,0.806
+CommonsenseQA,Commonsense reasoning,EN benchmark translated to KZ,accuracy,500,En-Basic,0.884
+CommonsenseQA,Commonsense reasoning,EN benchmark translated to KZ,accuracy,500,Native-Basic,0.738
+CommonsenseQA,Commonsense reasoning,EN benchmark translated to KZ,accuracy,500,Cross-lingual,0.758
+CommonsenseQA,Commonsense reasoning,EN benchmark translated to KZ,accuracy,500,CoT,0.722
+CommonsenseQA,Commonsense reasoning,EN benchmark translated to KZ,accuracy,500,Translation-Based CoT,0.744
+kkCOPA,Causal reasoning,Native Kazakh,accuracy,500,Native-Basic,0.770
+kkCOPA,Causal reasoning,Native Kazakh,accuracy,500,Cross-lingual,0.768
+kkCOPA,Causal reasoning,Native Kazakh,accuracy,500,CoT,0.780
+kkCOPA,Causal reasoning,Native Kazakh,accuracy,500,Translate-En,0.800
+kkCOPA,Causal reasoning,Native Kazakh,accuracy,500,Translation-Based CoT,0.800
+NIS Math,Math reasoning,Native Kazakh,accuracy,100,Native-Basic,0.370
+NIS Math,Math reasoning,Native Kazakh,accuracy,100,Cross-lingual,0.410
+NIS Math,Math reasoning,Native Kazakh,accuracy,100,Translate-En,0.440
+NIS Math,Math reasoning,Native Kazakh,accuracy,100,CoT,0.790
+NIS Math,Math reasoning,Native Kazakh,accuracy,100,Translation-Based CoT,0.940
+SQuAD,Extractive QA,EN benchmark translated to KZ,token F1,300,En-Basic,0.855
+SQuAD,Extractive QA,EN benchmark translated to KZ,token F1,300,Native-Basic,0.734
+SQuAD,Extractive QA,EN benchmark translated to KZ,token F1,300,Cross-lingual,0.739
+SQuAD,Extractive QA,EN benchmark translated to KZ,token F1,300,Translate-En,0.715
+KazQAD,Extractive QA,Native Kazakh,relaxed accuracy,1000,Native-Basic,0.674
+KazQAD,Extractive QA,Native Kazakh,relaxed accuracy,1000,Cross-lingual,0.694
+KazQAD,Extractive QA,Native Kazakh,relaxed accuracy,1000,Translate-En,0.093
+kkWikiSpell,Spell correction,Native Kazakh,accuracy,160,Native-Basic,0.419
+kkWikiSpell,Spell correction,Native Kazakh,accuracy,160,Cross-lingual,0.431
+kkWikiSpell,Spell correction,Native Kazakh,accuracy,157,Few-shot,0.459

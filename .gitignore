@@ -1,0 +1,4 @@
+.ipynb_checkpoints/
+.env
+*.key
+__pycache__/
